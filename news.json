@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:59:54.630556+00:00",
+  "updated": "2026-11-28T22:43:38.723472+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,78 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "Real Madridille katastrofi Ville Kosken joukkuetta vastaan – Jude Bellingham nolosti ulos",
+      "url": "https://www.laliiga.com/2026/11/28/real-madridille-katastrofi-ville-kosken-joukkuetta-vastaan-jude-bellingham-nolosti-ulos/",
+      "timestamp": 1795903137
+    },
+    {
+      "site": "Huuhkajat",
+      "title": "Joel Pohjanpalo onnistui – maalitykin vire löytymässä",
+      "url": "https://www.huuhkajat.com/2026/11/joel-pohjanpalo-onnistui-maalitykin-vire-loytymassa/",
+      "timestamp": 1795900220
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Joel Pohjanpalo löysi maalivireensä – taas heilui verkko!",
+      "url": "https://www.suomifutis.com/2026/11/joel-pohjanpalo-loysi-maalivireensa-taas-heilui-verkko/",
+      "timestamp": 1795899855
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Murskatappio Brentfordille – nyt puhuu Mauricio Pochettino",
+      "url": "https://www.valioliiga.com/2026/11/28/murskatappio-brentfordille-nyt-puhuu-mauricio-pochettino/",
+      "timestamp": 1795896764
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Espanja jyräsi finaaliin – Carlos Alcarazilta kylmä näytös",
+      "url": "https://www.suomitennis.com/2026/11/28/espanja-jyrasi-finaaliin-carlos-alcarazilta-kylma-naytos/",
+      "timestamp": 1795893526
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jokereiden maalivahtiosastolle paha takaisku!",
+      "url": "https://www.suomikiekko.com/2026/11/jokereiden-maalivahtiosastolle-paha-takaisku/",
+      "timestamp": 1795892895
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Näkökulma: Manchester Unitedin on nyt nöyrryttävä – ja käyttäydyttävä kuin se olisi pikkuseura",
+      "url": "https://www.valioliiga.com/2026/11/28/nakokulma-manchester-unitedin-on-nyt-noyrryttava-ja-kayttaydyttava-kuin-se-olisi-pikkuseura/",
+      "timestamp": 1795891750
+    },
+    {
+      "site": "Leijonat",
+      "title": "Jokereille paha takaisku! Joutuuko seurajohto reagoimaan?",
+      "url": "https://www.leijonat.com/2026/11/28/jokereille-paha-loukkaantuminen-joutuuko-seurajohto-reagoimaan/",
+      "timestamp": 1795890412
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man Unitedin surkeudesta pysäyttäviä tilastoja",
+      "url": "https://www.valioliiga.com/2026/11/28/man-unitedin-surkeudesta-pysayttavia-tilastoja/",
+      "timestamp": 1795887791
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Mauricio Pochettinolle hirveä alku – Manchester United koki jälleen murskatappion",
+      "url": "https://www.suomifutis.com/2026/11/mauricio-pochettinolle-hirvea-alku-manchester-united-koki-jalleen-murskatappion/",
+      "timestamp": 1795887661
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Näkökulma: KooKoota nöyryytettiin kaikin mahdollisin tavoin",
+      "url": "https://www.suomikiekko.com/2026/11/nakokulma-kookoota-noyryytettiin-kaikin-mahdollisin-tavoin/",
+      "timestamp": 1795887625
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Joshua Kimmichillä pimeni",
+      "url": "https://www.suomifutis.com/2026/11/joshua-kimmichilla-pimeni/",
+      "timestamp": 1795885937
+    },
     {
       "site": "Valioliiga",
       "title": "Nyt meni entistäkin surkeammaksi! Manchester United on kammottavassa luisussa",
@@ -137,7 +209,7 @@
     },
     {
       "site": "SuomiUrheilu",
-      "title": "Iivo Niskaselta täsykäännös Rukalla",
+      "title": "Iivo Niskaselta täyskäännös Rukalla",
       "url": "https://www.suomiurheilu.com/2026/11/is-iivo-niskaselta-tasykaannos-rukalla/",
       "timestamp": 1795869091
     },
