@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:16:28.171712+00:00",
+  "updated": "2026-11-29T14:43:43.334687+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,60 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Nimet paperiin – Tapparalta pelaajauutinen",
+      "url": "https://www.suomikiekko.com/2026/11/nimet-paperiin-tapparalta-pelaajauutinen/",
+      "timestamp": 1795963365
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Kauden ensimmäinen Merseysiden derby päättyi tasapeliin – Liverpool-pelaaja teki epäonnisen oman maalin",
+      "url": "https://www.valioliiga.com/2026/11/29/kauden-ensimmainen-merseysiden-derby-paattyi-tasapeliin-liverpool-pelaaja-teki-epaonnisen-oman-maalin/",
+      "timestamp": 1795962228
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Bayern Münchenin loukkaantumishuolille ei näy loppua – jälleen yksi avainpelaaja sivuun",
+      "url": "https://www.bundesliiga.com/2026/11/29/bayern-munchenin-loukkaantumishuolille-ei-nay-loppua-jalleen-yksi-avainpelaaja-sivuun/",
+      "timestamp": 1795962189
+    },
+    {
+      "site": "Valioliiga",
+      "title": "BBC: Arsenal-tähden pelikunto selviää vasta hetki ennen illan kärkiottelua",
+      "url": "https://www.valioliiga.com/2026/11/29/bbc-arsenal-tahden-pelikunto-selviaa-vasta-hetki-ennen-illan-karkiottelua/",
+      "timestamp": 1795960002
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Robin Lodin kausi päättyi pettymykseen",
+      "url": "https://www.suomifutis.com/2026/11/robin-lodin-kausi-paattyi-pettymykseen/",
+      "timestamp": 1795957944
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Athletic: Arsenal ja Espanjan maajoukkuepelaaja käyneet alustavia keskusteluja siirrosta Englantiin",
+      "url": "https://www.valioliiga.com/2026/11/29/athletic-arsenal-ja-espanjan-maajoukkuepelaaja-kayneet-alustavia-keskusteluja-siirrosta-englantiin/",
+      "timestamp": 1795957771
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lehti: Barcelonan himoitsema superlupaus, 17, saattaakin siirtyä Valioliiga-jätteihin",
+      "url": "https://www.valioliiga.com/2026/11/29/lehti-barcelonan-himoitsema-superlupaus-17-saattaakin-siirtya-valioliiga-jatteihin/",
+      "timestamp": 1795955778
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ruotsi teki jälleen selvää jälkeä – hurja kaatuminen säikäytti Rukalla",
+      "url": "https://www.suomiurheilu.com/2026/11/ruotsi-teki-jalleen-selvaa-jalkea-hurja-kaatuminen-saikaytti-rukalla/",
+      "timestamp": 1795955133
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Ville Kosken Alavés ylsi hurjaan urotekoon – valmentaja: ”Nyt on syytä nauttia”",
+      "url": "https://www.suomifutis.com/2026/11/ville-kosken-alaves-ylsi-hurjaan-urotekoon-valmentaja-nyt-on-syyta-nauttia/",
+      "timestamp": 1795954736
+    },
     {
       "site": "SuomiKiekko",
       "title": "Petri Karjalainen luottavainen tappioputken keskellä: ”Olemme asialla”",
