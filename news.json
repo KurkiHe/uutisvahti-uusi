@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T03:21:14.694595+00:00",
+  "updated": "2026-11-29T12:16:28.171712+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,120 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Petri Karjalainen luottavainen tappioputken keskellä: ”Olemme asialla”",
+      "url": "https://www.suomikiekko.com/2026/11/petri-karjalainen-luottavainen-tappioputken-keskella-olemme-asialla/",
+      "timestamp": 1795952408
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester Unitedin tavoittelema puolustaja mahdollisesta siirrostaan: ”Tunnen olevani valmis siihen”",
+      "url": "https://www.valioliiga.com/2026/11/29/manchester-unitedin-tavoittelema-puolustaja-mahdollisesta-siirrostaan-tunnen-olevani-valmis-siihen/",
+      "timestamp": 1795951460
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Epäonninen käänne Rukalla – Remi Lindholm menetti kovan sijoituksen",
+      "url": "https://www.suomiurheilu.com/2026/11/epaonninen-kaanne-rukalla-remi-lindholm-menetti-kovan-sijoituksen/",
+      "timestamp": 1795950871
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Lehti: Barcelona suunnittelee kaappausta, joka voisi suututtaa Real Madridin",
+      "url": "https://www.laliiga.com/2026/11/29/lehti-barcelona-suunnittelee-kaappausta-joka-voisi-suututtaa-real-madridin/",
+      "timestamp": 1795947489
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "MTV: Liigassa verinen loukkaantuminen – hammaskalusto meni uuteen uskoon",
+      "url": "https://www.suomikiekko.com/2026/11/mtv-liigassa-verinen-loukkaantuminen-hammaskalusto-meni-uuteen-uskoon/",
+      "timestamp": 1795946432
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Yllättävä suomalaisnimi nousi esiin Rukalla – Norjalle viitoisvoitto",
+      "url": "https://www.suomiurheilu.com/2026/11/yllattava-suomalaisnimi-nousi-esiin-rukalla-norjalle-viitoisvoitto/",
+      "timestamp": 1795946394
+    },
+    {
+      "site": "Leijonat",
+      "title": "MTV: Pelicans-puolustaja loukkaantui karulla tavalla: ”Meni muutama poikki”",
+      "url": "https://www.leijonat.com/2026/11/29/mtv-pelicans-puolustaja-loukkaantui-karulla-tavalla-meni-muutama-poikki/",
+      "timestamp": 1795945543
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Ranskan uusi superlupaus hämmästyttää maailmaa – Jo-Wilfried Tsonga näki tähden jo 11-vuotiaana",
+      "url": "https://www.suomitennis.com/2026/11/29/ranskan-uusi-superlupaus-hammastyttaa-maailmaa-jo-wilfried-tsonga-naki-tahden-jo-11-vuotiaana/",
+      "timestamp": 1795943649
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Leo Walta tarjoaa absurdeja tehoja – iski taas maalin kaukaa",
+      "url": "https://www.suomifutis.com/2026/11/leo-walta-tarjoaa-absurdeja-tehoja-iski-taas-maalin-kaukaa/",
+      "timestamp": 1795943573
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen viestivalinnat puhuttivat Kontiolahdella – Kaisa Mäkäräinen kertoi syyn",
+      "url": "https://www.suomiurheilu.com/2026/11/suomen-viestivalinnat-puhuttivat-kontiolahdella-kaisa-makarainen-kertoi-syyn/",
+      "timestamp": 1795941900
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Miro Heiskanen hurjasteli hirmutehot NHL:ssä – sai vastustajalta harvinaisen lahjan",
+      "url": "https://www.suomikiekko.com/2026/11/miro-heiskanen-hurjasteli-hirmutehot-nhlssa-sai-vastustajalta-harvinaisen-lahjan/",
+      "timestamp": 1795941380
+    },
+    {
+      "site": "Leijonat",
+      "title": "Miro Heiskanen tykitti ennätystehot NHL:ssä!",
+      "url": "https://www.leijonat.com/2026/11/29/miro-heiskanen-tykitti-ennatystehot-nhlssa/",
+      "timestamp": 1795940561
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Expressen: Toni Koskela on tyrkyllä suurempaan seuraan",
+      "url": "https://www.suomifutis.com/2026/11/expressen-toni-koskela-on-tyrkylla-suurempaan-seuraan/",
+      "timestamp": 1795939940
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Miro Heiskanen ilmiliekeissä NHL:ssä! Takoi hirmutehot",
+      "url": "https://www.nhlsuomi.com/2026/11/29/miro-heiskanen-ilmiliekeissa-nhlssa-takoi-hirmutehot/",
+      "timestamp": 1795939758
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venla Lehtonen käynnisti Suomen viestin vahvasti – sitten tuli vaikea ampumapaikka",
+      "url": "https://www.suomiurheilu.com/2026/11/venla-lehtonen-kaynnisti-suomen-viestin-vahvasti-sitten-tuli-vaikea-ampumapaikka/",
+      "timestamp": 1795938593
+    },
+    {
+      "site": "LaLiiga",
+      "title": "José Mourinho otti erotuomarin pihteihinsä, taas vaihteeksi",
+      "url": "https://www.laliiga.com/2026/11/29/jose-mourinho-otti-erotuomarin-pihteihinsa-taas-vaihteeksi/",
+      "timestamp": 1795936372
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Iivo Niskanen ei ole ainut – myös toinen suomalainen sivuun sunnuntain 20 kilometrin kisasta",
+      "url": "https://www.suomiurheilu.com/2026/11/iivo-niskanen-ei-ole-ainut-myos-toinen-suomalainen-sivuun-sunnuntain-20-kilometrin-kisasta/",
+      "timestamp": 1795935825
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Rukan maailmancup tänään 29.11.2026 – ohjelma, tv-lähetykset, päivän suomalaiset ja tulokset",
+      "url": "https://www.suomiurheilu.com/2026/11/ruka-maailmancup-tanaan-29-11-2026/",
+      "timestamp": 1795933646
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Kylian Mbappé ja Vinícius Junior tekivät sen taas: Madridin derbystä tuttu ilmiö toistui",
+      "url": "https://www.laliiga.com/2026/11/29/kylian-mbappe-ja-vinicius-junior-tekivat-sen-taas-madridin-derbysta-tuttu-ilmio-toistui/",
+      "timestamp": 1795932004
+    },
     {
       "site": "LaLiiga",
       "title": "Real Madridille katastrofi Ville Kosken joukkuetta vastaan – Jude Bellingham nolosti ulos",
