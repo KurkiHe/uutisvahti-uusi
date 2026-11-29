@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:43:43.334687+00:00",
+  "updated": "2026-11-29T20:42:37.052403+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,126 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Peter Schmeichelin ennustus kävi toteen – näin Valioliiga selitti farssituomiota",
+      "url": "https://www.valioliiga.com/2026/11/29/peter-schmeichelin-ennustus-kavi-toteen-nain-valioliiga-selitti-farssituomiota/",
+      "timestamp": 1795983927
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Ratkaisiko VAR Valioliigan huippukamppailun? – Maalivahtilegenda jyrisi Viaplayn studiossa",
+      "url": "https://www.suomifutis.com/2026/11/ratkaisiko-var-valioliigan-huippukamppailun-maalivahtilegenda-jyrisi-viaplayn-studiossa/",
+      "timestamp": 1795982670
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Kohutuomio kuumensi tunteita – Enzo Maresca kuittaili tuomaristolle Viaplaylla",
+      "url": "https://www.valioliiga.com/2026/11/29/tunteet-kuumenivat-lontoossa-enzo-marescalta-napakka-kuitti-kohutuomiosta/",
+      "timestamp": 1795981763
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Peter Schmeichel latasi rajun syytöksen Valioliigalle – raivosi Viaplaylla tuomareista",
+      "url": "https://www.valioliiga.com/2026/11/29/peter-schmeichel-latasi-rajun-syytoksen-valioliigalle-raivosi-viaplaylla-tuomareista/",
+      "timestamp": 1795980413
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Maalivahtilegendan komea ura päättyi finaalitappioon",
+      "url": "https://www.suomifutis.com/2026/11/maalivahtilegendan-komea-ura-paattyi-finaalitappioon/",
+      "timestamp": 1795979247
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Arsenal ja City järjestivät trillerin – VAR varasti pääosan",
+      "url": "https://www.valioliiga.com/2026/11/29/arsenal-ja-city-jarjestivat-trillerin-var-varasti-paaosan/",
+      "timestamp": 1795977059
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelona murskavoittoon La Ligassa – Raphinha iski hattutempun",
+      "url": "https://www.laliiga.com/2026/11/29/barcelona-murskavoittoon-la-ligassa-raphinha-iski-hattutempun/",
+      "timestamp": 1795972970
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Declan Ricen loukkaantumisesta rohkaiseva tieto",
+      "url": "https://www.valioliiga.com/2026/11/29/declan-ricen-loukkaantumisesta-rohkaiseva-tieto/",
+      "timestamp": 1795972766
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Bournemouth jyrää – käynnissä historiallinen voittoputki",
+      "url": "https://www.valioliiga.com/2026/11/29/bournemouth-jyraa-kaynnissa-historiallinen-voittoputki/",
+      "timestamp": 1795972469
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Andoni Iraola kommentoi omaa maalia: ”En todellakaan syytä”",
+      "url": "https://www.valioliiga.com/2026/11/29/andoni-iraola-kommentoi-omaa-maalia-en-todellakaan-syyta/",
+      "timestamp": 1795970367
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Lähes 500 NHL-ottelun konkari löysi töitä – Toronto kutsuu!",
+      "url": "https://www.nhlsuomi.com/2026/11/29/lahes-500-nhl-ottelun-konkari-loysi-toita-toronto-kutsuu/",
+      "timestamp": 1795969073
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Katso: Matias Siltanen iski ensimmäisen maalinsa Djurgårdenissa",
+      "url": "https://www.suomifutis.com/2026/11/katso-matias-siltanen-iski-ensimmaisen-maalinsa-djurgardenissa/",
+      "timestamp": 1795968887
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man Unitedin synkkä viikonloppu sai jatkoa – poliisi hälytettiin paikalle",
+      "url": "https://www.valioliiga.com/2026/11/29/man-unitedin-synkka-viikonloppu-sai-jatkoa-poliisi-halytettiin-paikalle/",
+      "timestamp": 1795968028
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Se on siinä! Otso Liimatan Sirius juhlii historiallista Allsvenskanin mestaruutta",
+      "url": "https://www.suomifutis.com/2026/11/se-on-siina-otso-liimatan-sirius-juhlii-historiallista-allsvenskanin-mestaruutta/",
+      "timestamp": 1795967972
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Tapparaan väläytetään Liigan tuttua supertähteä – Jukka Rautakorvella selvä vaatimus",
+      "url": "https://www.leijonat.com/2026/11/29/urheilucast-tapparaan-valaytetaan-liigan-tuttua-supertahtea-jukka-rautakorvella-selva-vaatimus/",
+      "timestamp": 1795967700
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Tappara haluaa uuden sentterin heti – pöydällä todellinen tähtinimi",
+      "url": "https://www.suomikiekko.com/2026/11/urheilucast-tappara-haluaa-uuden-sentterin-heti-poydalla-todellinen-tahtinimi/",
+      "timestamp": 1795967100
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Kalervo Kummola jyrähti – Suomen hiihtomaajoukkueen uudistus ei miellytä",
+      "url": "https://www.suomiurheilu.com/2026/11/kalervo-kummola-jyrahti-suomen-hiihtomaajoukkueen-uudistus-ei-miellyta/",
+      "timestamp": 1795965292
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Yksi jalkapallohistorian suurimmista vihjasi uransa päättymisestä",
+      "url": "https://www.suomifutis.com/2026/11/yksi-jalkapallohistorian-suurimmista-vihjasi-uransa-paattymisesta/",
+      "timestamp": 1795964874
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Haastattelu: SJK:n jättävä Elias Mastokangas tähtää ulkomaille",
+      "url": "https://www.suomifutis.com/2026/11/haastattelu-sjkn-jattava-elias-mastokangas-tahtaa-ulkomaille/",
+      "timestamp": 1795964037
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tapparalta sopimusuutinen – Liiga-konkarille pesti loppukaudeksi",
+      "url": "https://www.leijonat.com/2026/11/29/tapparalta-sopimusuutinen-liiga-konkarille-pesti-loppukaudeksi/",
+      "timestamp": 1795963738
+    },
     {
       "site": "SuomiKiekko",
       "title": "Nimet paperiin – Tapparalta pelaajauutinen",
