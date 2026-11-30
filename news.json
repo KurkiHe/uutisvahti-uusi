@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:14:19.159315+00:00",
+  "updated": "2026-11-30T11:53:58.252583+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,252 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiUrheilu",
+      "title": "Iivo Niskanen avautui tilanteestaan somessa – tyly vitsi Rukan kisasta",
+      "url": "https://www.suomiurheilu.com/2026/11/iivo-niskanen-avautui-tilanteestaan-somessa-tyly-vitsi-rukan-kisasta/",
+      "timestamp": 1796039448
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Surkeaa kautta pelaavalle West Hamille taas lisää lunta tupaan – kapteeni pitkäksi aikaa sivuun pelikentiltä",
+      "url": "https://www.valioliiga.com/2026/11/30/surkeaa-kautta-pelaavalle-west-hamille-taas-lisaa-lunta-tupaan-kapteeni-pitkaksi-aikaa-sivuun-pelikentilta/",
+      "timestamp": 1796038864
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliigaan yhdistetty Ivan Toney otti kantaa siirtohuhuihin",
+      "url": "https://www.valioliiga.com/2026/11/30/valioliigaan-yhdistetty-ivan-toney-otti-kantaa-siirtohuhuihin/",
+      "timestamp": 1796037666
+    },
+    {
+      "site": "Leijonat",
+      "title": "Antti Kalapudas vaihtaa Liiga-seuraa – nollan maalin mies Jokereihin",
+      "url": "https://www.leijonat.com/2026/11/30/antti-kalapudas-vaihtaa-liiga-seuraa-nollan-maalin-mies-jokereihin/",
+      "timestamp": 1796037383
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Jokerit räväytti siirtomarkkinoilla: Antti Kalapudas kilpailijan riveihin – uusi hyökkääjä heti tilalle",
+      "url": "https://www.suomiurheilu.com/2026/11/jokerit-ravaytti-siirtomarkkinoilla-antti-kalapudas-kilpailijan-riveihin-uusi-hyokkaaja-heti-tilalle/",
+      "timestamp": 1796036963
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jokerit hieroi vaihtokaupan – Antti Kalapudas toiseen Liiga-seuraan",
+      "url": "https://www.suomikiekko.com/2026/11/jokerit-hieroi-vaihtokaupan-antti-kalapudas-toiseen-liiga-seuraan/",
+      "timestamp": 1796036912
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Jamie Carragher: Liverpool ei pelannut fiksusti derbyssä",
+      "url": "https://www.valioliiga.com/2026/11/30/jamie-carragher-liverpool-ei-pelannut-fiksusti-derbyssa/",
+      "timestamp": 1796036769
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Emil Ruusuvuoren pitkäaikainen valmentaja avasi yhteistyötään uuden lupauksen kanssa",
+      "url": "https://www.suomitennis.com/2026/11/30/emil-ruusuvuoren-pitkaaikainen-valmentaja-avasi-yhteistyotaan-uuden-lupauksen-kanssa/",
+      "timestamp": 1796036651
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jesse Puljujärvi mukaan – tässä Leijonien EHT-joukkue!",
+      "url": "https://www.suomikiekko.com/2026/11/jesse-puljujarvi-mukaan-tassa-leijonien-eht-joukkue/",
+      "timestamp": 1796035715
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tässä Leijonien joukkue EHT-turnaukseen – mukana yksi ensikertalainen",
+      "url": "https://www.leijonat.com/2026/11/30/tassa-leijonien-joukkue-eht-turnaukseen-mukana-yksi-ensikertalainen/",
+      "timestamp": 1796035331
+    },
+    {
+      "site": "Leijonat",
+      "title": "Jokereilta tyly ilmoitus – kaksi kovapalkkaista tähteä ulos seurasta",
+      "url": "https://www.leijonat.com/2026/11/30/jokereilta-tyly-ilmoitus-kaksi-kovapalkkaista-tahtea-ulos-seurasta/",
+      "timestamp": 1796035053
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Hammarby menetti päätöskierroksella Ruotsin mestaruuden – Huuhkajien pelaaja: ”Aivan mahtavaa”",
+      "url": "https://www.suomifutis.com/2026/11/hammarby-menetti-paatoskierroksella-ruotsin-mestaruuden-huuhkajien-pelaaja-aivan-mahtavaa/",
+      "timestamp": 1796034962
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jokerit pisti tuulemaan – kaksi tähtipelaajaa pihalle!",
+      "url": "https://www.suomikiekko.com/2026/11/jokerit-pisti-tuulemaan-kaksi-tahtipelaajaa-pihalle/",
+      "timestamp": 1796034772
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lisätietoja Alejandro Garnachon tilanteesta – siirto edessä?",
+      "url": "https://www.valioliiga.com/2026/11/30/lisatietoja-alejandro-garnachon-tilanteesta-siirto-edessa/",
+      "timestamp": 1796032723
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Henry Pattenin toiminnasta kova väite – Harri Heliövaara jäi täysin pimentoon",
+      "url": "https://www.suomitennis.com/2026/11/30/henry-pattenin-toiminnasta-kova-vaite-harri-heliovaara-jai-taysin-pimentoon/",
+      "timestamp": 1796032004
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Toni Koskelan Kalmar päätti kautensa hurjaan voittoon – ”Pelasimme todella hyvän pelin”",
+      "url": "https://www.suomifutis.com/2026/11/toni-koskelan-kalmar-paatti-kautensa-hurjaan-voittoon-pelasimme-todella-hyvan-pelin/",
+      "timestamp": 1796031949
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liiga-sopimus purettu – pitkäaikainen ulkomaalaisvahvistus sai lähteä",
+      "url": "https://www.leijonat.com/2026/11/30/liiga-sopimus-purettu-pitkaaikainen-ulkomaalaisvahvistus-sai-lahtea/",
+      "timestamp": 1796031016
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "UC: Jokerit luopumassa huippunimistään – neuvottelut käynnissä kulisseissa",
+      "url": "https://www.suomiurheilu.com/2026/11/uc-jokerit-luopumassa-huippunimistaan-neuvottelut-kaynnissa-kulisseissa/",
+      "timestamp": 1796030707
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "KalPa repi ulkomaalaisvahvistuksensa sopimuksen – tässä syy",
+      "url": "https://www.suomikiekko.com/2026/11/kalpa-repi-ulkomaalaisvahvistuksensa-sopimuksen-tassa-syy/",
+      "timestamp": 1796030006
+    },
+    {
+      "site": "Leijonat",
+      "title": "Lähde: Kultaleijona Sakari Manninen rustaamassa pitkän sopimuksen",
+      "url": "https://www.leijonat.com/2026/11/30/lahde-kultaleijona-sakari-manninen-rustaamassa-pitkan-sopimuksen/",
+      "timestamp": 1796029623
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lähde: Sakari Mannisen tulevaisuus ratkeamassa – pitkä sopimus lähellä",
+      "url": "https://www.suomikiekko.com/2026/11/lahde-sakari-mannisen-tulevaisuus-ratkeamassa-pitka-sopimus-lahella/",
+      "timestamp": 1796029276
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Utah Jazz hankki entisen tähtipelaajan – tällä ei suurimpia ongelmia korjata",
+      "url": "https://www.suomikoris.com/2026/11/30/utah-jazz-hankki-entisen-tahtipelaajan-talla-ei-suurimpia-ongelmia-korjata/",
+      "timestamp": 1796028757
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Käsittämättömässä vireessä oleva Donyell Malen jätti taakseen Serie A -legendat",
+      "url": "https://www.suomifutis.com/2026/11/kasittamattomassa-vireessa-oleva-donyell-malen-jatti-taakseen-serie-a-legendat/",
+      "timestamp": 1796027483
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Jokerit kaupannut kahta tähteään koko viikonlopun – nyt nappasi",
+      "url": "https://www.leijonat.com/2026/11/30/urheilucast-jokerit-kaupannut-kahta-tahteaan-koko-viikonlopun-nyt-nappasi/",
+      "timestamp": 1796026708
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Jokerit haluaa eroon kahdesta tähtihankinnastaan – nyt tärppäsi!",
+      "url": "https://www.suomikiekko.com/2026/11/urheilucast-jokerit-haluaa-eroon-kahdesta-tahtihankinnastaan-nyt-tarppasi/",
+      "timestamp": 1796026226
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Friedman: Vladimir Tarasenko neuvottelee NHL-paluusta – yksi kova vaatimus",
+      "url": "https://www.nhlsuomi.com/2026/11/30/friedman-vladimir-tarasenko-neuvottelee-nhl-paluusta-yksi-kova-vaatimus/",
+      "timestamp": 1796025844
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Bayern Münchenin kulttipelaaja valmiina palaamaan saksalaisjätin riveihin",
+      "url": "https://www.bundesliiga.com/2026/11/30/bayern-munchenin-kulttipelaaja-valmiina-palaamaan-saksalaisjatin-riveihin/",
+      "timestamp": 1796024951
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Lorenzo Musetti nousi sankariksi – Italia teki tennishistoriaa hurjassa finaalissa",
+      "url": "https://www.suomitennis.com/2026/11/30/lorenzo-musetti-nousi-sankariksi-italia-teki-tennishistoriaa-hurjassa-finaalissa/",
+      "timestamp": 1796023429
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaishiihtäjä romahti Rukalla – jäi kärjestä yli kuusi minuuttia: ”Nyt on aika vaikeaa”",
+      "url": "https://www.suomiurheilu.com/2026/11/suomalaishiihtaja-romahti-rukalla-jai-karjesta-yli-kuusi-minuuttia-nyt-on-aika-vaikeaa/",
+      "timestamp": 1796023320
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Cristiano Ronaldon poika harjoittelee ensimmäistä kertaa isänsä edustusjoukkueen kanssa",
+      "url": "https://www.suomifutis.com/2026/11/cristiano-ronaldon-poika-harjoittelee-ensimmaista-kertaa-isansa-edustusjoukkueen-kanssa/",
+      "timestamp": 1796022555
+    },
+    {
+      "site": "Leijonat",
+      "title": "Teuvo Teräväinen hurjasteli NHL:ssä – vaikea jakso sai komean päätöksen",
+      "url": "https://www.leijonat.com/2026/11/30/teuvo-teravainen-hurjasteli-nhlssa-vaikea-jakso-sai-komean-paatoksen/",
+      "timestamp": 1796019312
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Remi Lindholm Ylen uusista hiihtoasiantuntijoista – ”Parempi studiossa kuin ladulla”",
+      "url": "https://www.suomiurheilu.com/2026/11/remi-lindholm-ylen-uusista-hiihtoasiantuntijoista-parempi-studiossa-kuin-ladulla/",
+      "timestamp": 1796019300
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Teuvo Teräväiseltä kova tehoilta NHL:ssä – pitkä maaliton putki poikki",
+      "url": "https://www.suomikiekko.com/2026/11/teuvo-teravaiselta-kova-tehoilta-nhlssa-pitka-maaliton-putki-poikki/",
+      "timestamp": 1796019107
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lähde: Manchester United harkitsee Tottenhamissa sivuraiteille joutuneen pelaajan hankintaa",
+      "url": "https://www.valioliiga.com/2026/11/30/lahde-manchester-united-harkitsee-tottenhamissa-sivuraiteille-joutuneen-pelaajan-hankintaa/",
+      "timestamp": 1796019101
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Teuvo Teräväiseltä hurja tehoilta NHL:ssä – pitkä piina päättyi",
+      "url": "https://www.nhlsuomi.com/2026/11/30/teuvo-teravaiselta-hurja-tehoilta-nhlssa-pitka-piina-paattyi/",
+      "timestamp": 1796018704
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Giannis Antetokounmpo rikkoi 11 vuoden putkensa sekä LeBron Jamesin seuraennätyksen",
+      "url": "https://www.suomikoris.com/2026/11/30/giannis-antetokounmpo-rikkoi-11-vuoden-putkensa-seka-lebron-jamesin-seuraennatyksen/",
+      "timestamp": 1796018160
+    },
+    {
+      "site": "Leijonat",
+      "title": "Joona Luoto vaihtaa joukkuetta kesken kauden – tässä seuraava osoite",
+      "url": "https://www.leijonat.com/2026/11/30/joona-luoto-vaihtaa-joukkuetta-kesken-kauden-tassa-seuraava-osoite/",
+      "timestamp": 1796017203
+    },
+    {
+      "site": "LaLiiga",
+      "title": "AS: Real Madrid aikoo valittaa Jude Bellinghamin pelikiellosta",
+      "url": "https://www.laliiga.com/2026/11/30/as-real-madrid-aikoo-valittaa-jude-bellinghamin-pelikiellosta/",
+      "timestamp": 1796017079
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Joona Luoto vaihtaa maisemaa kesken kauden – tässä uusi osoite",
+      "url": "https://www.suomikiekko.com/2026/11/joona-luoto-vaihtaa-maisemaa-kesken-kauden-tassa-uusi-osoite/",
+      "timestamp": 1796016947
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Patrik Laineen moka oli liikaa vaimolle – ”Hän sai potkut”",
+      "url": "https://www.suomiurheilu.com/2026/11/patrik-laineen-moka-oli-liikaa-vaimolle-han-sai-potkut/",
+      "timestamp": 1796016845
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Susijengi isännöi Viroa MM-karsinnoissa – täältä lohkotilanne, kokoonpano ja tv-lähetykset",
+      "url": "https://www.suomikoris.com/2026/11/30/suomi-viro-koripallo/",
+      "timestamp": 1796013000
+    },
     {
       "site": "SuomiFutis",
       "title": "Lukas Hradeckyn Monaco mursi Lyonin kotitaian",
