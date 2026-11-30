@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:42:37.052403+00:00",
+  "updated": "2026-11-30T02:14:19.159315+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,36 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiFutis",
+      "title": "Lukas Hradeckyn Monaco mursi Lyonin kotitaian",
+      "url": "https://www.suomifutis.com/2026/11/lukas-hradeckyn-monaco-mursi-lyonin-kotitaian/",
+      "timestamp": 1795990265
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Giannis Antetokounmpon maajoukkueura uhkaa saada valtavan kolauksen",
+      "url": "https://www.suomikoris.com/2026/11/30/giannis-antetokounmpon-maajoukkueura-uhkaa-saada-valtavan-kolauksen/",
+      "timestamp": 1795989802
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Neymar saavutti hurjan rajapyykin",
+      "url": "https://www.suomifutis.com/2026/11/neymar-saavutti-hurjan-rajapyykin/",
+      "timestamp": 1795988058
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester Cityltä suolainen tiedote tuomaritoiminnasta",
+      "url": "https://www.valioliiga.com/2026/11/29/manchester-citylta-suolainen-tiedote-tuomaritoiminnasta/",
+      "timestamp": 1795987798
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Borussia Dortmundin komea putki tuli päätökseensä",
+      "url": "https://www.bundesliiga.com/2026/11/29/borussia-dortmundin-komea-putki-tuli-paatokseensa/",
+      "timestamp": 1795986377
+    },
     {
       "site": "Valioliiga",
       "title": "Peter Schmeichelin ennustus kävi toteen – näin Valioliiga selitti farssituomiota",
