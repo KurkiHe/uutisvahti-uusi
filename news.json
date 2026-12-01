@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:53:58.252583+00:00",
+  "updated": "2026-12-01T01:40:41.115558+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,222 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "Real Madridin kaatanutta Ville Koskea hehkutetaan: ”Ei kukaan suomalainen”",
+      "url": "https://www.laliiga.com/2026/11/30/real-madridin-kaatanutta-ville-koskea-hehkutetaan-ei-kukaan-suomalainen/",
+      "timestamp": 1796072833
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Virossa revitellään Susijengin kaadolla – ”Selkäsauna”",
+      "url": "https://www.suomikoris.com/2026/11/30/virossa-revitellaan-susijengin-kaadolla-selkasauna/",
+      "timestamp": 1796072280
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Huuhkajien EM-karsintalohko arvotaan – tämä pitää tietää",
+      "url": "https://www.suomifutis.com/2026/11/huuhkajien-em-karsintalohko-arvotaan-tama-pitaa-tietaa/",
+      "timestamp": 1796072216
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Boston Bruinsille jälleen karmea takaisku – tähtihyökkääjä pitkään sivussa",
+      "url": "https://www.nhlsuomi.com/2026/11/30/boston-bruinsille-jalleen-karmea-takaisku-tahtihyokkaaja-pitkaan-sivussa/",
+      "timestamp": 1796070352
+    },
+    {
+      "site": "Susijengi",
+      "title": "Haastattelu: Thomas Tumba avautui Susijengin heikosta ottelusta: ”Kun aloittaa pelin noin …”",
+      "url": "https://www.susijengi.com/haastattelu-thomas-tumba-avautui-susijengin-heikosta-ottelusta-kun-aloittaa-pelin-noin/",
+      "timestamp": 1796069193
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Haastattelu: Thomas Tumba latasi suorat sanat Viro-ottelusta: ”Me ei oltu valmiina taistelemaan”",
+      "url": "https://www.suomikoris.com/2026/11/30/haastattelu-thomas-tumba-latasi-suorat-sanat-viro-ottelusta-me-ei-oltu-valmiina-taistelemaan/",
+      "timestamp": 1796068526
+    },
+    {
+      "site": "Susijengi",
+      "title": "Tätä ei olla nähty yli 20 vuoteen – Viro dominoi Susijengiä Espoossa",
+      "url": "https://www.susijengi.com/tata-ei-olla-nahty-yli-20-vuoteen-viro-dominoi-susijengia-espoossa/",
+      "timestamp": 1796066429
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Energisesti pelannut Viro murskasi Suomen – MM-kisapaikka vielä täysin auki",
+      "url": "https://www.suomikoris.com/2026/11/30/energisesti-pelannut-viro-murskasi-suomen-mm-kisapaikka-viela-taysin-auki/",
+      "timestamp": 1796065934
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lähtöpassit! Perhetragedian kohdannut NHL-maalitykki siirtolistalle – seurapomolta riipaiseva ulostulo",
+      "url": "https://www.suomikiekko.com/2026/11/lahtopassit-nhlssa-39-maalia-tykittanyt-tahti-siirtolistalle-seurapomolta-riipaiseva-ulostulo/",
+      "timestamp": 1796065320
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Ei kai taas! Barcelonalle surkea tieto Frenkie de Jongista",
+      "url": "https://www.laliiga.com/2026/11/30/ei-kai-taas-barcelonalle-surkea-tieto-frenkie-de-jongista/",
+      "timestamp": 1796065043
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Lähtöpassit! NHL:n ex-maalipyssy siirtolistalle – GM:lta koskettavat sanat",
+      "url": "https://www.nhlsuomi.com/2026/11/30/lahtopassit-nhln-ex-maalipyssy-siirtolistalle-gmlta-koskettavat-sanat/",
+      "timestamp": 1796064638
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Manuel Neuer: Näin ura päättyy",
+      "url": "https://www.bundesliiga.com/2026/11/30/manuel-neuer-nain-ura-paattyy/",
+      "timestamp": 1796064609
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliigaseurassa kriisipalaveri: ”Oli pitkä tapaaminen”",
+      "url": "https://www.valioliiga.com/2026/11/30/valioliigaseurassa-kriisipalaveri-oli-pitka-tapaaminen/",
+      "timestamp": 1796062897
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "KooKoon synkkä kausi sai uuden kolauksen – varakapteeni kuukausiksi sivuun",
+      "url": "https://www.suomikiekko.com/2026/11/kookoon-synkka-kausi-sai-uuden-kolauksen-varakapteeni-kuukausiksi-sivuun/",
+      "timestamp": 1796060558
+    },
+    {
+      "site": "Leijonat",
+      "title": "KooKoolle karvas takaisku – Leijonat-puolustaja jopa neljä kuukautta sivussa",
+      "url": "https://www.leijonat.com/2026/11/30/kookoolle-karvas-takaisku-leijonat-puolustaja-jopa-nelja-kuukautta-sivussa/",
+      "timestamp": 1796057532
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Evander Kane järjesti show’n KHL-debyytissään",
+      "url": "https://www.nhlsuomi.com/2026/11/30/evander-kane-jarjesti-shown-khl-debyytissaan/",
+      "timestamp": 1796056754
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mauricio Pochettino luottaa saavansa vahvistuksia Manchester Unitediin tammikuussa",
+      "url": "https://www.valioliiga.com/2026/11/30/mauricio-pochettino-luottaa-saavansa-vahvistuksia-manchester-unitediin-tammikuussa/",
+      "timestamp": 1796055824
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Uusi supertähti? 21-vuotias maajoukkuemies solmi sopimuksen",
+      "url": "https://www.bundesliiga.com/2026/11/30/uusi-supertahti-21-vuotias-maajoukkuemies-solmi-sopimuksen/",
+      "timestamp": 1796055165
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Entinen KuPSin pelaaja vankeuteen useista seksuaalirikoksista",
+      "url": "https://www.suomifutis.com/2026/11/entinen-kupsin-pelaaja-vankeuteen-useista-seksuaalirikoksista/",
+      "timestamp": 1796054745
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Ismo Lehkoselta suorat sanat Patrik Laineen lähipiirille – ”100 miljoonaa dollaria jäi ottamatta”",
+      "url": "https://www.suomikiekko.com/2026/11/ismo-lehkoselta-suorat-sanat-patrik-laineen-lahipiirille-100-miljoonaa-dollaria-jai-ottamatta/",
+      "timestamp": 1796054697
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Linnan juhlat ja maailmancup osuivat päällekkäin – näin suomalaiset valitsivat",
+      "url": "https://www.suomiurheilu.com/2026/11/linnan-juhlat-ja-maailmancup-osuivat-paallekkain-nain-suomalaiset-valitsivat/",
+      "timestamp": 1796053200
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Sky: Mauricio Pochettino saamassa vahvistuksia tammikuussa – Man United valmis käyttämään paljon rahaa",
+      "url": "https://www.valioliiga.com/2026/11/30/sky-mauricio-pochettino-saamassa-vahvistuksia-tammikuussa-man-united-valmis-kayttamaan-paljon-rahaa/",
+      "timestamp": 1796051491
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Kaisa Mäkäräinen nosti esiin Suvi Minkkisen hiihtovauhdin – tilasto kertoo eron",
+      "url": "https://www.suomiurheilu.com/2026/11/kaisa-makarainen-nosti-esiin-suvi-minkkisen-hiihtovauhdin-tilasto-kertoo-eron/",
+      "timestamp": 1796050536
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Fantasy Premier League: GW 13 – näin päihität joulun otteluruuhkan",
+      "url": "https://www.valioliiga.com/2026/11/30/fantasy-premier-league-gw-13-nain-paihitat-joulun-otteluruuhkan/",
+      "timestamp": 1796049068
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Repikö Jurriën Timber vastustajaa hiuksista? Näin Arsenal-puolustaja vastasi",
+      "url": "https://www.valioliiga.com/2026/11/30/repiko-jurrien-timber-vastustajaa-hiuksista-nain-arsenal-puolustaja-vastasi/",
+      "timestamp": 1796048365
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Suomalaislupaus jyräsi pääsarjaan Slovakiassa – nyt edessä avainhetki ranking-jahtiin",
+      "url": "https://www.suomitennis.com/2026/11/30/suomalaislupaus-jyrasi-paasarjaan-slovakiassa-nyt-edessa-avainhetki-ranking-jahtiin/",
+      "timestamp": 1796046572
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Näin Antti Pennanen kommentoi Patrik Laineen tilannetta: ”Hankaluuksia on”",
+      "url": "https://www.nhlsuomi.com/2026/11/30/nain-antti-pennanen-kommentoi-patrik-laineen-tilannetta-hankaluuksia-on/",
+      "timestamp": 1796046546
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: Ilves-tähti vaihtaa maisemaa",
+      "url": "https://www.suomifutis.com/2026/11/virallista-ilves-tahti-vaihtaa-maisemaa/",
+      "timestamp": 1796045865
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Atlético yrittää saada ykköstopparinsa pelikuntoon Barcelona-otteluun mennessä",
+      "url": "https://www.laliiga.com/2026/11/30/atletico-yrittaa-saada-ykkostopparinsa-pelikuntoon-barcelona-otteluun-mennessa/",
+      "timestamp": 1796045008
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Kello käy: Simon Edvinssonista käydään kovaa kilpailua – yllätysseura lyömässä muut laudalta",
+      "url": "https://www.nhlsuomi.com/2026/11/30/kello-kay-simon-edvinssonista-kaydaan-kovaa-kilpailua-yllatysseura-lyomassa-muut-laudalta/",
+      "timestamp": 1796044869
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Patrik Bartosakilta lähti autokin – Pelicansin pukukopista tyly viesti",
+      "url": "https://www.leijonat.com/2026/11/30/urheilucast-patrik-bartosakilta-lahti-autokin-pelicansin-pukukopista-tyly-viesti/",
+      "timestamp": 1796043660
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Nyt Pelicans turvautui koviin keinoihin – ”Kellään ei ole Patrik Bartosakia ikävä”",
+      "url": "https://www.suomikiekko.com/2026/11/urheilucast-nyt-pelicans-turvautui-koviin-keinoihin-kellaan-ei-ole-patrik-bartosakia-ikava/",
+      "timestamp": 1796040900
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: Avainpelaaja jää TPS:ään",
+      "url": "https://www.suomifutis.com/2026/11/virallista-avainpelaaja-jaa-tpsaan/",
+      "timestamp": 1796040736
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Jättipotti karkasi amerikkalaislupaukselta – Jannik Sinnerin kohtalo toi yllättävän käänteen",
+      "url": "https://www.suomitennis.com/2026/11/30/jattipotti-karkasi-amerikkalaislupaukselta-jannik-sinnerin-kohtalo-toi-yllattavan-kaanteen/",
+      "timestamp": 1796040662
+    },
+    {
+      "site": "Leijonat",
+      "title": "Lähde: Tässä Jokereista lähtevän Maxime Fortierin seuraava osoite!",
+      "url": "https://www.leijonat.com/2026/11/30/lahde-tassa-jokereista-lahtevan-maxime-fortierin-seuraava-osoite/",
+      "timestamp": 1796040234
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lähde: Jokereista lähtevän Maxime Fortierin uusi seura selvillä!",
+      "url": "https://www.suomikiekko.com/2026/11/lahde-jokereista-lahtevan-maxime-fortierin-uusi-seura-selvilla/",
+      "timestamp": 1796040056
+    },
     {
       "site": "SuomiUrheilu",
       "title": "Iivo Niskanen avautui tilanteestaan somessa – tyly vitsi Rukan kisasta",
