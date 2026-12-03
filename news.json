@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:05:46.258466+00:00",
+  "updated": "2026-12-03T06:23:03.304483+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,282 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ylen tv-lähetyksistä kadonnut hiihtoasiantuntija – uusi työ!",
+      "url": "https://www.suomiurheilu.com/2026/12/ylen-tv-lahetyksista-kadonnut-hiihtoasiantuntija-uusi-tyo/",
+      "timestamp": 1796278664
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Laura Lahtinen MM-finaaliin! Alkuerissä syntyi myös kaksi uutta Suomen ennätystä",
+      "url": "https://www.suomiurheilu.com/2026/12/laura-lahtinen-mm-finaaliin-alkuerissa-syntyi-myos-kaksi-uutta-suomen-ennatysta/",
+      "timestamp": 1796277318
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Brasilian entinen maajoukkuepelaaja Palhinha on kuollut",
+      "url": "https://www.suomifutis.com/2026/12/brasilian-entinen-maajoukkuepelaaja-palhinha-on-kuollut/",
+      "timestamp": 1796251454
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Brentford nousi viime hetkillä tasoihin – Arsenalille jälleen pistemenetys",
+      "url": "https://www.valioliiga.com/2026/12/03/brentford-nousi-viime-hetkilla-tasoihin-arsenalille-jalleen-pistemenetys/",
+      "timestamp": 1796250907
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelona kaatoi Atléticon kärkikamppailussa – Lamine Yamal loukkaantui",
+      "url": "https://www.laliiga.com/2026/12/03/barcelona-kaatoi-atleticon-karkikamppailussa-lamine-yamal-loukkaantui/",
+      "timestamp": 1796250639
+    },
+    {
+      "site": "Valioliiga",
+      "title": "”Déjà-vu -Manchester United” taipui Newcastlen käsittelyssä",
+      "url": "https://www.valioliiga.com/2026/12/03/deja-vu-manchester-united-taipui-newcastlen-kasittelyssa/",
+      "timestamp": 1796250398
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Antetokounmpo teki sopimuksen Ruotsiin",
+      "url": "https://www.suomikoris.com/2026/12/02/antetokounmpo-teki-sopimuksen-ruotsiin/",
+      "timestamp": 1796248762
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Sensaatiomainen nousu! Chelsea iski kaksi maalia lisäajalla ja kaatoi Crystal Palacen",
+      "url": "https://www.valioliiga.com/2026/12/02/sensaatiomainen-nousu-chelsea-iski-kaksi-maalia-lisaajalla-ja-kaatoi-crystal-palacen/",
+      "timestamp": 1796248699
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester City nappasi tärkeät pisteet Leedsistä",
+      "url": "https://www.valioliiga.com/2026/12/02/manchester-city-nappasi-tarkeat-pisteet-leedsista/",
+      "timestamp": 1796248562
+    },
+    {
+      "site": "Valioliiga",
+      "title": "90+5! Bradley Barcola ratkaisi ottelun Anfieldillä viime hetkillä",
+      "url": "https://www.valioliiga.com/2026/12/02/905-bradley-barcola-ratkaisi-ottelun-anfieldilla-viime-hetkilla/",
+      "timestamp": 1796247242
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Mallorcan entinen ennätyshankinta Palhinha on kuollut",
+      "url": "https://www.laliiga.com/2026/12/02/mallorcan-entinen-ennatyshankinta-palhinha-on-kuollut/",
+      "timestamp": 1796247091
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Teemu Turunen tähtihyökkääjien lähdöstä: ”Meille kerrottiin, kun…”",
+      "url": "https://www.suomikiekko.com/2026/12/teemu-turunen-tahtihyokkaajien-lahdosta-meille-kerrottiin-kun/",
+      "timestamp": 1796244455
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Facundo Medinan vati nurin: Leverkusen-puolustaja teki harvinaisen hurjan tempun",
+      "url": "https://www.bundesliiga.com/2026/12/02/facundo-medinan-vati-nurin-leverkusen-puolustaja-teki-harvinaisen-hurjan-tempun/",
+      "timestamp": 1796244174
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Antonio Nusa hurjassa vireessä – kaksi Euroopan suurseuraa kiinnostunut norjalaistähdestä",
+      "url": "https://www.bundesliiga.com/2026/12/02/antonio-nusa-hurjassa-vireessa-kaksi-euroopan-suurseuraa-kiinnostunut-norjalaistahdesta/",
+      "timestamp": 1796244174
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid otti murskavoiton – José Mourinho laukoi jälleen kovia syytöksiä: ”Piilossa olevat kissat”",
+      "url": "https://www.laliiga.com/2026/12/02/real-madrid-otti-murskavoiton-jose-mourinho-laukoi-jalleen-kovia-syytoksia-piilossa-olevat-kissat/",
+      "timestamp": 1796244018
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jokereissa hurja pelaajaliikenne – nyt puhuu Juuso Hahl",
+      "url": "https://www.suomikiekko.com/2026/12/jokereissa-hurja-pelaajaliikenne-nyt-puhuu-juuso-hahl/",
+      "timestamp": 1796243835
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Bowen Byramin tilanteesta karu paljastus – NHL-sisäpiiriläiseltä pysäyttäviä tietoja",
+      "url": "https://www.nhlsuomi.com/2026/12/02/bowen-byramin-tilanteesta-karu-paljastus-nhl-sisapiirilaiselta-pysayttavia-tietoja/",
+      "timestamp": 1796242500
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Kaapo Kakon NHL-seuralle raju menetys – ykköspistemiehen kausi ohi",
+      "url": "https://www.suomikiekko.com/2026/12/kaapo-kakon-nhl-seuralle-raju-menetys-ykkospistemiehen-kausi-ohi/",
+      "timestamp": 1796241720
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Tahmeasti aloittanut Real Madrid heräsi toisella puoliskolla ja murskasi Real Sociedadin",
+      "url": "https://www.laliiga.com/2026/12/02/tahmeasti-aloittanut-real-madrid-herasi-toisella-puoliskolla-ja-murskasi-real-sociedadin/",
+      "timestamp": 1796241188
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Jos kehitys olisi lineaarista, tästä 14-vuotiaasta tulisi maailman paras pelaaja",
+      "url": "https://www.suomifutis.com/2026/12/jos-kehitys-olisi-lineaarista-tasta-14-vuotiaasta-tulisi-maailman-paras-pelaaja/",
+      "timestamp": 1796241000
+    },
+    {
+      "site": "LaLiiga",
+      "title": "La Liga -seura haluaa Matias Siltasen joukkuekaverin riveihinsä",
+      "url": "https://www.laliiga.com/2026/12/02/la-liga-seura-haluaa-matias-siltasen-joukkuekaverin-riveihinsa/",
+      "timestamp": 1796239155
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaisvalmentaja hurmaa NBA:ssa – nyt tuli arvostettu tunnustus",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaisvalmentaja-hurmaa-nbassa-nyt-tuli-arvostettu-tunnustus/",
+      "timestamp": 1796238747
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Pesti Sportissa jäi lyhyeksi – George Diaco löysi uuden seuran",
+      "url": "https://www.suomikiekko.com/2026/12/pesti-sportissa-jai-lyhyeksi-george-diaco-loysi-uuden-seuran/",
+      "timestamp": 1796238120
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Seattle Krakenille musertava takaisku – ykköspistemies viisi kuukautta sivussa",
+      "url": "https://www.nhlsuomi.com/2026/12/02/seattle-krakenille-musertava-takaisku-ykkospistemies-viisi-kuukautta-sivussa/",
+      "timestamp": 1796238114
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Maajoukkuetauko saatiin päätökseen – Salon Vilpas katkaisi Kataja Basketin voittoputken",
+      "url": "https://www.suomikoris.com/2026/12/02/maajoukkuetauko-saatiin-paatokseen-salon-vilpas-katkaisi-kataja-basketin-voittoputken/",
+      "timestamp": 1796236944
+    },
+    {
+      "site": "LaLiiga",
+      "title": "ESPN: Espanyolin maalitykki on Manchester Unitedin kiikarissa – sopimuksessa mielenkiintoinen pykälä",
+      "url": "https://www.laliiga.com/2026/12/02/espn-espanyolin-maalitykki-on-manchester-unitedin-kiikarissa-sopimuksessa-mielenkiintoinen-pykala/",
+      "timestamp": 1796236697
+    },
+    {
+      "site": "Leijonat",
+      "title": "Sami Vatanen teki historiaa Liigassa – seuralegenda jäi taakse",
+      "url": "https://www.leijonat.com/2026/12/02/sami-vatanen-teki-historiaa-liigassa-seuralegenda-jai-taakse/",
+      "timestamp": 1796235900
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelona-legenda ei fiilistele modernia jalkapalloa: ”Robottimaista”",
+      "url": "https://www.laliiga.com/2026/12/02/barcelona-legenda-ei-fiilistele-modernia-jalkapalloa-robottimaista/",
+      "timestamp": 1796235564
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Näkökulma: Onko Jokereiden toimisto umpikujassa?",
+      "url": "https://www.suomikiekko.com/2026/12/nakokulma-onko-jokereiden-toimisto-umpikujassa/",
+      "timestamp": 1796234243
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Patrik Lainetta ripittänyt ex-NHL-tähti iski jälleen – lataa rajun väitteen Matvei Mitshkovista",
+      "url": "https://www.nhlsuomi.com/2026/12/02/patrik-lainetta-ripittanyt-ex-nhl-tahti-iski-jalleen-lataa-rajun-vaitteen-matvei-mitshkovista/",
+      "timestamp": 1796233919
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Minja Korhonen palkittiin arvostetulla tunnustuksella – samalla jaettiin lähes miljoona euroa",
+      "url": "https://www.suomiurheilu.com/2026/12/minja-korhonen-palkittiin-arvostetulla-tunnustuksella-samalla-jaettiin-lahes-miljoona-euroa/",
+      "timestamp": 1796233450
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Leo Väisänen solmi pitkän jatkosopimuksen ruotsalaisseuran kanssa",
+      "url": "https://www.suomifutis.com/2026/12/leo-vaisanen-solmi-pitkan-jatkosopimuksen-ruotsalaisseuran-kanssa/",
+      "timestamp": 1796232890
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Ligue 1:n potentiaalinen uusi nimi saattaa huvittaa – jälleen hampurilaisravintola asialla",
+      "url": "https://www.suomifutis.com/2026/12/ligue-1n-uusi-nimi-saattaa-huvittaa-jalleen-hampurilaisravintola-asialla/",
+      "timestamp": 1796232563
+    },
+    {
+      "site": "Leijonat",
+      "title": "Iso paljastus Liiga-lisensseistä – päätöksiä joudutaan odottamaan ensi vuoteen",
+      "url": "https://www.leijonat.com/2026/12/02/iso-paljastus-liiga-lisensseista-paatoksia-joudutaan-odottamaan-ensi-vuoteen/",
+      "timestamp": 1796232274
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Neljä Valioliiga-seuraa kiinnostunut palkkaamaan Brasilian maajoukkuepelaajan, josta ei ole edes Wikipedia-sivua",
+      "url": "https://www.valioliiga.com/2026/12/02/nelja-valioliiga-seuraa-kiinnostunut-palkkaamaan-brasilian-maajoukkuepelaajan-josta-ei-ole-edes-wikipedia-sivua/",
+      "timestamp": 1796232016
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Tennistähti meni kihloihin valmentajansa kanssa – ilouutinen paljastui somessa",
+      "url": "https://www.suomitennis.com/2026/12/02/tennistahti-meni-kihloihin-valmentajansa-kanssa-ilouutinen-paljastui-somessa/",
+      "timestamp": 1796231245
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Ange Postecoglou kertoi jalkapallolegendan tunteikkaasta hetkestä: ”Cristianoa jännitti”",
+      "url": "https://www.suomifutis.com/2026/12/ange-postecoglou-kertoi-jalkapallolegendan-tunteikkaasta-hetkesta-cristianoa-jannitti/",
+      "timestamp": 1796229319
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Suomalaislupaus siirtyy Tšekin suurseuraan",
+      "url": "https://www.suomifutis.com/2026/12/suomalaislupaus-siirtyy-tsekin-suurseuraan/",
+      "timestamp": 1796228994
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Liverpoolin hankinta tyrmäsi Egyptin ulos U17-poikien MM-turnauksesta",
+      "url": "https://www.valioliiga.com/2026/12/02/liverpoolin-hankinta-tyrmasi-egyptin-ulos-u17-poikien-mm-turnauksesta/",
+      "timestamp": 1796228759
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madridin valitus Jude Bellinghamin punaisesta kortista ei mennyt läpi",
+      "url": "https://www.laliiga.com/2026/12/02/real-madridin-valitus-jude-bellinghamin-punaisesta-kortista-ei-mennyt-lapi/",
+      "timestamp": 1796227721
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Pelicans-pomo oikoo ruotsalaismedian kovia väitteitä: ”Kyse on siitä, että…”",
+      "url": "https://www.suomikiekko.com/2026/12/pelicans-pomo-oikoo-ruotsalaismedian-kovia-vaitteita-kyse-on-siita-etta/",
+      "timestamp": 1796227500
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ylen suosikkitoimittaja teki paluun kisoihin – ”Ammattilaisurani pahin loukkaantuminen”",
+      "url": "https://www.suomiurheilu.com/2026/12/ylen-suosikkitoimittaja-teki-paluun-kisoihin-ammattilaisurani-pahin-loukkaantuminen/",
+      "timestamp": 1796226581
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Hukatun huippulahjakkuuden kaikkien aikojen ennätys rikottiin",
+      "url": "https://www.suomifutis.com/2026/12/hukatun-huippulahjakkuuden-kaikkien-aikojen-ennatys-rikottiin/",
+      "timestamp": 1796225384
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Arda Güler on täysin poikkeuksellinen pelaaja – tilastot paljastavat historiallisen yhdistelmän",
+      "url": "https://www.laliiga.com/2026/12/02/arda-guler-on-taysin-poikkeuksellinen-pelaaja-tilastot-paljastavat-historiallisen-yhdistelman/",
+      "timestamp": 1796225259
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL-pomolta kova väite: Jääkiekko ajanut jo toisen jättiliigan ohi Pohjois-Amerikassa",
+      "url": "https://www.nhlsuomi.com/2026/12/02/nhl-pomolta-kova-vaite-nhl-ajanut-jo-toisen-jattiliigan-ohi-pohjois-amerikassa/",
+      "timestamp": 1796225100
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Copa del Reyssä nähtiin isoja yllätyksiä – neljä La Liga -seuraa laulukuoroon",
+      "url": "https://www.laliiga.com/2026/12/02/copa-del-reyssa-nahtiin-isoja-yllatyksia-nelja-la-liga-seuraa-laulukuoroon/",
+      "timestamp": 1796224255
+    },
     {
       "site": "SuomiKiekko",
       "title": "KalPan kohuhankinnalle lähtöpassit – asiantuntija paljasti räikeän ongelman",
