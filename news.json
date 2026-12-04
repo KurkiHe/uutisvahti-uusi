@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:12:48.011276+00:00",
+  "updated": "2026-12-04T18:02:29.242496+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,270 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Mauricio Pochettino kertoi mielipiteensä Man Unitedin putoamisuhasta",
+      "url": "https://www.valioliiga.com/2026/12/04/mauricio-pochettino-kertoi-mielipiteensa-man-unitedin-putoamisuhasta/",
+      "timestamp": 1796407093
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Chicago Blackhawksilta kova ratkaisu – entinen kärkivaraus kauppatavarana",
+      "url": "https://www.nhlsuomi.com/2026/12/04/chicago-blackhawksilta-kova-ratkaisu-entinen-karkivaraus-kauppatavarana/",
+      "timestamp": 1796404500
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "NHL:n mahtiseurasta tehtiin tähtitieteellinen ostotarjous – omistajilta täystyrmäys",
+      "url": "https://www.suomikiekko.com/2026/12/nhln-mahtiseurasta-tehtiin-tahtitieteellinen-ostotarjous-omistajilta-taystyrmays/",
+      "timestamp": 1796403900
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Xabi Alonso puhui asemastaan Chelsean päävalmentajana",
+      "url": "https://www.valioliiga.com/2026/12/04/xabi-alonso-puhui-asemastaan-chelsean-paavalmentajana/",
+      "timestamp": 1796403598
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Dopingista kärähtänyt Nick Kyrgios palaa tositoimiin",
+      "url": "https://www.suomitennis.com/2026/12/04/dopingista-karahtanyt-nick-kyrgios-palaa-tositoimiin/",
+      "timestamp": 1796402756
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Tottenham saa avainpelaajansa pelikuntoon Arsenal-derbyyn mennessä",
+      "url": "https://www.valioliiga.com/2026/12/04/tottenham-saa-avainpelaajansa-pelikuntoon-arsenal-derbyyn-mennessa/",
+      "timestamp": 1796400208
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mauricio Pochettino: Bruno Fernandesin pitäisi osoittaa enemmän empatiaa tuomareille",
+      "url": "https://www.valioliiga.com/2026/12/04/mauricio-pochettino-bruno-fernandesin-pitaisi-osoittaa-enemman-empatiaa-tuomareille/",
+      "timestamp": 1796398170
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Tappara vaarassa menettää ykköstykkinsä – Urheilucast: Toinenkin Liiga-seura kintereillä",
+      "url": "https://www.suomikiekko.com/2026/12/tappara-vaarassa-menettaa-ykkostykkinsa-urheilucast-toinenkin-liiga-seura-kintereilla/",
+      "timestamp": 1796397600
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Simon Edvinssonin paluu herättää ristiriitaisia tunteita – Detroitin tähdeltä suorat sanat",
+      "url": "https://www.nhlsuomi.com/2026/12/04/simon-edvinssonin-paluu-herattaa-ristiriitaisia-tunteita-detroitin-tahdelta-suorat-sanat/",
+      "timestamp": 1796397300
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Kohuturnaus Venäjällä veti tähtiä puoleensa – Ukraina jyrähti osallistujille",
+      "url": "https://www.suomitennis.com/2026/12/04/kohuturnaus-venajalla-veti-tahtia-puoleensa-ukraina-jyrahti-osallistujille/",
+      "timestamp": 1796396819
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mikel Arteta: Pienelle vastuulle jäänyt pelaaja jäämässä Arsenaliin",
+      "url": "https://www.valioliiga.com/2026/12/04/mikel-arteta-pienelle-vastuulle-jaanyt-pelaaja-jaamassa-arsenaliin/",
+      "timestamp": 1796396166
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Virallista: Liverpoolin superlupaus solmi pitkän jatkosopimuksen",
+      "url": "https://www.valioliiga.com/2026/12/04/virallista-liverpoolin-superlupaus-solmi-pitkan-jatkosopimuksen/",
+      "timestamp": 1796394344
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Tapparan kultakypärä kiinnostaa SHL:ssä – myös toinen Liiga-seura apajilla",
+      "url": "https://www.leijonat.com/2026/12/04/urheilucast-tapparan-kultakypara-kiinnostaa-shlssa-myos-toinen-liiga-seura-apajilla/",
+      "timestamp": 1796394334
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Roberto De Zerbi: Tottenham-pelaaja ei jätä joukkuetta tammikuussa – ”Miksi hänen pitäisi lähteä?”",
+      "url": "https://www.valioliiga.com/2026/12/04/roberto-de-zerbi-tottenham-pelaaja-ei-jata-joukkuetta-tammikuussa-miksi-hanen-pitaisi-lahtea/",
+      "timestamp": 1796393914
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "YLE: Miikka Muurinen sai tarpeekseen – näin hän vastaa vakaviin syytöksiin",
+      "url": "https://www.suomiurheilu.com/2026/12/yle-miikka-muurinen-sai-tarpeekseen-nain-han-vastaa-vakaviin-syytoksiin/",
+      "timestamp": 1796393872
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "TPS nostaa nuoren huippulupauksen Liigaan – tyrkyllä myös MM-kisoihin",
+      "url": "https://www.suomikiekko.com/2026/12/tps-nostaa-nuoren-huippulupauksen-liigaan-tyrkylla-myos-mm-kisoihin/",
+      "timestamp": 1796392920
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "AC Oululle tärkeä jatkosopimus",
+      "url": "https://www.suomifutis.com/2026/12/ac-oululle-tarkea-jatkosopimus/",
+      "timestamp": 1796392639
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Juuse Sarokselta harvinainen nollapeli NHL:ssä – suomalaislegenda jäi taakse",
+      "url": "https://www.nhlsuomi.com/2026/12/04/juuse-sarokselta-harvinainen-nollapeli-nhlssa-suomalaislegenda-jai-taakse/",
+      "timestamp": 1796391982
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man Cityssä voi käydä tammikuussa ovi – Enzo Maresca: ”En yllättyisi, jos…”",
+      "url": "https://www.valioliiga.com/2026/12/04/man-cityssa-voi-kayda-tammikuussa-ovi-enzo-maresca-en-yllattyisi-jos/",
+      "timestamp": 1796391446
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Enzo Maresca höyrysi edelleen Arsenal-pelin tapahtumista",
+      "url": "https://www.valioliiga.com/2026/12/04/enzo-maresca-hoyrysi-edelleen-arsenal-pelin-tapahtumista/",
+      "timestamp": 1796390400
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Minja Korhonen nousi palkintokorokkeelle – hurja loppukiritaistelu",
+      "url": "https://www.suomiurheilu.com/2026/12/minja-korhonen-nousi-palkintokorokkeelle-hurja-loppukiritaistelu/",
+      "timestamp": 1796390348
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Seiska: Maajoukkuekaverilta paljastus Remi Lindholmin baari-illoista – ”Ei se p*skaa ole puhunut”",
+      "url": "https://www.suomiurheilu.com/2026/12/seiska-maajoukkuekaverilta-paljastus-remi-lindholmin-baari-illoista-ei-se-pskaa-ole-puhunut/",
+      "timestamp": 1796389535
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "SaiPan kultakypärän ensi kauden osoite selvisi!",
+      "url": "https://www.suomikiekko.com/2026/12/saipan-kultakyparan-ensi-kauden-osoite-selvisi/",
+      "timestamp": 1796389060
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Perparim Hetemaj jatkaa HJK:ssa",
+      "url": "https://www.suomifutis.com/2026/12/perparim-hetemaj-jatkaa-hjkssa/",
+      "timestamp": 1796388364
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Minja Korhonen loistavissa asemissa – vain 13 sekuntia kärjestä",
+      "url": "https://www.suomiurheilu.com/2026/12/minja-korhonen-loistavissa-asemissa-vain-13-sekuntia-karjesta/",
+      "timestamp": 1796385958
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelonasta nousemassa jälleen uusi jalokivi – säkenöi MM-kisoissa",
+      "url": "https://www.laliiga.com/2026/12/04/barcelonasta-nousemassa-jalleen-uusi-jalokivi-sakenoi-mm-kisoissa/",
+      "timestamp": 1796385811
+    },
+    {
+      "site": "Leijonat",
+      "title": "SaiPa jysäytti kerralla kaksi merkittävää jatkosopimusta!",
+      "url": "https://www.leijonat.com/2026/12/04/saipa-jysaytti-kerralla-kaksi-merkittavaa-jatkosopimusta/",
+      "timestamp": 1796385807
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid solmi kapteeninsa kanssa pitkän jatkosopimuksen",
+      "url": "https://www.laliiga.com/2026/12/04/real-madrid-solmi-kapteeninsa-kanssa-pitkan-jatkosopimuksen/",
+      "timestamp": 1796385480
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Onko Juuso Hahlin asema turvattu? Näin jokeripomo kommentoi MTV:lle",
+      "url": "https://www.suomikiekko.com/2026/12/onko-juuso-hahlin-asema-turvattu-nain-jokeripomo-kommentoi-mtvlle/",
+      "timestamp": 1796385076
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Sonja Leinamo jatkaa hurjaa alkukauttaan – Suvi Minkkiselle jälleen pettymys",
+      "url": "https://www.suomiurheilu.com/2026/12/sonja-leinamo-jatkaa-hurjaa-alkukauttaan-suvi-minkkiselle-jalleen-pettymys/",
+      "timestamp": 1796384798
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Onko tässä NBA:n huonoin sopimus? Yli 50 miljoonaa kaudessa tienaava takamies pelaa surkeaa kautta",
+      "url": "https://www.suomikoris.com/2026/12/04/onko-tassa-nban-huonoin-sopimus-yli-50-miljoonaa-kaudessa-tienaava-takamies-pelaa-surkeaa-kautta/",
+      "timestamp": 1796383654
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Sebastian Ahon ketju hirmuiskussa! Jopa Connor McDavid jää taakse",
+      "url": "https://www.nhlsuomi.com/2026/12/04/sebastian-ahon-ketju-hirmuiskussa-jopa-connor-mcdavid-jaa-taakse/",
+      "timestamp": 1796383292
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Norjan hiihtomaajoukkueessa kuohuu – nuorelta tähdeltä suoraa puhetta",
+      "url": "https://www.suomiurheilu.com/2026/12/norjan-hiihtomaajoukkueessa-kuohuu-nuorelta-tahdelta-suoraa-puhetta/",
+      "timestamp": 1796382300
+    },
+    {
+      "site": "Huuhkajat",
+      "title": "Lassi Lappalaisen päättää pelaajauransa",
+      "url": "https://www.huuhkajat.com/2026/12/lassi-lappalaisen-paattaa-pelaajauransa/",
+      "timestamp": 1796381703
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valmentajalta kova kannanotto rasismitapaukseen – latasi kovaa kritiikkiä omille faneille",
+      "url": "https://www.valioliiga.com/2026/12/04/valmentajalta-kova-kannanotto-rasismitapaukseen-latasi-kovaa-kritiikkia-omille-faneille/",
+      "timestamp": 1796380960
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "LAFC haluaa pitää Leo Wallan – neuvottelut käynnissä",
+      "url": "https://www.suomifutis.com/2026/12/lafc-haluaa-pitaa-leo-wallan-neuvottelut-kaynnissa/",
+      "timestamp": 1796380755
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Dopingpannasta vapautunut hiihtotähti räväytti – Krista Pärmäkoski meni sanattomaksi",
+      "url": "https://www.suomiurheilu.com/2026/12/dopingpannasta-vapautunut-hiihtotahti-ravaytti-krista-parmakoski-meni-sanattomaksi/",
+      "timestamp": 1796380549
+    },
+    {
+      "site": "Leijonat",
+      "title": "Kärpät julkaisi ison sopimusuutisen: ”Paras paikka kehittyä”",
+      "url": "https://www.leijonat.com/2026/12/04/karpat-julkaisi-ison-sopimusuutisen-paras-paikka-kehittya/",
+      "timestamp": 1796380127
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Tilastot sen osoittavat: VAR:n onnistumisprosentti on huima",
+      "url": "https://www.suomifutis.com/2026/12/tilastot-sen-osoittavat-varn-onnistumisprosentti-on-huima/",
+      "timestamp": 1796379841
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Kärppien huippulupaukselle jatkosopimus!",
+      "url": "https://www.suomikiekko.com/2026/12/karppien-huippulupaukselle-jatkosopimus/",
+      "timestamp": 1796379490
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Lassi Lappalainen päättää pelaajauransa 28 vuoden iässä",
+      "url": "https://www.suomifutis.com/2026/12/lassi-lappalainen-paattaa-pelaajauransa-28-vuoden-iassa/",
+      "timestamp": 1796378903
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Trondheimissa nähtiin harvinaisen kova voittotaisto – Ruotsi juhli kärjessä",
+      "url": "https://www.suomiurheilu.com/2026/12/trondheimissa-nahtiin-harvinaisen-kova-voittotaisto-ruotsi-juhli-karjessa/",
+      "timestamp": 1796378716
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Vilma Nissinen sivakoi elämänsä hiihdon – ”Tuntui, että huippaa”",
+      "url": "https://www.suomiurheilu.com/2026/12/vilma-nissinen-sivakoi-elamansa-hiihdon-tuntui-etta-huippaa/",
+      "timestamp": 1796377429
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Norjan Kakkosessa hämmästyttävä vieraspelimatka – kolme rajanylitystä yhteen suuntaan",
+      "url": "https://www.suomifutis.com/2026/12/norjan-kakkosessa-hammastyttava-vieraspelimatka-kolme-rajanylitysta-yhteen-suuntaan/",
+      "timestamp": 1796377034
+    },
     {
       "site": "Valioliiga",
       "title": "Roberto De Zerbi Fulham-ottelun jälkeen – vaatii tähtipelaajaltaan enemmän",
