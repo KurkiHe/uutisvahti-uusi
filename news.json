@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:16:25.881699+00:00",
+  "updated": "2026-12-04T09:12:48.011276+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,210 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Roberto De Zerbi Fulham-ottelun jälkeen – vaatii tähtipelaajaltaan enemmän",
+      "url": "https://www.valioliiga.com/2026/12/04/roberto-de-zerbi-fulham-ottelun-jalkeen-vaatii-tahtipelaajaltaan-enemman/",
+      "timestamp": 1796373538
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Tapiolan Honka löysi korvaajan AJ Fergusonille – kokoonpanossa jo illan ottelussa",
+      "url": "https://www.suomikoris.com/2026/12/04/tapiolan-honka-loysi-korvaajan-aj-fergusonille-kokoonpanossa-jo-illan-ottelussa/",
+      "timestamp": 1796373375
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venäläishiihtäjä avautui Suomen tapahtumista – poliisi saapui paikalle",
+      "url": "https://www.suomiurheilu.com/2026/12/venalaishiihtaja-avautui-suomen-tapahtumista-poliisi-saapui-paikalle/",
+      "timestamp": 1796372965
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liiga-seuran pomo kertoo: tällainen vahvistus on hakusessa",
+      "url": "https://www.leijonat.com/2026/12/04/liiga-seuran-pomo-kertoo-tallainen-vahvistus-on-hakusessa/",
+      "timestamp": 1796372745
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Cesc Fàbregasille iso tunnustus Valioliigalta",
+      "url": "https://www.valioliiga.com/2026/12/04/cesc-fabregasille-iso-tunnustus-valioliigalta/",
+      "timestamp": 1796372699
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Olivier Nkamhouaan luotettiin kauden isoimmassa pelissä – Barcelona-uran paras peliaika",
+      "url": "https://www.suomikoris.com/2026/12/04/olivier-nkamhouaan-luotettiin-kauden-isoimmassa-pelissa-barcelona-uran-paras-peliaika/",
+      "timestamp": 1796372400
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "PSG:n kaatanut brasilialaisseura putosi pääsarjasta",
+      "url": "https://www.suomifutis.com/2026/12/psgn-kaatanut-brasilialaisseura-putosi-paasarjasta/",
+      "timestamp": 1796371174
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Jukka Jalonen paljasti suunnitelmansa Iltalehdelle",
+      "url": "https://www.suomiurheilu.com/2026/12/jukka-jalonen-paljasti-suunnitelmansa-iltalehdelle/",
+      "timestamp": 1796370900
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Ex-pelaaja haukkui Valioliiga-joukkueen ilmapiiriä myrkylliseksi – latasi kovia syytöksiä",
+      "url": "https://www.valioliiga.com/2026/12/04/ex-pelaaja-haukkui-valioliiga-joukkueen-ilmapiiria-myrkylliseksi-latasi-kovia-syytoksia/",
+      "timestamp": 1796370484
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Näkökulma: Detroit voitti 19 miljoonan dollarin kuseskelukilpailun",
+      "url": "https://www.nhlsuomi.com/2026/12/04/nakokulma-detroit-voitti-19-miljoonan-dollarin-kuseskelukilpailun/",
+      "timestamp": 1796369912
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "EM-kotikisojen menestys poikii suomalaiselle koripallolle miljoonapotin",
+      "url": "https://www.suomikoris.com/2026/12/04/em-kotikisojen-menestys-poikii-suomalaiselle-koripallolle-miljoonapotin/",
+      "timestamp": 1796369012
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester Unitedin lainapelaaja vaikeuksissa Hollannissa",
+      "url": "https://www.valioliiga.com/2026/12/04/manchester-unitedin-lainapelaaja-vaikeuksissa-hollannissa/",
+      "timestamp": 1796367737
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Detroit Red Wings päätyi kovaan ratkaisuun ruotsalaispuolustajansa kanssa",
+      "url": "https://www.suomikiekko.com/2026/12/detroit-red-wings-paatyi-kovaan-ratkaisuun-ruotsalaispuolustajansa-kanssa/",
+      "timestamp": 1796366596
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Trondheimin maailmancup perjantaina – ohjelma, tv-lähetysajat ja suomalaisten ennakko",
+      "url": "https://www.suomiurheilu.com/2026/12/trondheim-maailmancup-4-12-2026/",
+      "timestamp": 1796366439
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "ESPN julkaisi kauden ensimmäisen varausennakon – Miikka Muurisen sijoitus voi yllättää",
+      "url": "https://www.suomikoris.com/2026/12/04/espn-julkaisi-kauden-ensimmaisen-varausennakon-miikka-muurisen-sijoitus-voi-yllattaa/",
+      "timestamp": 1796366063
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Detroit Red Wings vastasi Seattle Krakenin tarjoukseen – Simon Edvinsson pysyy Detroitissa",
+      "url": "https://www.nhlsuomi.com/2026/12/04/detroit-red-wings-vastasi-seattle-krakenin-tarjoukseen-simon-edvinsson-pysyy-detroitissa/",
+      "timestamp": 1796364796
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "MLS uudistaa sarjajärjestelmänsä – konferenssit historiaan",
+      "url": "https://www.suomifutis.com/2026/12/mls-uudistaa-sarjajarjestelmansa-konferenssit-historiaan/",
+      "timestamp": 1796364658
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Näin kävi kauden ensimmäisessä El Clásicossa – suomalaisten kohtaamista joudutaan vielä odottamaan",
+      "url": "https://www.suomikoris.com/2026/12/04/nain-kavi-kauden-ensimmaisessa-el-clasicossa-suomalaisten-kohtaamista-joudutaan-viela-odottamaan/",
+      "timestamp": 1796364342
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen lohko selvillä lentopallon MM-kisoihin – vastaan asettuu täysin uusia vastustajia",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-lohko-lentopallon-mm-kisoissa-2027/",
+      "timestamp": 1796364048
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Sky: Real Madrid on kiinnostunut tästä huipputopparista – hinta ei olisi mahdoton",
+      "url": "https://www.laliiga.com/2026/12/04/sky-real-madrid-on-kiinnostunut-tasta-huipputopparista-hinta-ei-olisi-mahdoton/",
+      "timestamp": 1796363062
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Fantasy Premier League: GW 14 – myy, pidä, osta – kolmen tähtipelaajan kohtalo puntarissa",
+      "url": "https://www.valioliiga.com/2026/12/04/fantasy-premier-league-gw-14-myy-pida-osta-kolmen-tahtipelaajan-kohtalo-puntarissa/",
+      "timestamp": 1796362898
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Tottenhamille pettymys – ei toivottua tulosta Valioliigan ainoasta torstaipelistä",
+      "url": "https://www.valioliiga.com/2026/12/04/tottenhamille-pettymys-ei-toivottua-tulosta-valioliigan-ainoasta-torstaipelista/",
+      "timestamp": 1796335339
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Times: Manchester Cityn odotetaan häviävän valituksensa – tähän valmistaudutaan",
+      "url": "https://www.valioliiga.com/2026/12/03/times-manchester-cityn-odotetaan-haviavan-valituksensa-tahan-valmistaudutaan/",
+      "timestamp": 1796334797
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaiskaksikolta upea suoritus Pekingissä – finaalipaikat varmistuivat",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaiskaksikolta-upea-suoritus-pekingissa-finaalipaikat-varmistuivat/",
+      "timestamp": 1796332995
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Liverpoolin maali kuohuttaa – taas tuomarivirhe",
+      "url": "https://www.valioliiga.com/2026/12/03/liverpoolin-maali-kuohuttaa-taas-tuomarivirhe/",
+      "timestamp": 1796331620
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Colorado Avalanche: jatkosopimusuutinen!",
+      "url": "https://www.suomikiekko.com/2026/12/colorado-avalanche-jatkosopimusuutinen/",
+      "timestamp": 1796325793
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Karmea näky Trondheimissa – hiihtotähdet tyrmistyivät kisapaikalla",
+      "url": "https://www.suomiurheilu.com/2026/12/karmea-naky-trondheimissa-hiihtotahdet-tyrmistyivat-kisapaikalla/",
+      "timestamp": 1796324955
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Huh, mitkä nimilistat – Carlos Tévezin jäähyväisottelussa melkoisia legendoja",
+      "url": "https://www.suomifutis.com/2026/12/huh-mitka-nimilistat-carlos-tevezin-jaahyvaisottelussa-melkoisia-legendoja/",
+      "timestamp": 1796323366
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Sota muutti kaiken – tennistähti avasi eronsa kipeän taustan",
+      "url": "https://www.suomitennis.com/2026/12/03/sota-muutti-kaiken-tennistahti-avasi-eronsa-kipean-taustan/",
+      "timestamp": 1796323267
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Menettääkö Dortmund 17-vuotiaan huippulupauksensa Valioliigaan?",
+      "url": "https://www.bundesliiga.com/2026/12/03/menettaako-dortmund-17-vuotiaan-huippulupauksensa-valioliigaan/",
+      "timestamp": 1796321395
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Kaisa Mäkäräisen työt Ylellä vähenevät – tässä on hänen uusi pestinsä",
+      "url": "https://www.suomiurheilu.com/2026/12/kaisa-makaraisen-tyot-ylella-vahenevat-tassa-on-hanen-uusi-pestinsa/",
+      "timestamp": 1796320500
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Colorado Avalanche sorvasi jatkosopimuksen pakkijärkäleensä kanssa",
+      "url": "https://www.nhlsuomi.com/2026/12/03/colorado-avalanche-sorvasi-jatkosopimuksen-pakkijarkaleensa-kanssa/",
+      "timestamp": 1796320197
+    },
+    {
+      "site": "Leijonat",
+      "title": "Rauman Lukko menettää puolustajansa: korvaaja löytyi heti",
+      "url": "https://www.leijonat.com/2026/12/03/rauman-lukko-menettaa-puolustajansa-korvaaja-loytyi-heti/",
+      "timestamp": 1796319554
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lukossa pelaajaliikennettä: yksi pelaaja ulos, yksi sisään",
+      "url": "https://www.suomikiekko.com/2026/12/lukossa-pelaajaliikennetta-yksi-pelaaja-ulos-yksi-sisaan/",
+      "timestamp": 1796318326
+    },
     {
       "site": "Valioliiga",
       "title": "Mediaväite: 17-vuotias superlupaus Manchester Unitedin kiikarissa",
@@ -149,7 +353,7 @@
     },
     {
       "site": "SuomiTennis",
-      "title": "Harri Heliövaaralle tyly yllätys – vuoden urheilija jätettiin Linnan ulkopuolelle",
+      "title": "MTV: Harri Heliövaaralle tyly yllätys – vuoden urheilija jätettiin Linnan ulkopuolelle",
       "url": "https://www.suomitennis.com/2026/12/03/harri-heliovaaralle-tyly-yllatys-vuoden-urheilija-jatettiin-linnan-ulkopuolelle/",
       "timestamp": 1796302823
     },
