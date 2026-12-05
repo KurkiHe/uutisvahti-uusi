@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:29:54.655637+00:00",
+  "updated": "2026-12-05T23:26:28.563859+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,84 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "Raphinha jatkoi maalitehtailuaan – kasassa nyt käsittämätön lukema",
+      "url": "https://www.laliiga.com/2026/12/06/raphinha-jatkoi-maalitehtailuaan-kasassa-nyt-kasittamaton-lukema/",
+      "timestamp": 1796508890
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester City menetti voiton kammottavaan sekoiluun",
+      "url": "https://www.valioliiga.com/2026/12/06/manchester-city-menetti-voiton-kammottavaan-sekoiluun/",
+      "timestamp": 1796508523
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Nyt puhuu mielenosoittajien kanssa neuvotellut Mauricio Pochettino – kritisoi voimakkaasti Valioliigaa",
+      "url": "https://www.valioliiga.com/2026/12/05/nyt-puhuu-mielenosoittajien-kanssa-neuvotellut-mauricio-pochettino-kritisoi-voimakkaasti-valioliigaa/",
+      "timestamp": 1796504376
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tällaista ei ole nähty yli 18 vuoteen – Emil Larmi laukoi maalin SHL:ssä!",
+      "url": "https://www.leijonat.com/2026/12/05/tallaista-ei-ole-nahty-yli-18-vuoteen-emil-larmi-laukoi-maalin-shlssa/",
+      "timestamp": 1796502972
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Huima temppu! Suomalaisvahti Emil Larmi teki maalin Ruotsissa",
+      "url": "https://www.suomikiekko.com/2026/12/huima-temppu-suomalaisvahti-emil-larmi-teki-maalin-ruotsissa/",
+      "timestamp": 1796502594
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Buffalo Sabresille tipahti surkeita uutisia",
+      "url": "https://www.nhlsuomi.com/2026/12/05/buffalo-sabresille-tipahti-surkeita-uutisia/",
+      "timestamp": 1796500916
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Thomas Frank ei voinut käsittää jumbojoukkueensa karmeaa sulamista: ”En ole koskaan kokenut tällaista”",
+      "url": "https://www.valioliiga.com/2026/12/05/thomas-frank-ei-voinut-kasittaa-jumbojoukkueensa-karmeaa-sulamista-en-ole-koskaan-kokenut-tallaista/",
+      "timestamp": 1796500621
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaisvahti teki jotain käsittämätöntä",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaisvahti-teki-jotain-kasittamatonta-ruotsissa-ei-nahty-tata-18-vuoteen/",
+      "timestamp": 1796500416
+    },
+    {
+      "site": "Leijonat",
+      "title": "Huippukautta pelaava Roby Järventie: jättimäinen sopimus taskuun!",
+      "url": "https://www.leijonat.com/2026/12/05/huippukautta-pelaava-roby-jarventie-jattimainen-sopimus-taskuun/",
+      "timestamp": 1796499307
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Hirmuvireinen Roby Järventie solmi jättisopimuksen!",
+      "url": "https://www.suomikiekko.com/2026/12/hirmuvireinen-roby-jarventie-solmi-jattisopimuksen/",
+      "timestamp": 1796498910
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "MM-kotiavaus sai unelmalähdön – Suomi murskasi Sveitsin",
+      "url": "https://www.suomiurheilu.com/2026/12/mm-kotiavaus-sai-unelmalahdon-suomi-murskasi-sveitsin/",
+      "timestamp": 1796498791
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Pitkä piina on ohi! Manchester United voitti Valioliigassa",
+      "url": "https://www.valioliiga.com/2026/12/05/pitka-piina-on-ohi-manchester-united-voitti-valioliigassa/",
+      "timestamp": 1796496451
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Abdul Husseinille toinen UFC-voitto – ottelua edelsi koominen moka",
+      "url": "https://www.suomiurheilu.com/2026/12/abdul-husseinille-toinen-ufc-voitto-ottelua-edelsi-koominen-moka/",
+      "timestamp": 1796494005
+    },
     {
       "site": "Valioliiga",
       "title": "Manchester United oli lähellä pudota Valioliigan jumboksi – Crystal Palacelta jälleen todella karu sulaminen",
