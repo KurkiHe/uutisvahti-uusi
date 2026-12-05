@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:52:15.569648+00:00",
+  "updated": "2026-12-05T08:38:24.900126+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,108 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Manchester Unitedin hyökkääjä vaihtamassa maisemaa? Herättää kiinnostusta Italiassa",
+      "url": "https://www.valioliiga.com/2026/12/05/manchester-unitedin-hyokkaaja-vaihtamassa-maisemaa-herattaa-kiinnostusta-italiassa/",
+      "timestamp": 1796459739
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Vanha rangaistus vainoaa Ruotsin tähteä – toinen virhe tietäisi katastrofia",
+      "url": "https://www.suomiurheilu.com/2026/12/vanha-rangaistus-vainoaa-ruotsin-tahtea-toinen-virhe-tietaisi-katastrofia/",
+      "timestamp": 1796459237
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Fabian Hürzeler vaatii selkeyttä käsivirheisiin – esitti vaatimuksen Valioliigalle",
+      "url": "https://www.valioliiga.com/2026/12/05/fabia-hurzeler-vaatii-selkeytta-kasivirheisiin-esitti-vaatimuksen-valioliigalle/",
+      "timestamp": 1796459127
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Alan Shearer: Tämä Manchester United on huonoin vuosikymmeniin",
+      "url": "https://www.valioliiga.com/2026/12/05/alan-shearer-tama-manchester-united-on-huonoin-vuosikymmeniin/",
+      "timestamp": 1796457145
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Olli Jokinen sai heti kuulla kunniansa Sveitsissä",
+      "url": "https://www.suomikiekko.com/2026/12/olli-jokinen-sai-heti-kuulla-kunniansa-sveitsissa/",
+      "timestamp": 1796456700
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Taika Koilahti löi siivet poikki huhuilta – toimittajan kysymys sai urheilijan hämilleen",
+      "url": "https://www.suomiurheilu.com/2026/12/taika-koilahti-loi-siivet-poikki-huhuilta-toimittajan-kysymys-sai-urheilijan-hamilleen/",
+      "timestamp": 1796456700
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Kuura Koivisto teki sen – uran ensimmäinen palkintokorokesijoitus",
+      "url": "https://www.suomiurheilu.com/2026/12/kuura-koivisto-teki-sen-uran-ensimmainen-palkintokorokesijoitus/",
+      "timestamp": 1796456143
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:ssä miljoonamiehet vaihtoon – Winnipeg ja Nashville kaupoilla!",
+      "url": "https://www.nhlsuomi.com/2026/12/05/nhlssa-miljoonamiehet-vaihtoon-winnipeg-ja-nashville-kaupoilla/",
+      "timestamp": 1796456100
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Andoni Iraola ei suostunut myöntämään tuomarivirhettä",
+      "url": "https://www.valioliiga.com/2026/12/05/andoni-iraola-ei-suostunut-myontamaan-tuomarivirhetta/",
+      "timestamp": 1796455523
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Jamie Carragher Manchester Unitedista: ”Jos pelipaidassa ei olisi heidän, vaan jonkun toisen logo, niin…”",
+      "url": "https://www.valioliiga.com/2026/12/05/jamie-carragher-manchester-unitedista-jos-pelipaidassa-ei-olisi-heidan-vaan-jonkun-toisen-logo-niin/",
+      "timestamp": 1796455328
+    },
+    {
+      "site": "Leijonat",
+      "title": "Näin Olli Jokisen debyytti Sveitsissä meni – ”Täydellinen mahalasku”",
+      "url": "https://www.leijonat.com/2026/12/05/nain-olli-jokisen-debyytti-sveitsissa-meni-taydellinen-mahalasku/",
+      "timestamp": 1796454482
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Nyt tärppäsi – Vladimir Tarasenko palaa NHL:ään!",
+      "url": "https://www.suomikiekko.com/2026/12/nyt-tarppasi-vladimir-tarasenko-palaa-nhlaan/",
+      "timestamp": 1796453235
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Vladimir Tarasenko: uusi NHL-seura!",
+      "url": "https://www.nhlsuomi.com/2026/12/05/vladimir-tarasenko-uusi-nhl-seura/",
+      "timestamp": 1796452969
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Joel Pohjanpalo valmis vaihtamaan suuret maalimäärät sarjanousuun: ”Allekirjoittaisin sen välittömästi”",
+      "url": "https://www.suomifutis.com/2026/12/joel-pohjanpalo-valmis-vaihtamaan-suuret-maalimaarat-sarjanousuun-allekirjoittaisin-sen-valittomasti/",
+      "timestamp": 1796452475
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Olli Jokisella synkkä debyytti Sveitsissä – ”Täysi pannukakku”",
+      "url": "https://www.suomiurheilu.com/2026/12/olli-jokisella-synkka-debyytti-sveitsissa-taysi-pannukakku/",
+      "timestamp": 1796451799
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "MTV: Pikkuhuuhkajien hyökkääjä siirtymässä ulkomaille",
+      "url": "https://www.suomifutis.com/2026/12/mtv-pikkuhuuhkajien-hyokkaaja-siirtymassa-ulkomaille/",
+      "timestamp": 1796451218
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Trondheimin maailmancup tänään: sprintti, yhdistetty, tv-lähetykset – seuraa näitä suomalaisia",
+      "url": "https://www.suomiurheilu.com/2026/12/trondheim-hiihto-tanaan/",
+      "timestamp": 1796447802
+    },
     {
       "site": "SuomiKoris",
       "title": "NBA-joukkueessa kuohuu – tähtipelaajia kaupan ja valmentajapotkut",
