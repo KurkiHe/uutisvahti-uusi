@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:38:24.900126+00:00",
+  "updated": "2026-12-05T17:29:54.655637+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,234 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Manchester United oli lähellä pudota Valioliigan jumboksi – Crystal Palacelta jälleen todella karu sulaminen",
+      "url": "https://www.valioliiga.com/2026/12/05/manchester-united-oli-lahella-pudota-valioliigan-jumboksi-crystal-palacelta-jalleen-todella-karu-sulaminen/",
+      "timestamp": 1796490011
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liigasta tuttu suomalaistähti sai huippu-uutisen – NHL kutsuu!",
+      "url": "https://www.leijonat.com/2026/12/05/liigasta-tuttu-suomalaistahti-sai-huippu-uutisen-nhl-kutsuu/",
+      "timestamp": 1796489504
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Edmontoniin uusi suomalainen – entinen TPS-tähti sai NHL-kutsun!",
+      "url": "https://www.suomikiekko.com/2026/12/edmontoniin-uusi-suomalainen-entinen-tps-tahti-sai-nhl-kutsun/",
+      "timestamp": 1796489193
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Ornstein: La Liga -luotsi kieltäytyi kunniasta valmentaa kotimaataan",
+      "url": "https://www.laliiga.com/2026/12/05/ornstein-la-liga-luotsi-kieltaytyi-kunniasta-valmentaa-kotimaataan/",
+      "timestamp": 1796489135
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Huippu-uutinen! Edmonton kutsui suomalaislupauksen ensimmäistä kertaa NHL:ään",
+      "url": "https://www.nhlsuomi.com/2026/12/05/huippu-uutinen-edmonton-kutsui-suomalaislupauksen-ensimmaista-kertaa-nhlaan/",
+      "timestamp": 1796488881
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Urheilucast: Jori Lehterä tekee yllätyspaluun – uusi seura löytyi nopeasti",
+      "url": "https://www.suomiurheilu.com/2026/12/urheilucast-jori-lehtera-tekee-yllatyspaluun-uusi-seura-loytyi-nopeasti/",
+      "timestamp": 1796488689
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Jori Lehterä palaa Liigaan – tässä loppukauden seura!",
+      "url": "https://www.leijonat.com/2026/12/05/urheilucast-jori-lehtera-palaa-liigaan-tassa-loppukauden-seura/",
+      "timestamp": 1796486821
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Pierre-Emerick Aubameyang ratkaisi sarjanousijoiden taiston",
+      "url": "https://www.laliiga.com/2026/12/05/pierre-emerick-aubameyang-ratkaisi-sarjanousijoiden-taiston/",
+      "timestamp": 1796486755
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Jori Lehterä palaa kaukaloon – Liiga-sopimus purkissa!",
+      "url": "https://www.suomikiekko.com/2026/12/urheilucast-jori-lehtera-palaa-kaukaloon-liiga-sopimus-purkissa/",
+      "timestamp": 1796486438
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mitta täyttyi – Bruno Fernandes antoi haastattelun turhautuneena Manchester Unitedin protestien jälkeen: ”Anteeksi”",
+      "url": "https://www.valioliiga.com/2026/12/05/mitta-tayttyi-bruno-fernandes-antoi-haastattelun-turhautuneena-manchester-unitedin-protestien-jalkeen-anteeksi/",
+      "timestamp": 1796486422
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester Unitedin kohupelistä tuli nyt ratkaisu",
+      "url": "https://www.valioliiga.com/2026/12/05/manchester-unitedin-kohupelista-tuli-nyt-ratkaisu/",
+      "timestamp": 1796485867
+    },
+    {
+      "site": "Leijonat",
+      "title": "JYP rysäytti ison sopimusuutisen – kiinnitti kanadalaisen tehomiehen",
+      "url": "https://www.leijonat.com/2026/12/05/jyp-rysaytti-ison-sopimusuutisen-kiinnitti-kanadalaisen-tehomiehen/",
+      "timestamp": 1796485717
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "JYP julkisti kovan sopimusuutisen kesken Ilves-ottelun!",
+      "url": "https://www.suomikiekko.com/2026/12/jyp-julkisti-kovan-sopimusuutisen-kesken-ilves-ottelun/",
+      "timestamp": 1796485437
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Diego Simeone on lähestymässä poikkeuksellista tilannetta Atlético Madridissa",
+      "url": "https://www.laliiga.com/2026/12/05/diego-simeone-on-lahestymassa-poikkeuksellista-tilannetta-atletico-madridissa/",
+      "timestamp": 1796484754
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Uutta tietoa Manchester Unitedin kohuottelusta – tämä on nyt tilanne",
+      "url": "https://www.valioliiga.com/2026/12/05/uutta-tietoa-manchester-unitedin-kohuottelusta-tama-on-nyt-tilanne/",
+      "timestamp": 1796484213
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuorten Leijonien tähdelle uusi sopimus Ruotsin huippuseuraan: ”Kehittynyt valtavasti”",
+      "url": "https://www.leijonat.com/2026/12/05/nuorten-leijonien-tahdelle-uusi-sopimus-ruotsin-huippuseuraan-kehittynyt-valtavasti/",
+      "timestamp": 1796484122
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Suomen superlupaukselle uusi sopimus – ura jatkuu Ruotsin huippuseurassa",
+      "url": "https://www.suomikiekko.com/2026/12/suomen-superlupaukselle-uusi-sopimus-ura-jatkuu-ruotsin-huippuseurassa/",
+      "timestamp": 1796483776
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Uskomaton näky Manchesterissa – muut valioliigaseurat naljailevat Unitedille protesteista",
+      "url": "https://www.valioliiga.com/2026/12/05/uskomaton-naky-manchesterissa-muut-valioliigaseurat-naljailevat-unitedille-protesteista/",
+      "timestamp": 1796482963
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Chelsea tyrmäsi Liverpoolin",
+      "url": "https://www.valioliiga.com/2026/12/05/chelsea-tyrmasi-liverpoolin/",
+      "timestamp": 1796482724
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchesterissa täysi kaaos – Valioliiga-ottelu viivästyy",
+      "url": "https://www.valioliiga.com/2026/12/05/manchesterissa-taysi-kaaos-valioliiga-ottelu-viivastyy/",
+      "timestamp": 1796481601
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ässille tipahti huippu-uutinen!",
+      "url": "https://www.leijonat.com/2026/12/05/assille-tipahti-huippu-uutinen/",
+      "timestamp": 1796477827
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Ässille kova vahvistus!",
+      "url": "https://www.suomikiekko.com/2026/12/assille-kova-vahvistus/",
+      "timestamp": 1796477662
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man Unitedin kannattajilta raju tempaus – Mauricio Pochettino joutui keskelle hurjaa tilannetta",
+      "url": "https://www.valioliiga.com/2026/12/05/man-unitedin-kannattajilta-raju-tempaus-mauricio-pochettino-joutui-keskelle-hurjaa-tilannetta/",
+      "timestamp": 1796477380
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man Unitedin kannattajat yrittivät estää pelaajia lähtemästä otteluun",
+      "url": "https://www.valioliiga.com/2026/12/05/man-unitedin-kannattajat-yrittivat-estaa-pelaajia-lahtemasta-otteluun/",
+      "timestamp": 1796475823
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Sonja Leinamon ammunta takkusi – silti syntyi uran paras sijoitus",
+      "url": "https://www.suomiurheilu.com/2026/12/sonja-leinamon-ammunta-takkusi-silti-syntyi-uran-paras-sijoitus/",
+      "timestamp": 1796474662
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Yle: Miikka Muurinen harkitsee kohustaan oikeusjuttua",
+      "url": "https://www.suomikoris.com/2026/12/05/yle-miikka-muurinen-harkitsee-kohustaan-oikeusjuttua/",
+      "timestamp": 1796474242
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man Unitedin kannattajat osoittivat mieltään – ”Yksi lähtenyt, neljä jäljellä”",
+      "url": "https://www.valioliiga.com/2026/12/05/man-unitedin-kannattajilta-tyly-viesti-yksi-lahtenyt-nelja-jaljella/",
+      "timestamp": 1796473557
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Tennistähden haastattelu kuohuttaa maailmalla – ”Absoluuttinen katastrofi”",
+      "url": "https://www.suomitennis.com/2026/12/05/tennistahden-haastattelu-kuohuttaa-maailmalla-absoluuttinen-katastrofi/",
+      "timestamp": 1796472333
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ilkka Herola hiihti mukaan kärkitaistoon Trondheimissa",
+      "url": "https://www.suomiurheilu.com/2026/12/ilkka-herola-hiihti-mukaan-karkitaistoon-trondheimissa/",
+      "timestamp": 1796470959
+    },
+    {
+      "site": "Leijonat",
+      "title": "Lehti: Kärpät nappasi KalPan viime kauden pistetykin!",
+      "url": "https://www.leijonat.com/2026/12/05/lehti-karpat-nappasi-kalpan-viime-kauden-pistetykin/",
+      "timestamp": 1796468933
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lehtitieto: Kärpät kaappasi tutun Liiga-pistetykin!",
+      "url": "https://www.suomikiekko.com/2026/12/lehtitieto-karpat-kaappasi-tutun-liiga-pistetykin/",
+      "timestamp": 1796468568
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Trondheimin sprinttikarsinnassa jättiyllätys – Kläbokin jäi kauas voittajasta",
+      "url": "https://www.suomiurheilu.com/2026/12/trondheimin-sprinttikarsinnassa-jattiyllatys-klabokin-jai-kauas-voittajasta/",
+      "timestamp": 1796466515
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venäläishiihtäjä ilmestyi Trondheimiin – taustalla erikoinen erikoislupa",
+      "url": "https://www.suomiurheilu.com/2026/12/venalaishiihtaja-ilmestyi-trondheimiin-taustalla-erikoinen-erikoislupa/",
+      "timestamp": 1796465400
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelonan urheilujohtaja puhui tammikuun siirtoikkunasta",
+      "url": "https://www.laliiga.com/2026/12/05/barcelonan-urheilujohtaja-puhui-tammikuun-siirtoikkunasta/",
+      "timestamp": 1796465334
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaishiihtäjälle kirvelevä pettymys Trondheimissa – vain kaksi jatkoon",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaishiihtajalle-kirveleva-pettymys-trondheimissa-vain-kaksi-jatkoon/",
+      "timestamp": 1796464362
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Minja Korhonen nousi iskuasemaan Trondheimissa – asiantuntija yllättyi yhdestä asiasta",
+      "url": "https://www.suomiurheilu.com/2026/12/minja-korhonen-nousi-iskuasemaan-trondheimissa-asiantuntija-yllattyi-yhdesta-asiasta/",
+      "timestamp": 1796462541
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Valencian maratonilla muhii jättipaukku – sääennuste tuo synkkiä uutisia",
+      "url": "https://www.suomiurheilu.com/2026/12/valencian-maratonilla-muhii-jattipaukku-saaennuste-tuo-synkkia-uutisia/",
+      "timestamp": 1796462520
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Sami Jauhojärvi vakuuttui suomalaisen huippusuorituksesta – MM-paikka jo selvä?",
+      "url": "https://www.suomiurheilu.com/2026/12/sami-jauhojarvi-vakuuttui-suomalaisen-huippusuorituksesta-mm-paikka-jo-selva/",
+      "timestamp": 1796461692
+    },
     {
       "site": "Valioliiga",
       "title": "Manchester Unitedin hyökkääjä vaihtamassa maisemaa? Herättää kiinnostusta Italiassa",
