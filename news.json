@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:02:29.242496+00:00",
+  "updated": "2026-12-05T00:52:15.569648+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,54 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKoris",
+      "title": "NBA-joukkueessa kuohuu – tähtipelaajia kaupan ja valmentajapotkut",
+      "url": "https://www.suomikoris.com/2026/12/05/nba-joukkueessa-kuohuu-tahtipelaajia-kaupan-ja-valmentajapotkut/",
+      "timestamp": 1796425057
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Antti Suomelalle upeita uutisia Sveitsistä – pitkä sopimus",
+      "url": "https://www.suomikiekko.com/2026/12/antti-suomelalle-upeita-uutisia-sveitsista-pitka-sopimus/",
+      "timestamp": 1796416500
+    },
+    {
+      "site": "Leijonat",
+      "title": "Antti Suomela: ensi kauden joukkue selvillä",
+      "url": "https://www.leijonat.com/2026/12/04/antti-suomela-ensi-kauden-joukkue-selvilla/",
+      "timestamp": 1796413856
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Simon Edvinssonin kohuun uusi käänne – Detroit-pomo paljasti jättitarjouksen!",
+      "url": "https://www.suomikiekko.com/2026/12/simon-edvinssonin-kohuun-uusi-kaanne-detroit-pomo-paljasti-jattitarjouksen/",
+      "timestamp": 1796412900
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Boston Bruinsista tehtiin posketon tarjous – taustalla Valioliiga-jätin omistaja",
+      "url": "https://www.nhlsuomi.com/2026/12/04/boston-bruinsista-tehtiin-posketon-tarjous-taustalla-valioliiga-jatin-omistaja/",
+      "timestamp": 1796411700
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Vilma Nissinen teki sen, mistä oli vain haaveillut – nyt tavoitteet menevät uusiksi",
+      "url": "https://www.suomiurheilu.com/2026/12/vilma-nissinen-teki-sen-mista-oli-vain-haaveillut-nyt-tavoitteet-menevat-uusiksi/",
+      "timestamp": 1796411020
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Katso: Copa del Reyn kolmannen kierroksen otteluparit arvottu",
+      "url": "https://www.laliiga.com/2026/12/04/katso-copa-del-reyn-kolmannen-kierroksen-otteluparit-arvottu/",
+      "timestamp": 1796410471
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Tottenham-tähti oli puolitoista vuotta sivussa pelikentiltä: ”Sitä miettii, miten tämä voi tapahtua minulle”",
+      "url": "https://www.valioliiga.com/2026/12/04/tottenham-tahti-oli-puolitoista-vuotta-sivussa-pelikentilta-sita-miettii-miten-tama-voi-tapahtua-minulle/",
+      "timestamp": 1796408782
+    },
     {
       "site": "Valioliiga",
       "title": "Mauricio Pochettino kertoi mielipiteensä Man Unitedin putoamisuhasta",
