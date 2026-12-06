@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:43:48.976409+00:00",
+  "updated": "2026-12-06T21:32:18.001060+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,192 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "José Mourinho vihjasi La Ligan ratkenneen jo ennen kauden alkua",
+      "url": "https://www.laliiga.com/2026/12/06/jose-mourinho-vihjasi-la-ligan-ratkenneen-jo-ennen-kauden-alkua/",
+      "timestamp": 1796590894
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Huuhkajat sai arvostusta Italiasta – ”Pahin mahdollinen vastustaja”",
+      "url": "https://www.suomifutis.com/2026/12/huuhkajat-sai-arvostusta-italiasta-pahin-mahdollinen-vastustaja/",
+      "timestamp": 1796588559
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Joel Pohjanpalo osui kolmannessa ottelussa putkeen",
+      "url": "https://www.suomifutis.com/2026/12/joel-pohjanpalo-osui-kolmannessa-ottelussa-putkeen/",
+      "timestamp": 1796586923
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jukurit menetti NHL-lupauksensa – pelikieltoa napsahti",
+      "url": "https://www.suomikiekko.com/2026/12/jukurit-menetti-nhl-lupauksensa-pelikieltoa-napsahti/",
+      "timestamp": 1796586300
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Viljami Marjalan NHL-unelma toteutuu – nousu tähtisikermän kokoonpanoon varmistui",
+      "url": "https://www.nhlsuomi.com/2026/12/06/viljami-marjalan-nhl-unelma-toteutuu-nousu-tahtisikerman-kokoonpanoon-varmistui/",
+      "timestamp": 1796586300
+    },
+    {
+      "site": "Leijonat",
+      "title": "Jukureiden NHL-lupaus sikaili – nyt tuli tuomio",
+      "url": "https://www.leijonat.com/2026/12/06/jukureiden-nhl-lupaus-sikaili-nyt-tuli-tuomio/",
+      "timestamp": 1796585254
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Näin Mika Lehkosuo kommentoi Huuhkajien EM-karsintalohkoa",
+      "url": "https://www.suomifutis.com/2026/12/nain-mika-lehkosuo-kommentoi-huuhkajien-em-karsintalohkoa/",
+      "timestamp": 1796585044
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Pohjois-Lontoon herruus jäi jakamatta – upea saksipotkumaali säväytti derbyssä",
+      "url": "https://www.valioliiga.com/2026/12/06/pohjois-lontoon-herruus-jai-jakamatta-upea-saksipotkumaali-savaytti-derbyssa/",
+      "timestamp": 1796583611
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Huuhkajille mielenkiintoinen EM-karsintalohko",
+      "url": "https://www.suomifutis.com/2026/12/huuhkajille-mielenkiintoinen-em-karsintalohko/",
+      "timestamp": 1796581941
+    },
+    {
+      "site": "Valioliiga",
+      "title": "414 päivää ilman kotivoittoa – englantilaisseuran painajainen jatkuu",
+      "url": "https://www.valioliiga.com/2026/12/06/414-paivaa-ilman-kotivoittoa-englantilaisseuran-painajainen-jatkuu/",
+      "timestamp": 1796579454
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Nyt se on varmaa: Suomen AHL-tähti debytoi NHL:ssä",
+      "url": "https://www.suomikiekko.com/2026/12/nyt-se-on-varmaa-suomen-ahl-tahti-debytoi-nhlssa-nousi-edmontonin-tahtisikerman-kokoonpanoon/",
+      "timestamp": 1796579163
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid kompuroi jälleen – Barcelona karkaamassa horisonttiin",
+      "url": "https://www.laliiga.com/2026/12/06/real-madrid-kompuroi-jalleen-barcelona-karkaamassa-horisonttiin/",
+      "timestamp": 1796578640
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliiga: Man Cityn menestyksen arkkitehti on valehdellut lakkaamatta",
+      "url": "https://www.valioliiga.com/2026/12/06/valioliiga-man-cityn-menestyksen-arkkitehti-on-valehdellut-lakkaamatta/",
+      "timestamp": 1796577910
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NY Rangersin maalitykki taas pitkälle sairauslomalle – myös Adam Fox sivussa",
+      "url": "https://www.nhlsuomi.com/2026/12/06/ny-rangersin-maalitykki-taas-pitkalle-sairauslomalle-myos-adam-fox-sivussa/",
+      "timestamp": 1796577300
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Ruhrin derby palasi vuosien tauon jälkeen – Borussia Dortmund kaatoi Schalken",
+      "url": "https://www.bundesliiga.com/2026/12/06/ruhrin-derby-palasi-vuosien-tauon-jalkeen-borussia-dortmund-kaatoi-schalken/",
+      "timestamp": 1796576878
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Huhut vievät Huuhkajien puolustajaa maailman parhaisiin sarjoihin",
+      "url": "https://www.suomifutis.com/2026/12/huhut-vievat-huuhkajien-puolustajaa-maailman-parhaisiin-sarjoihin/",
+      "timestamp": 1796575774
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Newcastle-pelaaja torpedoi koko paikallisottelun – ”Se on yksi älyvapaimmista asioista, mitä olen nähnyt jalkapallokentällä moneen vuoteen”",
+      "url": "https://www.valioliiga.com/2026/12/06/newcastle-pelaaja-torpedoi-koko-paikallisottelun-se-on-yksi-alyvapaimmista-asioista-mita-olen-nahnyt-jalkapallokentalla-moneen-vuoteen/",
+      "timestamp": 1796574232
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomelle dramaattinen pettymys – palkintokoroke karkasi viimeisellä ampumapaikalla",
+      "url": "https://www.suomiurheilu.com/2026/12/suomelle-dramaattinen-pettymys-palkintokoroke-karkasi-viimeisella-ampumapaikalla/",
+      "timestamp": 1796573253
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Lähde: NBA:ssa neuvotellaan kahden nimekkään konkarin vaihtokaupasta",
+      "url": "https://www.suomikoris.com/2026/12/06/lahde-nbassa-neuvotellaan-kahden-nimekkaan-konkarin-vaihtokaupasta/",
+      "timestamp": 1796572644
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelona vahvistaa: tähtipelaaja sivussa vähintään kolme ottelua",
+      "url": "https://www.laliiga.com/2026/12/06/barcelona-vahvistaa-tahtipelaaja-sivussa-vahintaan-kolme-ottelua/",
+      "timestamp": 1796572100
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelonan hankinnalle huhutaan jo siirtoa vain puolen vuoden jälkeen",
+      "url": "https://www.laliiga.com/2026/12/06/barcelonan-hankinnalle-huhutaan-jo-siirtoa-vain-puolen-vuoden-jalkeen/",
+      "timestamp": 1796570779
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "William Nylander siirtohuhujen keskellä – sai puhelun Toronto-pomolta",
+      "url": "https://www.nhlsuomi.com/2026/12/06/william-nylander-siirtohuhujen-keskella-sai-puhelun-toronto-pomolta/",
+      "timestamp": 1796570700
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliiga löi kortit pöytään – Manchester City vastasi",
+      "url": "https://www.valioliiga.com/2026/12/06/valioliiga-loi-kortit-poytaan-manchester-city-vastasi/",
+      "timestamp": 1796569026
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Liiga-seuran valmentajakuviosta iso paljastus – yllättävä nimi piikkipaikalla",
+      "url": "https://www.leijonat.com/2026/12/06/urheilucast-liiga-seuran-valmentajakuviosta-iso-paljastus-yllattava-nimi-piikkipaikalla/",
+      "timestamp": 1796568904
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaislupaus väläytteli potentiaaliaan – uran paras sijoitus maailmancupissa",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaislupaus-valaytteli-potentiaaliaan-uran-paras-sijoitus-maailmancupissa/",
+      "timestamp": 1796568780
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen MM-juna puksuttaa vahvasti – puolivälieräpaikka varmistui jo nyt",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-mm-juna-puksuttaa-vahvasti-puolivalierapaikka-varmistui-jo-nyt/",
+      "timestamp": 1796566901
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Mestiksessä muhii konkurssipommi – yhden seuran kausi jää kesken?",
+      "url": "https://www.suomikiekko.com/2026/12/urheilucast-mestiksessa-muhii-konkurssipommi-yhden-seuran-kausi-jaa-kesken/",
+      "timestamp": 1796566053
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Suomen entisen maajoukkuepelaajan tekoja kaunistellaan turkulaisravintolassa",
+      "url": "https://www.suomifutis.com/2026/12/suomen-entisen-maajoukkuepelaajan-tekoja-kaunistellaan-turkulaisravintolassa/",
+      "timestamp": 1796565890
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomelle yhdeksäs sija maailmancupissa – tähtihiihtäjä matkalla Linnan juhliin",
+      "url": "https://www.suomiurheilu.com/2026/12/suomelle-yhdeksas-sija-maailmancupissa-tahtihiihtaja-matkalla-linnan-juhliin/",
+      "timestamp": 1796565456
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Tennistähti teki täyskäännöksen – eläköityminen saa sittenkin odottaa",
+      "url": "https://www.suomitennis.com/2026/12/06/tennistahti-teki-tayskaannoksen-elakoityminen-saa-sittenkin-odottaa/",
+      "timestamp": 1796564972
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Matvei Mitshkovin kohtelusta uutta tietoa – karu väite Flyersin pukukopista",
+      "url": "https://www.nhlsuomi.com/2026/12/06/matvei-mitshkovin-kohtelusta-karu-paljastus-ovat-kiusanneet-hanta/",
+      "timestamp": 1796564702
+    },
     {
       "site": "SuomiUrheilu",
       "title": "Suomalaisnaisille synkkä päivä Norjassa – Frida Karlsson täysin ylivoimainen",
