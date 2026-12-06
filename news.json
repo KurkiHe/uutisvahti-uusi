@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:13:55.764399+00:00",
+  "updated": "2026-12-06T13:43:48.976409+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,192 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaisnaisille synkkä päivä Norjassa – Frida Karlsson täysin ylivoimainen",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaisnaisille-synkka-paiva-norjassa-frida-karlsson-taysin-ylivoimainen/",
+      "timestamp": 1796562455
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Hiihtotähden herja paljasti jotain olennaista Manchester Unitediin liitetyistä mielikuvista",
+      "url": "https://www.valioliiga.com/2026/12/06/hiihtotahden-herja-paljasti-jotain-olennaista-manchester-unitediin-liitetyista-mielikuvista/",
+      "timestamp": 1796560597
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Viaplay: Remi Lindholmin osallistumisen tielle nousi sumuverho – ”Onhan täällä muitakin, jotka osaavat hiihtää”",
+      "url": "https://www.suomiurheilu.com/2026/12/viaplay-remi-lindholmin-osallistumisen-tielle-nousi-sumuverho-onhan-taalla-muitakin-jotka-osaavat-hiihtaa/",
+      "timestamp": 1796559072
+    },
+    {
+      "site": "Leijonat",
+      "title": "Leijonista tuttu puolustaja sai pelikieltoa ja sakot – vastustajalle raju isku nyrkistä",
+      "url": "https://www.leijonat.com/2026/12/06/leijonista-tuttu-puolustaja-sai-pelikieltoa-ja-sakot-vastustajalle-raju-isku-nyrkista/",
+      "timestamp": 1796556596
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Deportivon puolustaja on kuin ilmetty Roberto Carlos – ”Viikonlopun huikein maali!”",
+      "url": "https://www.laliiga.com/2026/12/06/deportivon-puolustaja-on-kuin-ilmetty-roberto-carlos-viikonlopun-huikein-maali/",
+      "timestamp": 1796556594
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Suomalaispakki pamautti vastustajaa päin näköä – pelikieltoa ja sakot!",
+      "url": "https://www.suomikiekko.com/2026/12/suomalaispakki-pamautti-vastustajaa-pain-nakoa-pelikieltoa-ja-sakot/",
+      "timestamp": 1796556219
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen ykköspyssy jättää maailmancupin väliin: ”Kotia lähden”",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-ykkospyssy-jattaa-maailmancupin-valiin-kotia-lahden/",
+      "timestamp": 1796554913
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Onko tällaista ennen nähty? Maalivahdin avausheitto aiheutti nolon tilanteen pronssipelissä",
+      "url": "https://www.suomifutis.com/2026/12/onko-tallaista-ennen-nahty-maalivahdin-avausheitto-aiheutti-nolon-tilanteen-pronssipelissa/",
+      "timestamp": 1796554032
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Tanskalaismedia: Topi Keskinen herättää kiinnostusta Saksan Bundesliigassa",
+      "url": "https://www.suomifutis.com/2026/12/tanskalaismedia-topi-keskinen-herattaa-kiinnostusta-saksan-bundesliigassa/",
+      "timestamp": 1796553946
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Emil Liekari ei tiennyt tehneensä huippusuorituksen – yllättävä paljastus maalissa",
+      "url": "https://www.suomiurheilu.com/2026/12/emil-liekari-ei-tiennyt-tehneensa-huippusuorituksen-yllattava-paljastus-maalissa/",
+      "timestamp": 1796553718
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Florida Panthers lähetti puolustajansa Ruotsiin",
+      "url": "https://www.nhlsuomi.com/2026/12/06/florida-panthers-lahetti-puolustajansa-ruotsiin/",
+      "timestamp": 1796553135
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mikel Arteta sai viimein luottopelaajansa takaisin pelikentille: ”Haluan onnitella häntä”",
+      "url": "https://www.valioliiga.com/2026/12/06/mikel-arteta-sai-viimein-luottopelaajansa-takaisin-pelikentille-haluan-onnitella-hanta/",
+      "timestamp": 1796552840
+    },
+    {
+      "site": "LaLiiga",
+      "title": "José Mourinholta tyly kuittaus Diego Simeonen väitökseen",
+      "url": "https://www.laliiga.com/2026/12/06/jose-mourinholta-tyly-kuittaus-diego-simeonen-vaitokseen/",
+      "timestamp": 1796552359
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Xabi Alonso Liverpoolin murskaamisesta: ”Meidän piti voittaa tällä tavalla”",
+      "url": "https://www.valioliiga.com/2026/12/06/xabi-alonso-liverpoolin-murskaamisesta-meidan-piti-voittaa-talla-tavalla/",
+      "timestamp": 1796551607
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "”Niggah” – Hollannin maajoukkuepelaajat rasismikohun keskiössä",
+      "url": "https://www.suomifutis.com/2026/12/niggah-hollannin-maajoukkuepelaajat-rasismikohun-keskiossa/",
+      "timestamp": 1796550806
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Teemu Pukin televisioesiintyminen naurattaa: ”Ei kuuluisi paljastaa itseään”",
+      "url": "https://www.suomifutis.com/2026/12/teemu-pukin-televisioesiintyminen-naurattaa-ei-kuuluisi-paljastaa-itseaan/",
+      "timestamp": 1796549989
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man Unitedin osaomistaja otti kantaa lauantain tapahtumiin: ”En syytä heitä”",
+      "url": "https://www.valioliiga.com/2026/12/06/man-unitedin-osaomistaja-otti-kantaa-lauantain-tapahtumiin-en-syyta-heita/",
+      "timestamp": 1796549519
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Liverpool-luotsi Andoni Iraola pettyi joukkueensa suoritukseen: ”Koko kauden huonoin…”",
+      "url": "https://www.valioliiga.com/2026/12/06/liverpool-luotsi-andoni-iraola-pettyi-joukkueensa-suoritukseen-koko-kauden-huonoin/",
+      "timestamp": 1796548351
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Olli Jokisen alku Sveitsissä synkkenee entisestään",
+      "url": "https://www.suomiurheilu.com/2026/12/olli-jokisen-alku-sveitsissa-synkkenee-entisestaan/",
+      "timestamp": 1796546984
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Bradley Barcola sai punaisen kortin – sai palautetta Liverpool-valmentajalta",
+      "url": "https://www.valioliiga.com/2026/12/06/bradley-barcola-sai-punaisen-kortin-sai-palautetta-liverpool-valmentajalta/",
+      "timestamp": 1796546315
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Nyt se on virallista: Ari Luusua voi taas jahdata unelmaansa",
+      "url": "https://www.suomiurheilu.com/2026/12/nyt-se-on-virallista-ari-luusua-voi-taas-jahdata-unelmaansa/",
+      "timestamp": 1796545634
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Oma virhe vei Man Cityltä voiton loppuhetkillä – Maresca: ”Ehkä epäonnisin hetki päästää maali”",
+      "url": "https://www.valioliiga.com/2026/12/06/oma-virhe-vei-man-citylta-voiton-loppuhetkilla-maresca-ehka-epaonnisin-hetki-paastaa-maali/",
+      "timestamp": 1796542947
+    },
+    {
+      "site": "Leijonat",
+      "title": "Dallasin suomalaisilta värikäs ilta NHL:ssä – neljä maalia ja tappelu!",
+      "url": "https://www.leijonat.com/2026/12/06/dallasin-suomalaisilta-varikas-ilta-nhlssa-nelja-maalia-ja-tappelu/",
+      "timestamp": 1796541964
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Dallasin suomalaiset hurjana – Joel Kivirannalle NHL-uran ensimmäinen tappelu",
+      "url": "https://www.suomikiekko.com/2026/12/dallasin-suomalaiset-hurjana-joel-kivirannalle-nhl-uran-ensimmainen-tappelu/",
+      "timestamp": 1796541761
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Dallasin suomalaiset hirmuvireessä – Joel Kiviranta tappeli ensimmäistä kertaa NHL:ssä!",
+      "url": "https://www.nhlsuomi.com/2026/12/06/dallasin-suomalaiset-hirmuvireessa-joel-kiviranta-tappeli-ensimmaista-kertaa-nhlssa/",
+      "timestamp": 1796541460
+    },
+    {
+      "site": "Leijonat",
+      "title": "Raju nöyryytys – Olli Jokisen joukkue romahti kotikaukalossaan",
+      "url": "https://www.leijonat.com/2026/12/06/raju-noyryytys-olli-jokisen-joukkue-romahti-kotikaukalossaan/",
+      "timestamp": 1796538893
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Olli Jokisen joukoille ruma selkäsauna kotikaukalossa – tylyt lukemat tauluun",
+      "url": "https://www.suomikiekko.com/2026/12/olli-jokisen-joukoille-ruma-selkasauna-kotikaukalossa-tylyt-lukemat-tauluun/",
+      "timestamp": 1796538498
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Hyökkääjä haluaa jättää Real Madridin – seura ja José Mourinho eri mieltä",
+      "url": "https://www.laliiga.com/2026/12/06/hyokkaaja-haluaa-jattaa-real-madridin-seura-ja-jose-mourinho-eri-mielta/",
+      "timestamp": 1796538120
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:ssä hurja murskavoitto – päävalmentaja heitettiin ulos poikkeuksellisesta syystä",
+      "url": "https://www.nhlsuomi.com/2026/12/06/nhlssa-hurja-murskavoitto-paavalmentaja-heitettiin-ulos-poikkeuksellisesta-syysta/",
+      "timestamp": 1796537316
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Vastustajan valmentaja kehui vuolaasti José Mourinhoa: ”Olen onnekas”",
+      "url": "https://www.laliiga.com/2026/12/06/vastustajan-valmentaja-kehui-vuolaasti-jose-mourinhoa-olen-onnekas/",
+      "timestamp": 1796536199
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliigan kaikkien aikojen maalintekijä sanoi ei Man Unitedille: ”Kannattajat kertovat minulle päivittäin siitä”",
+      "url": "https://www.valioliiga.com/2026/12/06/valioliigan-kaikkien-aikojen-maalintekija-sanoi-ei-man-unitedille-kannattajat-kertovat-minulle-paivittain-siita/",
+      "timestamp": 1796535762
+    },
     {
       "site": "LaLiiga",
       "title": "Raphinha jatkoi maalitehtailuaan – kasassa nyt käsittämätön lukema",
