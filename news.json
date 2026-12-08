@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:16:09.547921+00:00",
+  "updated": "2026-12-08T02:20:15.801878+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,204 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiFutis",
+      "title": "Gnistanilta pelaajauutisia – useita lähtijöitä ja yksi jatkodiili",
+      "url": "https://www.suomifutis.com/2026/12/gnistanilta-pelaajauutisia-useita-lahtijoita-ja-yksi-jatkodiili/",
+      "timestamp": 1796675245
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Jarmo Kekäläiselle väläytellään kovaa kaappausta – Tässäkö korvaaja Alex Tuchille?",
+      "url": "https://www.nhlsuomi.com/2026/12/07/jarmo-kekalaiselle-valaytellaan-kovaa-kaappausta-tassako-korvaaja-alex-tuchille/",
+      "timestamp": 1796675100
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Toistuuko Manchester Unitedin bussikaaos? Mauricio Pochettino paljasti suunnitelman",
+      "url": "https://www.valioliiga.com/2026/12/07/toistuuko-manchester-unitedin-bussikaaos-mauricio-pochettino-paljasti-suunnitelman/",
+      "timestamp": 1796674199
+    },
+    {
+      "site": "Valioliiga",
+      "title": "FA Cupin parit arvottu – yksi todellinen herkkupala",
+      "url": "https://www.valioliiga.com/2026/12/07/fa-cupin-parit-arvottu-yksi-todellinen-herkkupala/",
+      "timestamp": 1796673652
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Matheus Cunha otti kantaa Manchester Unitedin fanien käytökseen: ”Ymmärrän”",
+      "url": "https://www.valioliiga.com/2026/12/07/matheus-cunha-otti-kantaa-manchester-unitedin-fanien-kaytokseen-ymmarran/",
+      "timestamp": 1796672340
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Kanadan MM-kisajoukkue julki – mukana 16-vuotias superlupaus",
+      "url": "https://www.suomikiekko.com/2026/12/kanadan-mm-kisajoukkue-julki-mukana-16-vuotias-superlupaus/",
+      "timestamp": 1796672108
+    },
+    {
+      "site": "Leijonat",
+      "title": "Kanadan joukkue nuorten MM-kisoihin julki – mukana vasta 16-vuotias superlupaus",
+      "url": "https://www.leijonat.com/2026/12/07/kanadan-joukkue-nuorten-mm-kisoihin-julki-mukana-vasta-16-vuotias-superlupaus/",
+      "timestamp": 1796671282
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mauricio Pochettino raivostui Valioliigalle – ”Nämä ovat pelaajia, eivät robotteja”",
+      "url": "https://www.valioliiga.com/2026/12/07/mauricio-pochettino-raivostui-valioliigalle-nama-ovat-pelaajia-eivat-robotteja/",
+      "timestamp": 1796670830
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Calgary Flames nappasi tutun puolustajan – syynä Simon Edvinsson",
+      "url": "https://www.nhlsuomi.com/2026/12/07/calgary-flames-nappasi-tutun-puolustajan-syyna-simon-edvinsson/",
+      "timestamp": 1796670606
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Enzo Marescan lehdistötilaisuus meni erikoiseksi – syynä Manchester Cityn talousjupakka",
+      "url": "https://www.valioliiga.com/2026/12/07/enzo-marescan-lehdistotilaisuus-meni-erikoiseksi-syyna-manchester-cityn-talousjupakka/",
+      "timestamp": 1796664727
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ranskasta Liigaan saapunut suomalaispuolustaja vakuutti – jatkosopimus kouraan",
+      "url": "https://www.leijonat.com/2026/12/07/ranskasta-liigaan-saapunut-suomalaispuolustaja-vakuutti-jatkosopimus-kouraan/",
+      "timestamp": 1796663700
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Boston Bruinsilta tyly vastaus NHL-kilpailijalle – näitä pelaajia ei kaupata: ”Vain supertähti vaihdossa kelpaa”",
+      "url": "https://www.nhlsuomi.com/2026/12/07/boston-bruinsilta-tyly-vastaus-nhl-kilpailijalle-naita-pelaajia-ei-kaupata-vain-supertahti-vaihdossa-kelpaa/",
+      "timestamp": 1796663100
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Try out -pelaajasta luottomieheksi – Jukurit kiinnitti puolustajajärkäleen",
+      "url": "https://www.suomikiekko.com/2026/12/try-out-pelaajasta-luottomieheksi-jukurit-kiinnitti-puolustajajarkaleen-jatkosopimuksella/",
+      "timestamp": 1796661900
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "TE: Janni Hussi teki ison päätöksen tulevaisuudestaan – nyt kaikki muuttuu",
+      "url": "https://www.suomiurheilu.com/2026/12/te-janni-hussi-teki-ison-paatoksen-tulevaisuudestaan-nyt-kaikki-muuttuu/",
+      "timestamp": 1796660400
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester Cityn tähdeltä kysyttiin, katuuko hän seuraan siirtymistä",
+      "url": "https://www.valioliiga.com/2026/12/07/manchester-cityn-tahdelta-kysyttiin-katuuko-han-seuraan-siirtymista/",
+      "timestamp": 1796658856
+    },
+    {
+      "site": "Leijonat",
+      "title": "Jokerit-tähti Teemu Turusen painajainen jatkuu – jälleen pitkä sairausloma",
+      "url": "https://www.leijonat.com/2026/12/07/jokerit-tahti-teemu-turusen-painajainen-jatkuu-jalleen-pitka-sairausloma/",
+      "timestamp": 1796658300
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Petter Northug voitti nyrkkeilyottelun – latasi heti rajun haasteen hiihtotähdelle",
+      "url": "https://www.suomiurheilu.com/2026/12/petter-northug-voitti-nyrkkeilyottelun-latasi-heti-rajun-haasteen-hiihtotahdelle/",
+      "timestamp": 1796658300
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "U21-EM-karsinnat menevät uusiksi",
+      "url": "https://www.suomifutis.com/2026/12/u21-em-karsinnat-menevat-uusiksi/",
+      "timestamp": 1796657536
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Jokereille jälleen karu uutinen – tähtihyökkääjä pitkäksi aikaa sivuun",
+      "url": "https://www.suomiurheilu.com/2026/12/jokereille-jalleen-karu-uutinen-tahtihyokkaaja-pitkaksi-aikaa-sivuun/",
+      "timestamp": 1796657112
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Teemu Turuselle jälleen karu takaisku – Jokerien tähtihyökkääjä pitkään sivussa",
+      "url": "https://www.suomikiekko.com/2026/12/teemu-turuselle-jalleen-karu-takaisku-jokerien-tahtihyokkaaja-pitkaan-sivussa/",
+      "timestamp": 1796656500
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Oskari Paldanius selvitti tiensä pääsarjaan huikean trillerin päätteeksi",
+      "url": "https://www.suomitennis.com/2026/12/07/oskari-paldanius-selvitti-tiensa-paasarjaan-huikean-trillerin-paatteeksi/",
+      "timestamp": 1796656104
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man Unitedille kova takaisku – seura syyttää Valioliigaa",
+      "url": "https://www.valioliiga.com/2026/12/07/man-unitedille-kova-takaisku-seura-syyttaa-valioliigaa/",
+      "timestamp": 1796655753
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Dopingpannasta vapautunut Nick Kyrgios on uuden kohumyrskyn silmässä",
+      "url": "https://www.suomitennis.com/2026/12/07/dopingpannasta-vapautunut-nick-kyrgios-on-uuden-kohumyrskyn-silmassa/",
+      "timestamp": 1796655189
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL-pelaajilta täystyrmäys – yksi seura halutaan ulos koko sarjasta",
+      "url": "https://www.nhlsuomi.com/2026/12/07/nhl-pelaajilta-taystyrmays-yksi-seura-halutaan-ulos-koko-sarjasta/",
+      "timestamp": 1796655161
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Pysäyttävä suru-uutinen yleisurheilusta – nuori MM-mitalisti on poissa",
+      "url": "https://www.suomiurheilu.com/2026/12/pysayttava-suru-uutinen-yleisurheilusta-nuori-mm-mitalisti-on-poissa/",
+      "timestamp": 1796654943
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliigan tähtivahdille napsahti tuntuvat sakot",
+      "url": "https://www.valioliiga.com/2026/12/07/valioliigan-tahtivahdille-napsahti-tuntuvat-sakot/",
+      "timestamp": 1796654121
+    },
+    {
+      "site": "Leijonat",
+      "title": "Olli Jokisella painajaismainen alku Sveitsissä – asiantuntija väläyttelee jo potkuja",
+      "url": "https://www.leijonat.com/2026/12/07/olli-jokisella-painajaismainen-alku-sveitsissa-asiantuntija-valayttelee-jo-potkuja/",
+      "timestamp": 1796653660
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "HIFK:n entinen tähti hurjassa lennossa AHL:ssä – joko NHL kutsuu?",
+      "url": "https://www.suomikiekko.com/2026/12/hifkn-entinen-tahti-hurjassa-lennossa-ahlssa-joko-nhl-kutsuu/",
+      "timestamp": 1796652824
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Connor McDavidilta posketon temppu – samaan ovat pystyneet vain Gretzky ja Lemieux",
+      "url": "https://www.nhlsuomi.com/2026/12/07/connor-mcdavidilta-posketon-temppu-samaan-ovat-pystyneet-vain-gretzky-ja-lemieux/",
+      "timestamp": 1796649999
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Homopelaaja nöyryytti kentällä ja sen ulkopuolella: ”Olette niin pieniä”",
+      "url": "https://www.suomifutis.com/2026/12/homopelaaja-noyryytti-kentalla-ja-sen-ulkopuolella-olette-niin-pienia/",
+      "timestamp": 1796649697
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Lauri Markkasen paluu NBA-parketeille lähestyy",
+      "url": "https://www.suomikoris.com/2026/12/07/lauri-markkasen-paluu-nba-parketeille-lahestyy/",
+      "timestamp": 1796649496
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lähde: Man Unitedin ahdinko herätti saudisijoittajien kiinnostuksen",
+      "url": "https://www.valioliiga.com/2026/12/07/lahde-man-unitedin-ahdinko-heratti-saudisijoittajien-kiinnostuksen/",
+      "timestamp": 1796649049
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Miesten maajoukkuepelaaja, 26, kuoli kesken ottelun tapahtuneeseen sydänpysähdykseen",
+      "url": "https://www.suomifutis.com/2026/12/miesten-maajoukkuepelaaja-26-kuoli-kesken-ottelun-tapahtuneeseen-sydanpysahdykseen/",
+      "timestamp": 1796646784
+    },
     {
       "site": "SuomiFutis",
       "title": "Huuhkajien EM-karsintojen otteluohjelma julki – kaksi kovaa vieraspeliä alkuun",
