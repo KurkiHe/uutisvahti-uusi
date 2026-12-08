@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:20:15.801878+00:00",
+  "updated": "2026-12-08T13:28:47.634548+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,198 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "Real Madridilta yllättävä tiedote – Florentino Pérez joutui leikkauspöydälle",
+      "url": "https://www.laliiga.com/2026/12/08/real-madridilta-yllattava-tiedote-florentino-perez-joutui-leikkauspoydalle/",
+      "timestamp": 1796735130
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ampumahiihdon maailmanmestari tekee paluun – takana kaksi selkäleikkausta",
+      "url": "https://www.suomiurheilu.com/2026/12/ampumahiihdon-maailmanmestari-tekee-paluun-takana-kaksi-selkaleikkausta/",
+      "timestamp": 1796734888
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Declan Rice avasi Arsenalin kovaa tavoitetta: ”Sen haluamme voittaa”",
+      "url": "https://www.valioliiga.com/2026/12/08/declan-rice-avasi-arsenalin-kovaa-tavoitetta-sen-haluamme-voittaa/",
+      "timestamp": 1796734828
+    },
+    {
+      "site": "Valioliiga",
+      "title": "AS: Man United kiinnostunut Espanjan maajoukkuehyökkääjästä",
+      "url": "https://www.valioliiga.com/2026/12/08/as-man-united-kiinnostunut-espanjan-maajoukkuehyokkaajasta/",
+      "timestamp": 1796733494
+    },
+    {
+      "site": "Leijonat",
+      "title": "HIFK:lle karu isku – tähän ei ollut varaa",
+      "url": "https://www.leijonat.com/2026/12/08/hifklle-karu-isku-tahan-ei-ollut-varaa/",
+      "timestamp": 1796733370
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "HIFK:lta karu tiedote – nyt on paha paikka",
+      "url": "https://www.suomikiekko.com/2026/12/hifklta-karu-tiedote-nyt-on-paha-paikka/",
+      "timestamp": 1796732941
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Jokerit reagoi ahdinkoonsa – kokenut liigahyökkääjä palaa seuraan",
+      "url": "https://www.suomiurheilu.com/2026/12/jokerit-reagoi-ahdinkoonsa-kokenut-liigahyokkaaja-palaa-seuraan/",
+      "timestamp": 1796731861
+    },
+    {
+      "site": "Leijonat",
+      "title": "Joonas Rask palaa Liigaan – tässä uusi osoite",
+      "url": "https://www.leijonat.com/2026/12/08/joonas-rask-palaa-liigaan-tassa-uusi-osoite/",
+      "timestamp": 1796730799
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Paul Scholesilta suorat sanat Martin Ødegaardista: ”Sitä on vaikea katsoa”",
+      "url": "https://www.valioliiga.com/2026/12/08/paul-scholesilta-suorat-sanat-martin-odegaardista-sita-on-vaikea-katsoa/",
+      "timestamp": 1796730720
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jokereilta nimekäs hankinta – kiinnitti entisen HIFK-tähden",
+      "url": "https://www.suomikiekko.com/2026/12/jokereilta-nimekas-hankinta-kiinnitti-entisen-hifk-tahden/",
+      "timestamp": 1796730514
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Steven Gerrard nosti esiin Liverpoolin ongelman: ”Olen kummankin fani, mutta…”",
+      "url": "https://www.valioliiga.com/2026/12/08/steven-gerrard-nosti-esiin-liverpoolin-ongelman-olen-kummankin-fani-mutta/",
+      "timestamp": 1796729529
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Lionel Messi avautui vaikeasta vuodestaan",
+      "url": "https://www.suomifutis.com/2026/12/lionel-messi-avautui-vaikeasta-vuodestaan/",
+      "timestamp": 1796728117
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Sonja Leinamon otteet herättävät huomiota maailmalla – tilastot puhuvat puolestaan",
+      "url": "https://www.suomiurheilu.com/2026/12/sonja-leinamon-otteet-herattavat-huomiota-maailmalla-tilastot-puhuvat-puolestaan/",
+      "timestamp": 1796727960
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Tappara haluaa eroon tähtihankinnastaan – Liiga-seura otti jo yhteyttä",
+      "url": "https://www.leijonat.com/2026/12/08/urheilucast-tappara-haluaa-eroon-tahtihankinnastaan-liiga-seura-otti-jo-yhteytta/",
+      "timestamp": 1796727545
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL-pelaajat valitsivat suosikkinsa – tähän kaupunkiin halutaan seuraava NHL-joukkue",
+      "url": "https://www.nhlsuomi.com/2026/12/08/nhl-pelaajat-valitsivat-suosikkinsa-tahan-kaupunkiin-halutaan-seuraava-nhl-joukkue/",
+      "timestamp": 1796727307
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Liiga-seura havittelee Tapparan hutiostosta – hintalappu hirvittää",
+      "url": "https://www.suomikiekko.com/2026/12/urheilucast-liiga-seura-havittelee-tapparan-hutiostosta-hintalappu-hirvittaa/",
+      "timestamp": 1796727071
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Arsenal-tähdelle pitkä jatkosopimus",
+      "url": "https://www.valioliiga.com/2026/12/08/arsenal-tahdelle-pitka-jatkosopimus/",
+      "timestamp": 1796726131
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen joukkue julki Davosin maailmancupiin – huippunimiä sivussa",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-joukkue-davosin-maailmancup-2026/",
+      "timestamp": 1796724627
+    },
+    {
+      "site": "Leijonat",
+      "title": "Niclas Westerholm löysi uuden seuran – paikkaa MM-kisoihin matkaavaa lupausta",
+      "url": "https://www.leijonat.com/2026/12/08/niclas-westerholm-loysi-uuden-seuran-paikkaa-mm-kisoihin-matkaavaa-lupausta/",
+      "timestamp": 1796723820
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Ajax-pomo puhui Marc-André ter Stegenin tulevaisuudesta",
+      "url": "https://www.laliiga.com/2026/12/08/ajax-pomo-puhui-marc-andre-ter-stegenin-tulevaisuudesta/",
+      "timestamp": 1796723502
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Stephen Curry palasi kentälle – ylsi heti hurjaan saavutukseen neljäntenä NBA:n historiassa",
+      "url": "https://www.suomikoris.com/2026/12/08/stephen-curry-palasi-kentalle-ylsi-heti-hurjaan-saavutukseen-neljantena-nban-historiassa/",
+      "timestamp": 1796723036
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Niclas Westerholmille löytyi töitä – palaa tuttuun osoitteeseen",
+      "url": "https://www.suomikiekko.com/2026/12/niclas-westerholmille-loytyi-toita-palaa-viime-kaudelta-tuttuun-osoitteeseen/",
+      "timestamp": 1796722173
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Roope Hintz paljasti karut yksityiskohdat tällistään – luuli menettäneensä kaikki hampaansa",
+      "url": "https://www.nhlsuomi.com/2026/12/08/roope-hintz-paljasti-karut-yksityiskohdat-tallistaan-luuli-menettaneensa-kaikki-hampaansa/",
+      "timestamp": 1796721900
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Joukkuetoveri: Raphinha on tällä hetkellä koko maailman kovavireisen pelaaja",
+      "url": "https://www.laliiga.com/2026/12/08/joukkuetoveri-raphinha-on-talla-hetkella-koko-maailman-kovavireisen-pelaaja/",
+      "timestamp": 1796719688
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Se kävi nopeasti – NHL:ssä puretaan miljoonasopimus",
+      "url": "https://www.nhlsuomi.com/2026/12/08/se-kavi-nopeasti-nhlssa-puretaan-miljoonasopimus/",
+      "timestamp": 1796718346
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Historian nuorin osallistuja jälleen valokeilassa – Next Gen ATP Finalsin lohkot julki",
+      "url": "https://www.suomitennis.com/2026/12/08/historian-nuorin-osallistuja-jalleen-valokeilassa-next-gen-atp-finalsin-lohkot-julki/",
+      "timestamp": 1796717470
+    },
+    {
+      "site": "Leijonat",
+      "title": "IS: Jori Lehterän HIFK-menneisyys painaa – Tappara-sopimuksesta täysin uusi tieto",
+      "url": "https://www.leijonat.com/2026/12/08/is-jori-lehteran-hifk-menneisyys-painaa-tappara-sopimuksesta-taysin-uusi-tieto/",
+      "timestamp": 1796717361
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Urheilujohtaja vaikuttunut Samuli Miettisen kehityksestä: ”Olemme todella tyytyväisiä”",
+      "url": "https://www.suomifutis.com/2026/12/urheilujohtaja-vaikuttunut-samuli-miettisen-kehityksesta-olemme-todella-tyytyvaisia/",
+      "timestamp": 1796716330
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IS: Jori Lehterän Tappara-kuvioon täysin uusi käänne – esiin nouseekin HIFK",
+      "url": "https://www.suomikiekko.com/2026/12/is-jori-lehteran-tappara-kuvioon-taysin-uusi-kaanne-esiin-nouseekin-hifk/",
+      "timestamp": 1796716309
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Englannin maajoukkuepelaaja neuvottelee siirrosta La Ligaan",
+      "url": "https://www.laliiga.com/2026/12/08/englannin-maajoukkuepelaaja-neuvottelee-siirrosta-la-ligaan/",
+      "timestamp": 1796712315
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Gary Neville kertoi mielipiteensä Man Unitedin kannattajien protestista",
+      "url": "https://www.valioliiga.com/2026/12/08/gary-neville-kertoi-mielipiteensa-man-unitedin-kannattajien-protestista/",
+      "timestamp": 1796709300
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Yleisurheilun talvikausi käynnistyi – suomalaisnainen täräytti heti ennätyksen tiskiin!",
+      "url": "https://www.suomiurheilu.com/2026/12/yleisurheilun-talvikausi-kaynnistyi-suomalaisnainen-taraytti-heti-ennatyksen-tiskiin/",
+      "timestamp": 1796706900
+    },
     {
       "site": "SuomiFutis",
       "title": "Gnistanilta pelaajauutisia – useita lähtijöitä ja yksi jatkodiili",
