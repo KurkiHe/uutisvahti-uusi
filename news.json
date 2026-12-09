@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:16:42.572533+00:00",
+  "updated": "2026-12-09T11:42:49.470619+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,180 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKoris",
+      "title": "Lauri Markkasen palautumisessa merkittävä edistysaskel",
+      "url": "https://www.suomikoris.com/2026/12/09/lauri-markkasen-palautumisessa-merkittava-edistysaskel/",
+      "timestamp": 1796816561
+    },
+    {
+      "site": "Leijonat",
+      "title": "JYP vahvisti hyökkäystään – Kärpistä tuttu polkukone haaviin",
+      "url": "https://www.leijonat.com/2026/12/09/jyp-vahvisti-hyokkaystaan-karpista-tuttu-polkukone-haaviin/",
+      "timestamp": 1796815920
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venäjän MM-joukkueen matka tyssäsi Suomen rajalle – Venäjällä jyrähdettiin",
+      "url": "https://www.suomiurheilu.com/2026/12/venajan-mm-joukkueen-matka-tyssasi-suomen-rajalle-venajalla-jyrahdettiin/",
+      "timestamp": 1796815200
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "JYP vahvistaa hyökkäystään – kiinnitti Kärpistä tutun vauhtilaiturin",
+      "url": "https://www.suomikiekko.com/2026/12/jyp-vahvistaa-hyokkaystaan-kiinnitti-karpista-tutun-vauhtilaiturin/",
+      "timestamp": 1796814777
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:n ”laiskin” pelaaja tulee Suomesta",
+      "url": "https://www.nhlsuomi.com/2026/12/09/nhln-laiskin-pelaaja-tulee-suomesta/",
+      "timestamp": 1796814484
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Tapparassa iso nimi liipasimella – sitten esiin nousi Jokerit",
+      "url": "https://www.leijonat.com/2026/12/09/urheilucast-tapparassa-iso-nimi-liipasimella-sitten-esiin-nousi-jokerit/",
+      "timestamp": 1796812670
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Oskar, 20, työskenteli 1,5 vuotta sitten vielä rakennuksella – nyt hän teki historiaa Mestarien liigassa",
+      "url": "https://www.suomifutis.com/2026/12/oskar-20-tyoskenteli-15-vuotta-sitten-viela-rakennuksella-nyt-han-teki-historiaa-mestarien-liigassa/",
+      "timestamp": 1796812309
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Tapparan avainmiehelle povataan kylmää lähtöä – ”Löytyykö kohta Jokereista?”",
+      "url": "https://www.suomikiekko.com/2026/12/urheilucast-tapparan-avainmiehelle-povataan-kylmaa-lahtoa-loytyyko-kohta-jokereista/",
+      "timestamp": 1796812122
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "SM-liiga haluaa Euroopan ykköseksi – näin suomalainen jääkiekko muuttuu",
+      "url": "https://www.suomiurheilu.com/2026/12/sm-liiga-haluaa-euroopan-ykkoseksi-nain-suomalainen-jaakiekko-muuttuu/",
+      "timestamp": 1796811780
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Tenniksen supertähti syrjäytti Serena Williamsin – tienasi käsittämättömän summan vuodessa",
+      "url": "https://www.suomitennis.com/2026/12/09/tenniksen-supertahti-syrjaytti-serena-williamsin-tienasi-kasittamattoman-summan-vuodessa/",
+      "timestamp": 1796811234
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Näkökulma: Mikä Seattlessa mättää? Tästä syystä kukaan ei halua Krakeniin",
+      "url": "https://www.nhlsuomi.com/2026/12/09/nakokulma-mika-seattlessa-mattaa-krakenilta-puuttuu-yksi-ratkaiseva-palanen/",
+      "timestamp": 1796810460
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Toni Koskelalle potkut – näin seura perustelee ratkaisua",
+      "url": "https://www.suomifutis.com/2026/12/toni-koskelalle-potkut-nain-seura-perustelee-ratkaisua/",
+      "timestamp": 1796808274
+    },
+    {
+      "site": "Leijonat",
+      "title": "NHL jäi toistaiseksi haaveeksi – Tapparan mestaripuolustajan sopimus puretaan",
+      "url": "https://www.leijonat.com/2026/12/09/nhl-jai-toistaiseksi-haaveeksi-tapparan-mestaripuolustajan-sopimus-puretaan/",
+      "timestamp": 1796807689
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Tapparan ex-puolustajan NHL-sopimus purkuun – tässäkö uusi osoite?",
+      "url": "https://www.suomikiekko.com/2026/12/tapparan-ex-puolustajan-nhl-sopimus-purkuun-tassako-uusi-osoite/",
+      "timestamp": 1796807223
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Tapparan ex-puolustaja: NHL-sopimus puretaan!",
+      "url": "https://www.nhlsuomi.com/2026/12/09/tapparan-ex-puolustaja-nhl-sopimus-puretaan/",
+      "timestamp": 1796806911
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "MTV: Lassi Lappalainen kärsi kovista kivuista ja päätti lopettaa – särkylääkkeistä tuli arkipäivää",
+      "url": "https://www.suomifutis.com/2026/12/mtv-lassi-lappalainen-karsi-kovista-kivuista-ja-paatti-lopettaa-sarkylaakkeista-tuli-arkipaivaa/",
+      "timestamp": 1796805747
+    },
+    {
+      "site": "Leijonat",
+      "title": "IS: Liiga-surkimuksen tähdet voivat irrota kilpailijoille jopa rivimiehillä",
+      "url": "https://www.leijonat.com/2026/12/09/is-liiga-surkimuksen-tahdet-voivat-irrota-kilpailijoille-jopa-rivimiehilla/",
+      "timestamp": 1796804824
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NY Rangersin painajaiselle ei näy loppua – Eeli Tolvanen jo kahdeksas pelaaja sairastuvalla",
+      "url": "https://www.nhlsuomi.com/2026/12/09/ny-rangersin-painajaiselle-ei-nay-loppua-eeli-tolvanen-jo-kahdeksas-pelaaja-sairastuvalla/",
+      "timestamp": 1796804346
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IS: Liiga-seurassa muhii tyhjennysmyynti – tämä tähti kelpaisi kaikille",
+      "url": "https://www.suomikiekko.com/2026/12/is-liiga-seurassa-muhii-tyhjennysmyynti-tama-tahti-kelpaisi-kaikille/",
+      "timestamp": 1796803716
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "KOK:n puheenjohtaja jyrähti urheiluboikoteista – koskettaa myös Suomea",
+      "url": "https://www.suomiurheilu.com/2026/12/kokn-puheenjohtaja-jyrahti-urheiluboikoteista-koskettaa-myos-suomea/",
+      "timestamp": 1796803371
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester Cityn toimitusjohtajalta ynseä vastaus mahdolliseen tuomioon",
+      "url": "https://www.valioliiga.com/2026/12/09/manchester-cityn-toimitusjohtajalta-ynsea-vastaus-mahdolliseen-tuomioon/",
+      "timestamp": 1796802676
+    },
+    {
+      "site": "Leijonat",
+      "title": "Kultaleijona Harri Säteri saa lähteä – korvaaja jo selvillä",
+      "url": "https://www.leijonat.com/2026/12/09/kultaleijona-harri-sateri-saa-lahtea-korvaaja-jo-selvilla/",
+      "timestamp": 1796799935
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Harri Säteri: maisema vaihtuu!",
+      "url": "https://www.suomikiekko.com/2026/12/harri-sateri-maisema-vaihtuu/",
+      "timestamp": 1796799489
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Bayern München rikkoi useita ennätyksiä – eikä niin mairittelevalla tavalla",
+      "url": "https://www.suomifutis.com/2026/12/bayern-munchen-rikkoi-useita-ennatyksia-eika-niin-mairittelevalla-tavalla/",
+      "timestamp": 1796799083
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Maailmancupista ulos jätetty Ari Luusua – iso sopimusuutinen!",
+      "url": "https://www.suomiurheilu.com/2026/12/maailmancupista-ulos-jatetty-ari-luusua-iso-sopimusuutinen/",
+      "timestamp": 1796796343
+    },
+    {
+      "site": "Leijonat",
+      "title": "Suomen hyökkääjälupaus säväytti – NHL-uran ensimmäinen maali jäi voitto-osumaksi!",
+      "url": "https://www.leijonat.com/2026/12/09/suomen-hyokkaajalupaus-savaytti-nhl-uran-ensimmainen-maali-jai-voitto-osumaksi/",
+      "timestamp": 1796796071
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Suomalaislupaus ei kauaa aikaillut – iski NHL-uransa avausmaalin ja ratkaisi ottelun",
+      "url": "https://www.suomikiekko.com/2026/12/suomalaislupaus-ei-kauaa-aikaillut-iski-nhl-uransa-avausmaalin-ja-ratkaisi-ottelun/",
+      "timestamp": 1796795740
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Suomalaislupaus avasi maalitilinsä nopeasti NHL:ssä – latasi ratkaisevan osuman!",
+      "url": "https://www.nhlsuomi.com/2026/12/09/suomalaislupaus-avasi-maalitilinsa-nopeasti-nhlssa-latasi-ratkaisevan-osuman/",
+      "timestamp": 1796795458
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Jari Litmanen lohkaisi – vitsaili Man Unitedin kustannuksella MTV:n Mestarien liiga -lähetyksessä",
+      "url": "https://www.valioliiga.com/2026/12/09/jari-litmanen-vitsaili-man-unitedin-kustannuksella-mtvn-mestarien-liiga-lahetyksessa/",
+      "timestamp": 1796795082
+    },
     {
       "site": "Bundesliiga",
       "title": "Bayern München murskattiin – taululle jääkiekkolukemat",
