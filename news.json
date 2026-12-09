@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:28:47.634548+00:00",
+  "updated": "2026-12-09T00:16:42.572533+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,198 @@
     }
   },
   "articles": [
+    {
+      "site": "Bundesliiga",
+      "title": "Bayern München murskattiin – taululle jääkiekkolukemat",
+      "url": "https://www.bundesliiga.com/2026/12/09/bayern-munchen-murskattiin-taululle-jaakiekkolukemat/",
+      "timestamp": 1796768143
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Näkökulma: Manchester Unitedille ei buuattu! Seuraavaksi edessä on jättimäinen peli, jota ei saa hävitä",
+      "url": "https://www.valioliiga.com/2026/12/09/nakokulma-manchester-unitedille-ei-buuattu-seuraavaksi-edessa-on-jattimainen-peli-jota-ei-saa-havita/",
+      "timestamp": 1796768040
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelona Mestarien liigassa sarjakärkeen",
+      "url": "https://www.laliiga.com/2026/12/09/barcelona-mestarien-liigassa-sarjakarkeen/",
+      "timestamp": 1796767957
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Murskajaiset! Lilliputti kylvetti Bayern Müncheniä Mestarien liigassa",
+      "url": "https://www.suomifutis.com/2026/12/murskajaiset-lilliputti-kylvetti-bayern-munchenia-mestarien-liigassa/",
+      "timestamp": 1796767650
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Jättipotti karkasi Unai Emeryltä – puolustus piti viimeiselle minuutille saakka",
+      "url": "https://www.valioliiga.com/2026/12/08/jattipotti-karkasi-unai-emerylta-puolustus-piti-viimeiselle-minuutille-saakka/",
+      "timestamp": 1796766881
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Tolppa pelasti Barcelonan – Manchester City hävisi jo toisen kerran",
+      "url": "https://www.valioliiga.com/2026/12/08/tolppa-pelasti-barcelonan-manchester-city-havisi-jo-toisen-kerran/",
+      "timestamp": 1796766761
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Paljastus: Vladimir Tarasenko joutui nöyrtymään rajusti palkkapyyntönsä suhteen",
+      "url": "https://www.nhlsuomi.com/2026/12/08/paljastus-vladimir-tarasenko-joutui-noyrtymaan-rajusti-palkkapyyntonsa-suhteen/",
+      "timestamp": 1796762509
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Pelastuiko La Liga -seura Mestarien liigassa?",
+      "url": "https://www.laliiga.com/2026/12/08/pelastuiko-la-liga-seura-mestarien-liigassa/",
+      "timestamp": 1796760360
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Perparim Hetemaj sivuun HJK:n nuorten joukkueesta Stabæk-ottelun alla",
+      "url": "https://www.suomifutis.com/2026/12/perparim-hetemaj-sivuun-hjkn-nuorten-joukkueesta-stabaek-ottelun-alla/",
+      "timestamp": 1796760285
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Michael Jordanilta 20 miljoonan dollarin lahjoitus kollegoilleen",
+      "url": "https://www.suomikoris.com/2026/12/08/michael-jordanilta-20-miljoonan-dollarin-lahjoitus-kollegoilleen/",
+      "timestamp": 1796759125
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliigassa ollut joukkue romahti karmealla tavalla – tätä tilastofaktaa on vaikea uskoa",
+      "url": "https://www.valioliiga.com/2026/12/08/valioliigassa-ollut-joukkue-romahti-karmealla-tavalla-tata-tilastofaktaa-on-vaikea-uskoa/",
+      "timestamp": 1796758553
+    },
+    {
+      "site": "Valioliiga",
+      "title": "”Arsenal teki aivan päinvastoin” – Onko tässä syy, miksi Tykkimiehet menestyy?",
+      "url": "https://www.valioliiga.com/2026/12/08/arsenal-teki-aivan-painvastoin-onko-tassa-syy-miksi-tykkimiehet-menestyy/",
+      "timestamp": 1796753621
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Sky: Manchester United ja Mauricio Pochettino hämäsivät faneja",
+      "url": "https://www.valioliiga.com/2026/12/08/sky-manchester-united-ja-mauricio-pochettino-hamasivat-faneja/",
+      "timestamp": 1796751510
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Hurja hankinta! Emil Larmi palaa Liigaan",
+      "url": "https://www.suomikiekko.com/2026/12/hurja-hankinta-emil-larmi-palaa-liigaan/",
+      "timestamp": 1796751322
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Liverpoolille erinomaisia uutisia sopimusrintamalta – ”Keskustelemme jatkosta”",
+      "url": "https://www.suomifutis.com/2026/12/liverpoolille-erinomaisia-uutisia-sopimusrintamalta-keskustelemme-jatkosta/",
+      "timestamp": 1796751218
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Alisson kommentoi jatkosopimustilannettaan",
+      "url": "https://www.valioliiga.com/2026/12/08/alisson-kommentoi-jatkosopimustilannettaan/",
+      "timestamp": 1796750157
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Sky: Manchester Unitedin puolustajalle pitkä poissaolo",
+      "url": "https://www.valioliiga.com/2026/12/08/sky-manchester-unitedin-puolustajalle-pitka-poissaolo/",
+      "timestamp": 1796749700
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ruotsalaislehti: Emil Larmi on palaamassa Liigaan!",
+      "url": "https://www.leijonat.com/2026/12/08/ruotsalaislehti-emil-larmi-on-palaamassa-liigaan/",
+      "timestamp": 1796749602
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen hiihtotähdestä iloisia uutisia – pitkä odotus päättymässä",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-hiihtotahdesta-iloisia-uutisia-pitka-odotus-paattymassa/",
+      "timestamp": 1796749300
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Liverpoolin sairastuvalta kantautui lupaavia uutisia",
+      "url": "https://www.valioliiga.com/2026/12/08/liverpoolin-sairastuvalta-kantautui-lupaavia-uutisia/",
+      "timestamp": 1796749127
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lukko löysi ratkaisun puolustajapulaansa",
+      "url": "https://www.suomikiekko.com/2026/12/lukko-loysi-ratkaisun-puolustajapulaansa/",
+      "timestamp": 1796747427
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Kova huhu: Roberto Martínez saamassa jättipestin",
+      "url": "https://www.suomifutis.com/2026/12/lahde-roberto-martinezille-jattipesti-luvassa-hurja-palkka/",
+      "timestamp": 1796746975
+    },
+    {
+      "site": "Leijonat",
+      "title": "Rauman Lukko vahvistaa pakistoaan tutulla miehellä",
+      "url": "https://www.leijonat.com/2026/12/08/rauman-lukko-vahvistaa-pakistoaan-tutulla-miehella/",
+      "timestamp": 1796746814
+    },
+    {
+      "site": "LaLiiga",
+      "title": "”Voiko parempaa toivoa?” – Arsenalissa pollevaa puhetta Real Madridista",
+      "url": "https://www.laliiga.com/2026/12/08/voiko-parempaa-toivoa-arsenalissa-pollevaa-puhetta-real-madridista/",
+      "timestamp": 1796746011
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mikel Arteta Real Madridista: ”Voiko parempaa toivoa?”",
+      "url": "https://www.valioliiga.com/2026/12/08/mikel-arteta-real-madridista-voiko-parempaa-toivoa/",
+      "timestamp": 1796744625
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madridin topparilupaus herättää kiinnostusta Euroopassa",
+      "url": "https://www.laliiga.com/2026/12/08/real-madridin-topparilupaus-herattaa-kiinnostusta-euroopassa/",
+      "timestamp": 1796744317
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Näkökulma: Onko Jokereiden tuorein värväys hätähuuto?",
+      "url": "https://www.suomikiekko.com/2026/12/nakokulma-onko-jokereiden-tuorein-varvays-hatahuuto/",
+      "timestamp": 1796742689
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomi julkaisi joukkueensa Skandinavia Cupiin – Norjassa edessä tärkeät näytöt",
+      "url": "https://www.suomiurheilu.com/2026/12/suomi-julkaisi-joukkueensa-skandinavia-cupiin-norjassa-edessa-tarkeat-naytot/",
+      "timestamp": 1796742359
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Dallas Starsin luottohyökkääjästä karu arvio – edessä kuukausien sairausloma",
+      "url": "https://www.nhlsuomi.com/2026/12/08/dallas-starsin-luottohyokkaajasta-karu-arvio-edessa-kuukausien-sairausloma/",
+      "timestamp": 1796739348
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Oskari Paldanius liekeissä Slovakiassa",
+      "url": "https://www.suomitennis.com/2026/12/08/oskari-paldanius-liekeissa-slovakiassa/",
+      "timestamp": 1796738492
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Eero Hirvosen kilpailutauko päättyy – Suomen joukkue julkistettiin Val di Fiemmeen",
+      "url": "https://www.suomiurheilu.com/2026/12/eero-hirvosen-kilpailutauko-paattyy-suomen-joukkue-julkistettiin-val-di-fiemmeen/",
+      "timestamp": 1796737412
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ruotsin hiihtomaajoukkue saa kovan vahvistuksen – Frida Karlsson sivussa",
+      "url": "https://www.suomiurheilu.com/2026/12/ruotsin-hiihtomaajoukkue-saa-kovan-vahvistuksen-frida-karlsson-sivussa/",
+      "timestamp": 1796736704
+    },
     {
       "site": "LaLiiga",
       "title": "Real Madridilta yllättävä tiedote – Florentino Pérez joutui leikkauspöydälle",
