@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:46:07.357479+00:00",
+  "updated": "2026-12-10T16:00:37.631207+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,342 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiUrheilu",
+      "title": "Johannes Hösflot Kläbolta vietiin arvostettu palkinto – syy hämmästyttää",
+      "url": "https://www.suomiurheilu.com/2026/12/johannes-hosflot-klabolta-vietiin-arvostettu-palkinto-syy-hammastyttaa/",
+      "timestamp": 1796917364
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Kylian Mbappé: Harry Kane ansaitsi Ballon d’Orin – ”Olin surullinen sen illan ajan”",
+      "url": "https://www.laliiga.com/2026/12/10/kylian-mbappe-harry-kane-ansaitsi-ballon-dorin-olin-surullinen-sen-illan-ajan/",
+      "timestamp": 1796917332
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Toimittaja: Liverpool havittelee Chelsealta viime kesänä lipsahtanutta tähteä",
+      "url": "https://www.valioliiga.com/2026/12/10/toimittaja-liverpool-havittelee-chelsealta-viime-kesana-lipsahtanutta-tahtea/",
+      "timestamp": 1796917169
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Joan Laporta kertoi mielipiteensä Barcelonan loistavasta syyskaudesta",
+      "url": "https://www.laliiga.com/2026/12/10/joan-laporta-kertoi-mielipiteensa-barcelonan-loistavasta-syyskaudesta/",
+      "timestamp": 1796916430
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Joel Pohjanpalon saama rangaistuspotku oli komediaa – ”Yksi järjettömimmistä rankkareista koskaan”",
+      "url": "https://www.suomifutis.com/2026/12/joel-pohjanpalon-saama-rangaistuspotku-oli-komediaa-yksi-jarjettomimmista-rankkareista-koskaan/",
+      "timestamp": 1796915784
+    },
+    {
+      "site": "Leijonat",
+      "title": "Kultaleijona Harri Säteri voi lähteä jo kesken kauden – huippuseura kiinnostui",
+      "url": "https://www.leijonat.com/2026/12/10/kultaleijona-harri-sateri-voi-lahtea-jo-kesken-kauden-huippuseura-kiinnostui/",
+      "timestamp": 1796915700
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Harri Säteri voi lähteä Bielistä jo kesken kauden – tässäkö tuleva seura?",
+      "url": "https://www.suomikiekko.com/2026/12/harri-sateri-voi-lahtea-bielista-jo-kesken-kauden-tassako-tuleva-seura/",
+      "timestamp": 1796915100
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Antti Muurinen muisteli HJK:n ikimuistoista eurotaivalta – puntaroi myös Huuhkajien tulevaisuutta",
+      "url": "https://www.suomifutis.com/2026/12/antti-muurinen-muisteli-hjkn-ikimuistoista-eurotaivalta-puntaroi-myos-huuhkajien-tulevaisuutta/",
+      "timestamp": 1796914249
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Aitio: Suomalaishiihtäjä käytti sallittua ainetta – iltaisin seurasi karu jälkiseuraus",
+      "url": "https://www.suomiurheilu.com/2026/12/aitio-suomalaishiihtaja-kaytti-sallittua-ainetta-iltaisin-seurasi-karu-jalkiseuraus/",
+      "timestamp": 1796913900
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Torontossa puhelin kuumana – Lähde: GM virittelee isoja pelaajakauppoja",
+      "url": "https://www.nhlsuomi.com/2026/12/10/torontossa-puhelin-kuumana-lahde-gm-virittelee-isoja-pelaajakauppoja/",
+      "timestamp": 1796913756
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Expressen: AIK haastatellut Toni Koskelaa",
+      "url": "https://www.suomifutis.com/2026/12/expressen-aik-haastatellut-toni-koskelaa/",
+      "timestamp": 1796913188
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Sonja Leinamo loisti jälleen – Suvi Minkkiseltä vaisu päivä ladulla",
+      "url": "https://www.suomiurheilu.com/2026/12/sonja-leinamo-loisti-jalleen-suvi-minkkiselta-vaisu-paiva-ladulla/",
+      "timestamp": 1796912790
+    },
+    {
+      "site": "Valioliiga",
+      "title": "BBC: Manchester United vahvistamassa tärkeää positiota vasta tammikuun siirtoikkunan jälkeen",
+      "url": "https://www.valioliiga.com/2026/12/10/bbc-manchester-united-vahvistamassa-tarkeaa-positiota-vasta-tammikuun-siirtoikkunan-jalkeen/",
+      "timestamp": 1796912408
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Leijonat iskee Tshekin kimppuun – tässä Suomen kokoonpano",
+      "url": "https://www.suomikiekko.com/2026/12/leijonat-iskee-tshekin-kimppuun-tassa-suomen-kokoonpano/",
+      "timestamp": 1796910440
+    },
+    {
+      "site": "Leijonat",
+      "title": "Leijonien EHT-turnaus starttaa – tässä kentälliset Tshekki-otteluun",
+      "url": "https://www.leijonat.com/2026/12/10/leijonien-eht-turnaus-starttaa-tassa-kentalliset-tshekki-otteluun/",
+      "timestamp": 1796910211
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Hiihtomaailmassa kuohuu – FIS:n ratkaisu sai tähdet takajaloilleen",
+      "url": "https://www.suomiurheilu.com/2026/12/hiihtomaailmassa-kuohuu-fisn-ratkaisu-sai-tahdet-takajaloilleen/",
+      "timestamp": 1796910000
+    },
+    {
+      "site": "Leijonat",
+      "title": "HIFK:lle uusi maalivahti – pelannut tällä kaudella Suomi-sarjassa",
+      "url": "https://www.leijonat.com/2026/12/10/hifklle-uusi-maalivahti-pelannut-talla-kaudella-suomi-sarjassa/",
+      "timestamp": 1796909768
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "HIFK lainasi maalivahdin toisesta Liiga-seurasta – pelannut Suomi-sarjassa tällä kaudella",
+      "url": "https://www.suomikiekko.com/2026/12/hifk-lainasi-maalivahdin-toisesta-liiga-seurasta-pelannut-suomi-sarjassa-talla-kaudella/",
+      "timestamp": 1796909492
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "AC Oulu sopimukseen Allsvenskan-topparin kanssa",
+      "url": "https://www.suomifutis.com/2026/12/ac-oulu-sopimukseen-allsvenskan-topparin-kanssa/",
+      "timestamp": 1796909300
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Harri Heliövaaralle ikävä tieto ATP:ltä",
+      "url": "https://www.suomitennis.com/2026/12/10/harri-heliovaaralle-ikava-tieto-atplta/",
+      "timestamp": 1796908023
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Liverpoolin avainpelaajan pelikunto kysymysmerkki – saattaa jäädä sivuun viikonlopun pelistä",
+      "url": "https://www.valioliiga.com/2026/12/10/liverpoolin-avainpelaajan-pelikunto-kysymysmerkki-saattaa-jaada-sivuun-viikonlopun-pelista/",
+      "timestamp": 1796906677
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venäläistähdet palaavat maailmancupiin – mukana Pekingin olympiasankari",
+      "url": "https://www.suomiurheilu.com/2026/12/venalaistahdet-palaavat-maailmancupiin-mukana-pekingin-olympiasankari/",
+      "timestamp": 1796906485
+    },
+    {
+      "site": "Leijonat",
+      "title": "Kärppien ruotsalaishyökkääjä lähtee – siirtyy toiseen Liiga-seuraan",
+      "url": "https://www.leijonat.com/2026/12/10/karppien-ruotsalaishyokkaaja-lahtee-siirtyy-toiseen-liiga-seuraan/",
+      "timestamp": 1796905200
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Aleksandr Georgijeville jättisopimus",
+      "url": "https://www.nhlsuomi.com/2026/12/10/aleksandr-georgijeville-jattisopimus/",
+      "timestamp": 1796904900
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Lauri Markkasen paluuta harkitaan yllättävän pian",
+      "url": "https://www.suomikoris.com/2026/12/10/lauri-markkasen-paluuta-harkitaan-yllattavan-pian/",
+      "timestamp": 1796904732
+    },
+    {
+      "site": "LaLiiga",
+      "title": "MD: Barcelonaan huhuttu huipputoppari ei vakuuta seurajohtoa",
+      "url": "https://www.laliiga.com/2026/12/10/md-barcelonaan-huhuttu-huipputoppari-ei-vakuuta-seurajohtoa/",
+      "timestamp": 1796904728
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "KalPa nappasi hyökkääjän Kärpistä – ”Meidän näköisemme pelaaja”",
+      "url": "https://www.suomikiekko.com/2026/12/kalpa-nappasi-hyokkaajan-karpista-erittain-hyva-luistelija/",
+      "timestamp": 1796903100
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Virallista: Unai Emery allekirjoitti pitkän jatkosopimuksen",
+      "url": "https://www.valioliiga.com/2026/12/10/virallista-unai-emery-allekirjoitti-pitkan-jatkosopimuksen/",
+      "timestamp": 1796902522
+    },
+    {
+      "site": "Leijonat",
+      "title": "TPS:ssä tuulee – ulkomaalaisflopille tuli lähtö",
+      "url": "https://www.leijonat.com/2026/12/10/tpsssa-tuulee-ulkomaalaisflopille-tuli-lahto/",
+      "timestamp": 1796902500
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Kaikki Grand Slamit sivusta seurannut huippupelaaja tekee paluuta",
+      "url": "https://www.suomitennis.com/2026/12/10/kaikki-grand-slamit-sivusta-seurannut-huippupelaaja-tekee-paluuta/",
+      "timestamp": 1796901754
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Olisiko Aurélien Tchouaméni voinut päätyä Liverpooliin? Jamie Carragher otti asian puheeksi",
+      "url": "https://www.valioliiga.com/2026/12/10/olisiko-aurelien-tchouameni-voinut-paatya-liverpooliin-jamie-carragher-otti-asian-puheeksi/",
+      "timestamp": 1796901287
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Jamie Carragher yllättyi Liverpoolin tappiosta Mestarien liigassa: ”Surkea tulos”",
+      "url": "https://www.valioliiga.com/2026/12/10/jamie-carragher-yllattyi-liverpoolin-tappiosta-mestarien-liigassa-surkea-tulos/",
+      "timestamp": 1796900922
+    },
+    {
+      "site": "Leijonat",
+      "title": "Lehti: TPS nappasi uuden hyökkääjän – kauden tehot 0+0",
+      "url": "https://www.leijonat.com/2026/12/10/lehti-tps-nappasi-uuden-hyokkaajan-kauden-tehot-00/",
+      "timestamp": 1796900700
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "TSN: Jarmo Kekäläinen virittelee isoa peliliikettä – puolustaja lihoiksi?",
+      "url": "https://www.nhlsuomi.com/2026/12/10/tsn-jarmo-kekalainen-virittelee-isoa-peliliiketta-puolustaja-lihoiksi/",
+      "timestamp": 1796900193
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "TPS:ssä käy ovi – ulkomaalaisfloppi pakkasi laukkunsa",
+      "url": "https://www.suomikiekko.com/2026/12/tpsssa-kay-ovi-ulkomaalaisfloppi-pakkasi-laukkunsa/",
+      "timestamp": 1796899808
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lehtitieto: TPS vahvistuu nollan tehopisteen miehellä",
+      "url": "https://www.suomikiekko.com/2026/12/lehtitieto-tps-vahvistuu-nollan-tehopisteen-miehella/",
+      "timestamp": 1796899199
+    },
+    {
+      "site": "Leijonat",
+      "title": "IS: Jokerit kasaa jo ensi kauden joukkuetta – tämä mies kelpasi",
+      "url": "https://www.leijonat.com/2026/12/10/is-jokerit-kasaa-jo-ensi-kauden-joukkuetta-tama-mies-kelpasi/",
+      "timestamp": 1796898808
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IS: Jokerit kasaa ensi kauden joukkuetta – tällainen mies kelpasi",
+      "url": "https://www.suomikiekko.com/2026/12/is-jokerit-kasaa-ensi-kauden-joukkuetta-tallainen-mies-kelpasi/",
+      "timestamp": 1796898305
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "HS: Pyry Soiri palaa Veikkausliigaan",
+      "url": "https://www.suomifutis.com/2026/12/hs-pyry-soiri-palaa-veikkausliigaan/",
+      "timestamp": 1796898224
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: Puolustaja jättää TPS:n – sopimus purettu",
+      "url": "https://www.suomifutis.com/2026/12/virallista-puolustaja-jattaa-tpsn-sopimus-purettu/",
+      "timestamp": 1796895828
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Yle: Hiihdon kiistelty kilpailumuoto tekee paluun – FIS perustelee ratkaisua",
+      "url": "https://www.suomiurheilu.com/2026/12/yle-hiihdon-kiistelty-kilpailumuoto-tekee-paluun-fis-perustelee-ratkaisua/",
+      "timestamp": 1796895466
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Hurjavireiselle Leijonat-tähdelle karmea vamma – puoli vuotta sivussa",
+      "url": "https://www.suomikiekko.com/2026/12/hurjavireiselle-leijonat-tahdelle-karmea-vamma-puoli-vuotta-sivussa/",
+      "timestamp": 1796894700
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Athletic Bilbaolta kuittaus Real Madridille – tilastot eivät tue aivan kaikkea kritiikkiä",
+      "url": "https://www.laliiga.com/2026/12/10/athletic-bilbaolta-kuittaus-real-madridille-tilastot-eivat-tue-aivan-kaikkea-kritiikkia/",
+      "timestamp": 1796894595
+    },
+    {
+      "site": "Leijonat",
+      "title": "Roby Järventien kausi ohi – pysäyttävä paljastus suomalaisen tilasta",
+      "url": "https://www.leijonat.com/2026/12/10/roby-jarventien-kausi-ohi-pysayttava-paljastus-suomalaisen-tilasta/",
+      "timestamp": 1796894400
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Stephen Curry on matkalla NBA:n kaikkien aikojen tehokkaimpaan kauteen",
+      "url": "https://www.suomikoris.com/2026/12/10/stephen-curry-on-matkalla-nban-kaikkien-aikojen-tehokkaimpaan-kauteen/",
+      "timestamp": 1796893761
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liigassa jysähti pelaajasiirto! Dylan Fabre jättää Tapparan – tehomies tilalle",
+      "url": "https://www.suomikiekko.com/2026/12/liigassa-jysahti-pelaajasiirto-dylan-fabre-jattaa-tapparan/",
+      "timestamp": 1796891100
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tappara ja Ässät pelaajakaupoilla – maajoukkuemies palaa Poriin",
+      "url": "https://www.leijonat.com/2026/12/10/tappara-ja-assat-pelaajakaupoilla-maajoukkuemies-palaa-poriin/",
+      "timestamp": 1796890745
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Andoni Iraola kommentoi Porto-ottelua: ”Meidän olisi pitänyt …”",
+      "url": "https://www.valioliiga.com/2026/12/10/andoni-iraola-kommentoi-porto-ottelua-meidan-olisi-pitanyt/",
+      "timestamp": 1796890237
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Anne Kyllösen valtava harjoitusmäärä mykistää – keho antoi lopulta varoituksen",
+      "url": "https://www.suomiurheilu.com/2026/12/anne-kyllosen-valtava-harjoitusmaara-mykistaa-keho-antoi-lopulta-varoituksen/",
+      "timestamp": 1796888966
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madridin supertähden ympärillä kuohuu – José Mourinho otti kantaa tilanteeseen",
+      "url": "https://www.laliiga.com/2026/12/10/real-madridin-supertahden-ymparilla-kuohuu-jose-mourinho-otti-kantaa-tilanteeseen/",
+      "timestamp": 1796887000
+    },
+    {
+      "site": "Leijonat",
+      "title": "Patrik Bartosakin saagassa täyskäännös – Pelicansilta painava tiedote",
+      "url": "https://www.leijonat.com/2026/12/10/patrik-bartosakin-saagassa-tayskaannos-pelicansilta-painava-tiedote/",
+      "timestamp": 1796886045
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Pelicansilta painava tiedote Patrik Bartosakista – nyt tuli käänne",
+      "url": "https://www.suomikiekko.com/2026/12/pelicansilta-painava-tiedote-patrik-bartosakista-nyt-tuli-kaanne/",
+      "timestamp": 1796885765
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "IS: Tapparalta kova kaappaus NHL-organisaatiosta",
+      "url": "https://www.nhlsuomi.com/2026/12/10/is-tapparalta-kova-kaappaus-nhl-organisaatiosta/",
+      "timestamp": 1796884529
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Arsenal kuuden ottelun voitottomassa putkessa – nyt kommentoi Mikel Arteta",
+      "url": "https://www.valioliiga.com/2026/12/10/arsenal-kuuden-ottelun-voitottomassa-putkessa-nyt-kommentoi-mikel-arteta/",
+      "timestamp": 1796884174
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid kaatoi Arsenalin ensimmäistä kertaa historiassaan – José Mourinholta ylistävät sanat",
+      "url": "https://www.laliiga.com/2026/12/10/real-madrid-kaatoi-arsenalin-ensimmaista-kertaa-historiassaan-jose-mourinholta-ylistavat-sanat/",
+      "timestamp": 1796882185
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Potkut saanut Toni Koskela puhui tulevaisuudestaan",
+      "url": "https://www.suomifutis.com/2026/12/potkut-saanut-toni-koskela-puhui-tulevaisuudestaan/",
+      "timestamp": 1796878800
+    },
     {
       "site": "SuomiFutis",
       "title": "EM-karsintojen lohkoarvonta sai Teemu Pukin puhelimen laulamaan – ”Puoliakaan en ymmärtänyt”",
