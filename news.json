@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:42:49.470619+00:00",
+  "updated": "2026-12-10T01:46:07.357479+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,282 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiFutis",
+      "title": "EM-karsintojen lohkoarvonta sai Teemu Pukin puhelimen laulamaan – ”Puoliakaan en ymmärtänyt”",
+      "url": "https://www.suomifutis.com/2026/12/em-karsintojen-lohkoarvonta-sai-teemu-pukin-puhelimen-laulamaan-puoliakaan-en-ymmartanyt/",
+      "timestamp": 1796855988
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Draamaa Dortmundin ja Interin Mestarien liigan ottelussa! Tämä puhuttaa vielä",
+      "url": "https://www.bundesliiga.com/2026/12/10/draamaa-dortmundin-ja-interin-mestarien-liigan-ottelussa-tama-puhuttaa-viela/",
+      "timestamp": 1796855083
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Arsenal ja Real Madrid hurjastelivat Mestarien liigan jättiottelussa",
+      "url": "https://www.suomifutis.com/2026/12/arsenal-ja-real-madrid-hurjastelivat-mestarien-liigan-jattiottelussa/",
+      "timestamp": 1796854186
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Kylian Mbappé dominoi Lontoossa – Real Madrid iski neljä maalia Arsenalin verkkoon",
+      "url": "https://www.laliiga.com/2026/12/10/kylian-mbappe-dominoi-lontoossa-real-madrid-iski-nelja-maalia-arsenalin-verkkoon/",
+      "timestamp": 1796853958
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mahalasku! Arsenal ja Liverpool hävisivät Mestarien liigassa",
+      "url": "https://www.valioliiga.com/2026/12/09/mahalasku-arsenal-ja-liverpool-havisivat-mestarien-liigassa/",
+      "timestamp": 1796853396
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Joel Pohjanpalo iski taas maalin!",
+      "url": "https://www.suomifutis.com/2026/12/joel-pohjanpalo-iski-taas-maalin/",
+      "timestamp": 1796850309
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Joonas Rask palasi Liigaan, menetti hampaan ja sai tikkejä: ”Normaalia myskäämistä”",
+      "url": "https://www.suomikiekko.com/2026/12/joonas-rask-palasi-liigaan-menetti-hampaan-ja-sai-tikkeja-normaalia-myskaamista/",
+      "timestamp": 1796848502
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Petri Karjalainen tyytymätön Kärppien pelaamiseen: ”Meidän pitää pystyä ottamaan lusikka kauniiseen käteen…”",
+      "url": "https://www.suomikiekko.com/2026/12/petri-karjalainen-tyytymaton-karppien-pelaamiseen-meidan-pitaa-pystya-ottamaan-lusikka-kauniiseen-kateen/",
+      "timestamp": 1796847496
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Missä ura jatkuu? New York Islanders repimässä suomalaispakin sopimuksen",
+      "url": "https://www.nhlsuomi.com/2026/12/09/missa-ura-jatkuu-new-york-islanders-repimassa-suomalaispakin-sopimuksen/",
+      "timestamp": 1796847265
+    },
+    {
+      "site": "Leijonat",
+      "title": "Mantas Armalis iski taas maalin – ja vieläpä poskettomalla tavalla!",
+      "url": "https://www.leijonat.com/2026/12/09/mantas-armalis-iski-taas-maalin-ja-vielapa-poskettomalla-tavalla/",
+      "timestamp": 1796846504
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Mestarien liigan peli meni rumaksi – tähtipelaaja loukkaantui",
+      "url": "https://www.laliiga.com/2026/12/09/mestarien-liigan-peli-meni-rumaksi-tahtipelaaja-loukkaantui/",
+      "timestamp": 1796846196
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "HJK ylsi taas huippusuoritukseen Youth Leaguessa – murskasi norjalaisvastustajan ja eteni pudotuspeleihin",
+      "url": "https://www.suomifutis.com/2026/12/hjk-ylsi-taas-huippusuoritukseen-youth-leaguessa-murskasi-norjalaisvastustajan-ja-eteni-pudotuspeleihin/",
+      "timestamp": 1796846166
+    },
+    {
+      "site": "Leijonat",
+      "title": "HIFK lähellä uskomatonta temppua! Kaikki mureni loppuhetkillä",
+      "url": "https://www.leijonat.com/2026/12/09/hifk-lahella-uskomatonta-temppua-kaikki-mureni-loppuhetkilla/",
+      "timestamp": 1796843850
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Tanskalaismedia: Veikkausliigan seura neuvottelee maalivahdista",
+      "url": "https://www.suomifutis.com/2026/12/tanskalaismedia-veikkausliigan-seura-neuvottelee-maalivahdista/",
+      "timestamp": 1796843392
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liigassa tehtiin keskiviikkona huikea ennätys!",
+      "url": "https://www.suomikiekko.com/2026/12/liigassa-tehtiin-keskiviikkona-huikea-ennatys/",
+      "timestamp": 1796842836
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Oskari Paldanius paljasti menestyksensä salaisuuden",
+      "url": "https://www.suomitennis.com/2026/12/09/oskari-paldanius-paljasti-menestyksensa-salaisuuden/",
+      "timestamp": 1796842256
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Australian avointen sensaatiomestarilta pysäyttävä ilmoitus",
+      "url": "https://www.suomitennis.com/2026/12/09/australian-avointen-sensaatiomestarilta-pysayttava-ilmoitus/",
+      "timestamp": 1796838913
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Harmittava uutinen: Norwichin päävalmentajalla syöpä",
+      "url": "https://www.valioliiga.com/2026/12/09/harmittava-uutinen-norwichin-paavalmentajalla-syopa/",
+      "timestamp": 1796838173
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Erik Karlssonista tipahti makea siirtohuhu!",
+      "url": "https://www.suomikiekko.com/2026/12/erik-karlssonista-tipahti-makea-siirtohuhu/",
+      "timestamp": 1796837829
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Emi Martínezilta suorat sanat Birminghamin kaupungista: ”Kuin hautausmaa”",
+      "url": "https://www.valioliiga.com/2026/12/09/emi-martinezilta-suorat-sanat-birminghamin-kaupungista-kuin-hautausmaa/",
+      "timestamp": 1796837769
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Matthijs de Ligt vaatii kärsivällisyyttä: ”Emme ole taikureita”",
+      "url": "https://www.valioliiga.com/2026/12/09/matthijs-de-ligt-vaatii-karsivallisyytta-emme-ole-taikureita/",
+      "timestamp": 1796836317
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomi kohtaa MM-kisojen suurimman yllättäjän – rankkarit ratkaisivat trillerin",
+      "url": "https://www.suomiurheilu.com/2026/12/suomi-kohtaa-mm-kisojen-suurimman-yllattajan-rankkarit-ratkaisivat-trillerin/",
+      "timestamp": 1796835563
+    },
+    {
+      "site": "Huuhkajat",
+      "title": "Huuhkajissakin pelannut SM-kultamitalisti siirtyy Veikkausliigasta ulkomaille",
+      "url": "https://www.huuhkajat.com/2026/12/huuhkajissakin-pelannut-sm-kultamitalisti-siirtyy-veikkausliigasta-ulkomaille/",
+      "timestamp": 1796835269
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Leijonien EHT-joukkueeseen muutos – Rasmus Kupari ulos",
+      "url": "https://www.suomikiekko.com/2026/12/leijonien-eht-joukkueeseen-muutos-rasmus-kupari-ulos/",
+      "timestamp": 1796834715
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Toni Koskelalle potkut antanut Kalmar palkkasi uuden päävalmentajan",
+      "url": "https://www.suomifutis.com/2026/12/toni-koskelalle-potkut-antanut-kalmar-palkkasi-uuden-paavalmentajan/",
+      "timestamp": 1796834667
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Krista Pärmäkoski paljasti suunnitelmansa somessa",
+      "url": "https://www.suomiurheilu.com/2026/12/krista-parmakoski-paljasti-suunnitelmansa-somessa/",
+      "timestamp": 1796833058
+    },
+    {
+      "site": "Leijonat",
+      "title": "Leijonat koki taas takaiskun! NHL:stä tuttu hyökkääjä sivuun",
+      "url": "https://www.leijonat.com/2026/12/09/leijonat-koki-taas-takaiskun-nhlsta-tuttu-hyokkaaja-sivuun/",
+      "timestamp": 1796832725
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Puolustaja haluaa jättää Manchester Cityn",
+      "url": "https://www.valioliiga.com/2026/12/09/puolustaja-haluaa-jattaa-manchester-cityn/",
+      "timestamp": 1796830611
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Erik Karlssonista tipahti kutkuttava siirtospekulaatio!",
+      "url": "https://www.nhlsuomi.com/2026/12/09/erik-karlssonista-tipahti-kutkuttava-siirtospekulaatio/",
+      "timestamp": 1796829647
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "SM-kultaa voittanut laitapakki lähtee Interistä ulkomaille",
+      "url": "https://www.suomifutis.com/2026/12/sm-kultaa-voittanut-laitapakki-lahtee-interista-ulkomaille/",
+      "timestamp": 1796829545
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Nikita Kutsherov Vegasiin? NHL-sisäpiiriläinen nosti esiin hurjan skenaarion",
+      "url": "https://www.nhlsuomi.com/2026/12/09/nikita-kutsherov-vegasiin-nhl-sisapiirilainen-nosti-esiin-hurjan-skenaarion/",
+      "timestamp": 1796829300
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Näin Rafael Nadal arvioi Novak Djokovicin tulevaisuutta – yksi luku jää saavuttamatta",
+      "url": "https://www.suomitennis.com/2026/12/09/nain-rafael-nadal-arvioi-novak-djokovicin-tulevaisuutta-yksi-luku-jaa-saavuttamatta/",
+      "timestamp": 1796827769
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Rasmus Ristolaisen päivät Philadelphiassa luetut? Nämä kolme seuraa vahvoilla",
+      "url": "https://www.suomikiekko.com/2026/12/rasmus-ristolaisen-paivat-philadelphiassa-luetut-nama-kolme-seuraa-vahvoilla/",
+      "timestamp": 1796825700
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaisessa jalkapallossa tapahtuu historiallinen muutos – Veikkausliiga jää historiaan",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaisessa-jalkapallossa-tapahtuu-historiallinen-muutos-veikkausliiga-jaa-historiaan/",
+      "timestamp": 1796824281
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Salibandyn MM-kisojen järjestelyille täyslaidallinen suomalaisvalmentajalta",
+      "url": "https://www.suomiurheilu.com/2026/12/salibandyn-mm-kisojen-jarjestelyille-tayslaidallinen-suomalaisvalmentajalta/",
+      "timestamp": 1796823305
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Virallinen arvio: Arsenal pääsi kuin koira veräjästä Manchester Cityä vastaan",
+      "url": "https://www.valioliiga.com/2026/12/09/virallinen-arvio-arsenal-paasi-kuin-koira-verajasta-manchester-citya-vastaan/",
+      "timestamp": 1796822580
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Connor McDavid valittiin Kanadan parhaaksi – NBA:n megatähti jäi taakse",
+      "url": "https://www.nhlsuomi.com/2026/12/09/connor-mcdavid-jatti-nban-mvpn-taakseen-tahan-ei-ollut-pystynyt-yksikaan-nhl-pelaaja-11-vuoteen/",
+      "timestamp": 1796822100
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Haastattelu: Kalmarista poistunut Toni Koskela on saanut yhteydenottoja muista seuroista",
+      "url": "https://www.suomifutis.com/2026/12/haastattelu-toni-koskela/",
+      "timestamp": 1796821200
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Christian Eriksen lopettaa",
+      "url": "https://www.valioliiga.com/2026/12/09/christian-eriksen-lopettaa/",
+      "timestamp": 1796821103
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Veikkausliigan nimi vaihtuu",
+      "url": "https://www.suomifutis.com/2026/12/veikkausliigan-nimi-vaihtuu/",
+      "timestamp": 1796820542
+    },
+    {
+      "site": "Leijonat",
+      "title": "SaiPan kultakypärän ura koki täyskäännöksen – suoraa puhetta viime kauden vaikeuksista",
+      "url": "https://www.leijonat.com/2026/12/09/saipan-kultakyparan-ura-koki-tayskaannoksen-suoraa-puhetta-viime-kauden-vaikeuksista/",
+      "timestamp": 1796820050
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Christian Eriksen: Ura päättyy",
+      "url": "https://www.suomifutis.com/2026/12/christian-eriksen-ura-paattyy/",
+      "timestamp": 1796819837
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lukossa sivurooliin ajautunut hyökkääjä nousi SaiPan ykköstykiksi – avautuu vaikeasta viime kaudesta: ”Henkisesti aika raskas”",
+      "url": "https://www.suomikiekko.com/2026/12/lukossa-sivurooliin-ajautunut-hyokkaaja-nousi-saipan-ykkostykiksi-avautuu-vaikeasta-viime-kaudesta-henkisesti-aika-raskas/",
+      "timestamp": 1796819795
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tyly väite: MM-kultaleijona on NHL:n laiskin pelaaja",
+      "url": "https://www.leijonat.com/2026/12/09/tyly-vaite-mm-kultaleijona-on-nhln-laiskin-pelaaja/",
+      "timestamp": 1796819700
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Suomalaistähti nimettiin NHL:n ”laiskimmaksi” pelaajaksi",
+      "url": "https://www.suomikiekko.com/2026/12/suomalaistahti-nimettiin-nhln-laiskimmaksi-pelaajaksi/",
+      "timestamp": 1796818500
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Paul Maurice kertoi näkemyksensä eurooppalaisvalmentajista NHL:ssä – Tuomo Ruutu täyttää tärkeän kriteerin",
+      "url": "https://www.nhlsuomi.com/2026/12/09/paul-maurice-kertoi-nakemyksensa-eurooppalaisvalmentajista-nhlssa-tuomo-ruutu-tayttaa-tarkean-kriteerin/",
+      "timestamp": 1796817600
+    },
     {
       "site": "SuomiKoris",
       "title": "Lauri Markkasen palautumisessa merkittävä edistysaskel",
