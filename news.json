@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:00:37.631207+00:00",
+  "updated": "2026-12-11T07:59:59.285642+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,198 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suvi Minkkinen avasi vaisujen tulostensa taustoja – yksi asia herättää toivoa",
+      "url": "https://www.suomiurheilu.com/2026/12/suvi-minkkinen-avasi-vaisujen-tulostensa-taustoja-yksi-asia-herattaa-toivoa/",
+      "timestamp": 1796975700
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Lauri Markkaselta komea paluu – avainasemassa Los Angeles Lakersin kaadossa",
+      "url": "https://www.suomikoris.com/2026/12/11/lauri-markkaselta-komea-paluu-avainasemassa-los-angeles-lakersin-kaadossa/",
+      "timestamp": 1796975256
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Lotta Haralalta rohkaiseva päivitys vakavan vamman jälkeen",
+      "url": "https://www.suomiurheilu.com/2026/12/lotta-haralalta-rohkaiseva-paivitys-vakavan-vamman-jalkeen/",
+      "timestamp": 1796974564
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jarmo Kekäläinen pamautti vaihtokaupan NHL:ssä!",
+      "url": "https://www.suomikiekko.com/2026/12/jarmo-kekalainen-pamautti-vaihtokaupan-nhlssa/",
+      "timestamp": 1796974121
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Jarmo Kekäläinen pisti tuulemaan NHL:ssä – nimimiehet vaihtoon!",
+      "url": "https://www.nhlsuomi.com/2026/12/11/jarmo-kekalainen-pisti-tuulemaan-nhlssa-nimimiehet-vaihtoon/",
+      "timestamp": 1796973936
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Fantasy Premier League: GW 15 – hyppää tämän joukkueen kelkkaan",
+      "url": "https://www.valioliiga.com/2026/12/11/fantasy-premier-league-gw-15-hyppaa-taman-joukkueen-kelkkaan/",
+      "timestamp": 1796973371
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Brighton tasapeliin AS Monacoa vastaan – 22-vuotias vierailija varasti huomion",
+      "url": "https://www.valioliiga.com/2026/12/11/brighton-tasapeliin-as-monacoa-vastaan-22-vuotias-vierailija-varasti-huomion/",
+      "timestamp": 1796940713
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Raphinha toivotti Erling Braut Haalandin tervetulleeksi Barcelonaan",
+      "url": "https://www.laliiga.com/2026/12/10/raphinha-toivotti-erling-braut-haalandin-tervetulleeksi-barcelonaan/",
+      "timestamp": 1796938143
+    },
+    {
+      "site": "Leijonat",
+      "title": "NHL-sopimus purettu – suomalaisjärkäle siirtyy Tapparaan",
+      "url": "https://www.leijonat.com/2026/12/10/nhl-sopimus-purettu-suomalaisjarkale-siirtyy-tapparaan/",
+      "timestamp": 1796934800
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Karhu Basketille uusi sentteri ulkomaille lähtevän vahvistuksen tilalle",
+      "url": "https://www.suomikoris.com/2026/12/10/karhu-basketille-uusi-sentteri-ulkomaille-lahtevan-vahvistuksen-tilalle/",
+      "timestamp": 1796934727
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Tapparalta kova kiinnitys – haaviin jättikokoinen suomalaispuolustaja NHL-organisaatiosta",
+      "url": "https://www.suomikiekko.com/2026/12/tapparalta-kova-kiinnitys-haaviin-jattikokoinen-suomalaispuolustaja-nhl-organisaatiosta/",
+      "timestamp": 1796934450
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Suomalaispuolustajan NHL-sopimus purettiin – siirtyy Tapparaan",
+      "url": "https://www.nhlsuomi.com/2026/12/10/suomalaispuolustajan-nhl-sopimus-purettiin-siirtyy-tapparaan/",
+      "timestamp": 1796934195
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Haastattelu: Ari Lahti avasi Huuhkajien päävalmentajavaihdoksen taustoja",
+      "url": "https://www.suomifutis.com/2026/12/haastattelu-ari-lahti-avasi-huuhkajien-paavalmentajavaihdoksen-taustoja/",
+      "timestamp": 1796934104
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Torstain europeli jätti katkeran maun KuPSille – ottelun jälkeen paljonpuhuva näky",
+      "url": "https://www.suomifutis.com/2026/12/torstain-europeli-jatti-katkeran-maun-kupsille-ottelun-jalkeen-paljonpuhuva-naky/",
+      "timestamp": 1796933458
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Leijonat nujersi Tshekin – rankkarit sataprosenttisella tehokkuudella sisään",
+      "url": "https://www.suomikiekko.com/2026/12/leijonat-nujersi-tshekin-rankkarit-sataprosenttisella-tehokkuudella-sisaan/",
+      "timestamp": 1796932383
+    },
+    {
+      "site": "Leijonat",
+      "title": "Leijonilta jäätävä suoritus voittomaalikilpailussa – Tshekki taipui",
+      "url": "https://www.leijonat.com/2026/12/10/leijonilta-jaatava-suoritus-voittomaalikilpailussa-tshekki-taipui/",
+      "timestamp": 1796932133
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomi näytti armottoman tasonsa MM-kisoissa",
+      "url": "https://www.suomiurheilu.com/2026/12/suomi-naytti-armottoman-tasonsa-mm-kisoissa/",
+      "timestamp": 1796931738
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Entinen La Liga -hyökkääjä neljäksi vuodeksi vankilaan",
+      "url": "https://www.laliiga.com/2026/12/10/entinen-la-liga-hyokkaaja-neljaksi-vuodeksi-vankilaan/",
+      "timestamp": 1796930898
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "KuPS hemmotteli kotiyleisöä ilouutisella",
+      "url": "https://www.suomifutis.com/2026/12/kups-hemmotteli-kotiyleisoa-ilouutisella/",
+      "timestamp": 1796930022
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Ilves julkisti uuden valmentajasopimuksen",
+      "url": "https://www.suomifutis.com/2026/12/ilves-julkisti-uuden-valmentajasopimuksen/",
+      "timestamp": 1796928854
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Huhumylly saa vauhtia: Crystal Palacen Tyrick Mitchell voi mennä vielä Manchester City -puolustajan edelle",
+      "url": "https://www.valioliiga.com/2026/12/10/huhumylly-saa-vauhtia-crystal-palacen-tyrick-mitchell-voi-menna-viela-manchester-city-puolustajan-edelle/",
+      "timestamp": 1796928164
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ei ole totta! Eeli Tolvanen kuukausiksi sivuun NHL:ssä",
+      "url": "https://www.leijonat.com/2026/12/10/ei-ole-totta-eeli-tolvanen-kuukausiksi-sivuun-nhlssa/",
+      "timestamp": 1796927833
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Eeli Tolvaselle karmea takaisku NHL:ssä – kuukausien sairausloma edessä",
+      "url": "https://www.suomikiekko.com/2026/12/eeli-tolvaselle-karmea-takaisku-nhlssa-kuukausien-sairausloma-edessa/",
+      "timestamp": 1796927609
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Eeli Tolvasesta tipahti karmea uutinen – pitkään sivussa",
+      "url": "https://www.nhlsuomi.com/2026/12/10/eeli-tolvasesta-tipahti-karmea-uutinen-pitkaan-sivussa/",
+      "timestamp": 1796927352
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Sonja Leinamo ei ollut uskoa korviaan – valmentajan huuto yllätti täysin",
+      "url": "https://www.suomiurheilu.com/2026/12/sonja-leinamo-ei-ollut-uskoa-korviaan-valmentajan-huuto-yllatti-taysin/",
+      "timestamp": 1796924402
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Lähde: NBA:n laajennusseuraa ollaan ostamassa poskettomalla summalla",
+      "url": "https://www.suomikoris.com/2026/12/10/lahde-nban-laajennusseuraa-ollaan-ostamassa-poskettomalla-summalla/",
+      "timestamp": 1796922718
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Jo 41 vuotta täyttänyt Valioliigan seuraikoni porskuttaa yhä Kolumbiassa – ratkaisuottelussa huima maali",
+      "url": "https://www.valioliiga.com/2026/12/10/jo-41-vuotta-tayttanyt-valioliigan-seuraikoni-porskuttaa-yha-kolumbiassa-ratkaisuottelussa-huima-maali/",
+      "timestamp": 1796922551
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Tero Pitkämäen jälkikasvu säväyttää jälleen – kaikkien aikojen paras hallitulos",
+      "url": "https://www.suomiurheilu.com/2026/12/tero-pitkamaen-jalkikasvu-savayttaa-jalleen-kaikkien-aikojen-paras-hallitulos/",
+      "timestamp": 1796920523
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Koke hiipii kaikessa hiljaisuudessa jalkapallohistorian suurimpien ikonien ohi",
+      "url": "https://www.laliiga.com/2026/12/10/koke-hiipii-kaikessa-hiljaisuudessa-jalkapallohistorian-suurimpien-ikonien-ohi/",
+      "timestamp": 1796919897
+    },
+    {
+      "site": "Leijonat",
+      "title": "Olli Jokisen seurassa tapahtuu nyt paljon – uusi valmentaja ja Suomen ex-NHL-mies mukaan",
+      "url": "https://www.leijonat.com/2026/12/10/olli-jokisen-seurassa-tapahtuu-nyt-paljon-uusi-valmentaja-ja-suomen-ex-nhl-mies-mukaan/",
+      "timestamp": 1796919300
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Espanja hakee ensimmäistä poikien MM-kultaansa – finaali näkyy maksutta",
+      "url": "https://www.laliiga.com/2026/12/10/espanja-hakee-ensimmaista-poikien-mm-kultaansa-finaali-nakyy-maksutta/",
+      "timestamp": 1796919126
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Olli Jokisen joukkueessa tapahtuu – rinnalle kokenut apumies, uusi suomalaishyökkääjä mukaan harjoituksiin",
+      "url": "https://www.suomikiekko.com/2026/12/olli-jokisen-joukkueessa-tapahtuu-rinnalle-kokenut-apumies-uusi-suomalaishyokkaaja-mukaan-harjoituksiin/",
+      "timestamp": 1796919000
+    },
     {
       "site": "SuomiUrheilu",
       "title": "Johannes Hösflot Kläbolta vietiin arvostettu palkinto – syy hämmästyttää",
