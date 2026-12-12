@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:24:30.691873+00:00",
+  "updated": "2026-12-12T15:59:39.453005+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,246 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "Ville Kosken Alavésilta nähtiin dramaattinen nousu",
+      "url": "https://www.laliiga.com/2026/12/12/ville-kosken-alavesilta-nahtiin-dramaattinen-nousu/",
+      "timestamp": 1797091013
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Saudi-Arabian suurseura jäi tasapeliin, ja se tietää hyvää FC Interille",
+      "url": "https://www.suomifutis.com/2026/12/saudi-arabian-suurseura-jai-tasapeliin-ja-se-tietaa-hyvaa-fc-interille/",
+      "timestamp": 1797089557
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Puolalainen toimittaja: Elmo Henriksson lähellä siirtoa Legia Varsovaan",
+      "url": "https://www.suomifutis.com/2026/12/puolalainen-toimittaja-elmo-henriksson-lahella-siirtoa-legia-varsovaan/",
+      "timestamp": 1797088948
+    },
+    {
+      "site": "Leijonat",
+      "title": "Leijonien ylivoimapeli pahassa solmussa – Antti Pennasen miehistö taipui Ruotsille",
+      "url": "https://www.leijonat.com/2026/12/12/leijonien-ylivoimapeli-pahassa-solmussa-antti-pennasen-miehisto-taipui-ruotsille/",
+      "timestamp": 1797088564
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaishiihtäjälle tyly kohtalo Davosissa – ”Iso mörkö harteilla”",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaishiihtajalle-tyly-kohtalo-davosissa-iso-morko-harteilla/",
+      "timestamp": 1797084967
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Internazionale hyllytti pelaajansa liikenneonnettomuuden jälkeen",
+      "url": "https://www.suomifutis.com/2026/12/internazionale-hyllytti-pelaajansa-liikenneonnettomuuden-jalkeen/",
+      "timestamp": 1797084450
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jevgeni Malkin kaupataan NHL:ssä – tämä on tilanne nyt",
+      "url": "https://www.suomikiekko.com/2026/12/jevgeni-malkin-kaupataan-nhlssa-tama-on-tilanne-nyt/",
+      "timestamp": 1797083784
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ilkka Herola ja Minja Korhonen onnistuivat Italiassa – yksi asia jäi harmittamaan",
+      "url": "https://www.suomiurheilu.com/2026/12/ilkka-herola-ja-minja-korhonen-onnistuivat-italiassa-yksi-asia-jai-harmittamaan/",
+      "timestamp": 1797083142
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Jevgeni Malkinista kauppatavaraa! Kutkuttava paljastus tulevasta siirrosta",
+      "url": "https://www.nhlsuomi.com/2026/12/12/jevgeni-malkinista-kauppatavaraa-kutkuttava-paljastus-tulevasta-siirrosta/",
+      "timestamp": 1797082905
+    },
+    {
+      "site": "LaLiiga",
+      "title": "José Mourinho otti kantaa Viníciuksen käytökseen",
+      "url": "https://www.laliiga.com/2026/12/12/jose-mourinho-otti-kantaa-viniciuksen-kaytokseen/",
+      "timestamp": 1797079855
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Paul George loisti NBA Cupin finaalissa – veteraanitähdelle mestaruus merkitsi paljon",
+      "url": "https://www.suomikoris.com/2026/12/12/paul-george-loisti-nba-cupin-finaalissa-veteraanitahdelle-mestaruus-merkitsi-paljon/",
+      "timestamp": 1797079108
+    },
+    {
+      "site": "Leijonat",
+      "title": "IL: Rikard Grönborg ryöpyttää suomalaista pääsarjakiekkoa – esitti rajun vaatimuksen",
+      "url": "https://www.leijonat.com/2026/12/12/il-rikard-gronborg-ryopyttaa-suomalaista-paasarjakiekkoa-esitti-rajun-vaatimuksen/",
+      "timestamp": 1797078994
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Vuoden sivussa ollut tennistähti pudotti uutispommin",
+      "url": "https://www.suomitennis.com/2026/12/12/vuoden-sivussa-ollut-tennistahti-pudotti-uutispommin/",
+      "timestamp": 1797078822
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IL: Rikard Grönborgilta murskaavaa kritiikkiä Liigan johdolle – yksi mies sai kuulla kunniansa",
+      "url": "https://www.suomikiekko.com/2026/12/il-rikard-gronborgilta-murskaavaa-kritiikkia-liigan-johdolle-yksi-mies-sai-kuulla-kunniansa/",
+      "timestamp": 1797078665
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Arne Slot puhui avoimesti Liverpool-vuosistaan – katuu tämän pelaajan myyntiä",
+      "url": "https://www.valioliiga.com/2026/12/12/arne-slot-puhui-avoimesti-liverpool-vuosistaan-katuu-taman-pelaajan-myyntia/",
+      "timestamp": 1797078239
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Sonja Leinamon vahva alkukausi jatkuu – nyt tuli uran paras takaa-ajotulos",
+      "url": "https://www.suomiurheilu.com/2026/12/sonja-leinamon-vahva-alkukausi-jatkuu-nyt-tuli-uran-paras-takaa-ajotulos/",
+      "timestamp": 1797076460
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ilvekselle huonoja uutisia – tähtihyökkääjä ja luottopuolustaja sivussa",
+      "url": "https://www.leijonat.com/2026/12/12/ilvekselle-huonoja-uutisia-tahtihyokkaaja-ja-luottopuolustaja-sivussa/",
+      "timestamp": 1797075918
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Ilvekselle karu takaisku – kaksi avainmiestä sivussa",
+      "url": "https://www.suomikiekko.com/2026/12/ilvekselle-karu-takaisku-kaksi-avainmiesta-sivussa/",
+      "timestamp": 1797075696
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Enzo Maresca vaikeni, kun häneltä kysyttiin Chelseasta",
+      "url": "https://www.valioliiga.com/2026/12/12/enzo-maresca-vaikeni-kun-hanelta-kysyttiin-chelseasta/",
+      "timestamp": 1797073571
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Saudi-Arabiassa nähtiin käsittämätön paitsiotuomio",
+      "url": "https://www.suomifutis.com/2026/12/saudi-arabiassa-nahtiin-kasittamaton-paitsiotuomio/",
+      "timestamp": 1797072979
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Therese Johaug avasi rajua pettymystään – antoi tiukan lupauksen",
+      "url": "https://www.suomiurheilu.com/2026/12/therese-johaug-avasi-rajua-pettymystaan-antoi-tiukan-lupauksen/",
+      "timestamp": 1797071914
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Leijonat lähtee kaatamaan Ruotsia – Suomen kokoonpano selvillä",
+      "url": "https://www.suomikiekko.com/2026/12/leijonat-lahtee-kaatamaan-ruotsia-suomen-kokoonpano-selvilla/",
+      "timestamp": 1797070852
+    },
+    {
+      "site": "Leijonat",
+      "title": "Leijonat iskee Ruotsin kimppuun – tässä Suomen kentälliset",
+      "url": "https://www.leijonat.com/2026/12/12/leijonat-iskee-ruotsin-kimppuun-tassa-suomen-kentalliset-2/",
+      "timestamp": 1797070553
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Ranskassa pelataan lauantaina poikkeuksellinen derbyottelu – Louis Vuittonin omistaja rakentaa PSG:lle haastajaa",
+      "url": "https://www.suomifutis.com/2026/12/ranskassa-pelataan-lauantaina-poikkeuksellinen-derbyottelu-louis-vuittonin-omistaja-rakentaa-psglle-haastajaa/",
+      "timestamp": 1797070530
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Maalivahtilegenda René Higuita teki sen taas",
+      "url": "https://www.suomifutis.com/2026/12/maalivahtilegenda-rene-higuita-teki-sen-taas/",
+      "timestamp": 1797070222
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Minnesotalta loistouutinen Olli Määtästä",
+      "url": "https://www.nhlsuomi.com/2026/12/12/minnesotalta-loistouutinen-olli-maatasta/",
+      "timestamp": 1797067569
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mauricio Pochettino: Tällaisia pelaajia Manchester United havittelee tammikuussa",
+      "url": "https://www.valioliiga.com/2026/12/12/mauricio-pochettino-tallaisia-pelaajia-manchester-united-havittelee-tammikuussa/",
+      "timestamp": 1797067475
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "17 vuoden putki katki – Barcelonan korpivaellus jatkuu, Olivier Nkamhoua tehokkaana",
+      "url": "https://www.suomikoris.com/2026/12/12/17-vuoden-putki-katki-barcelonan-korpivaellus-jatkuu-olivier-nkamhoua-tehokkaana/",
+      "timestamp": 1797066981
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Tässä ovat Valioliigan marraskuun parhaat",
+      "url": "https://www.valioliiga.com/2026/12/12/tassa-ovat-valioliigan-marraskuun-parhaat/",
+      "timestamp": 1797066823
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Norjalaistähden lomakuva paljasti parisuhteen – rakkaus löytyi maajoukkueesta",
+      "url": "https://www.suomiurheilu.com/2026/12/norjalaistahden-lomakuva-paljasti-parisuhteen-rakkaus-loytyi-maajoukkueesta/",
+      "timestamp": 1797066540
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen hiihtojoukkueelle ikäviä uutisia – kaksi nimeä sivuun",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-hiihtojoukkueelle-ikavia-uutisia-kaksi-nimea-sivuun/",
+      "timestamp": 1797065286
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Minja Korhosella valtava takamatka – norjalaistähti karkasi kauas",
+      "url": "https://www.suomiurheilu.com/2026/12/minja-korhosella-valtava-takamatka-norjalaistahti-karkasi-kauas/",
+      "timestamp": 1797063971
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Frank Lampard: Coventry raportoi Manchester United -pelistä Valioliigalle",
+      "url": "https://www.valioliiga.com/2026/12/12/frank-lampard-coventry-raportoi-manchester-united-pelista-valioliigalle/",
+      "timestamp": 1797063064
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Jättidiili! Fifa myi MM-kisaoikeudet useilla miljardeilla",
+      "url": "https://www.suomifutis.com/2026/12/jattidiili-fifa-myi-mm-kisaoikeudet-useilla-miljardeilla/",
+      "timestamp": 1797061600
+    },
+    {
+      "site": "Leijonat",
+      "title": "Jukurien puolustaja sai potkut rattijuopumuksen takia – paljastus kulisseista: ”Tekivät kaikkensa”",
+      "url": "https://www.leijonat.com/2026/12/12/jukurien-puolustaja-sai-potkut-rattijuopumuksen-takia-paljastus-kulisseista-tekivat-kaikkensa/",
+      "timestamp": 1797061523
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liiga-puolustaja kärysi ratista – teki nyt paljastuksen lähtöpasseistaan",
+      "url": "https://www.suomikiekko.com/2026/12/liiga-puolustaja-karysi-ratista-teki-nyt-paljastuksen-lahtopasseistaan/",
+      "timestamp": 1797061039
+    },
+    {
+      "site": "Leijonat",
+      "title": "Sebastian Aho jätti Jari Kurrin taakseen komeassa tilastossa – vain Teemu Selänne enää edellä",
+      "url": "https://www.leijonat.com/2026/12/12/sebastian-aho-jatti-jari-kurrin-taakseen-komeassa-tilastossa-vain-teemu-selanne-enaa-edella/",
+      "timestamp": 1797056517
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Sebastian Aho jatkoi hurjaa virettään NHL:ssä – ohitti Jari Kurrin",
+      "url": "https://www.suomikiekko.com/2026/12/sebastian-aho-jatkoi-hurjaa-virettaan-nhlssa-ohitti-jari-kurrin/",
+      "timestamp": 1797056176
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Sebastian Aho nousi sankariksi – jätti Jari Kurrin taakseen",
+      "url": "https://www.nhlsuomi.com/2026/12/12/sebastian-aho-nousi-sankariksi-jatti-jari-kurrin-taakseen/",
+      "timestamp": 1797055830
+    },
+    {
+      "site": "Leijonat",
+      "title": "Sveitsin EHT: Leijonat kohtaa Ruotsin – näin näet ottelun ilmaiseksi",
+      "url": "https://www.leijonat.com/2026/12/12/leijonat-tv-12-12-2026-suomi-ruotsi-eht/",
+      "timestamp": 1797055025
+    },
     {
       "site": "SuomiFutis",
       "title": "”Join 70 olutta yhden illan aikana” – entinen Internazionale-pelaaja avautui alkoholiongelmastaan",
