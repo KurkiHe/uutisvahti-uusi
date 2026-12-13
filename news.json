@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:59:39.453005+00:00",
+  "updated": "2026-12-13T06:21:13.159078+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,108 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Esa Lindell yllätti maalivahdin puolesta kentästä – Dallasin suomalaiset mättivät yhdeksän tehopistettä!",
+      "url": "https://www.suomikiekko.com/2026/12/esa-lindell-yllatti-maalivahdin-puolesta-kentasta-dallasin-suomalaiset-mattivat-yhdeksan-tehopistetta/",
+      "timestamp": 1797142689
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Dallasin suomalaisilta yhdeksän tehopisteen show – Esa Lindell maalasi puolesta kentästä",
+      "url": "https://www.nhlsuomi.com/2026/12/13/dallasin-suomalaisilta-yhdeksan-tehopisteen-show-esa-lindell-maalasi-puolesta-kentasta/",
+      "timestamp": 1797142433
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Marca: Viníciuksen lähipiiri yrittää vakuuttaa tämän jättämään Madridin",
+      "url": "https://www.laliiga.com/2026/12/13/marca-viniciuksen-lahipiiri-yrittaa-vakuuttaa-taman-jattamaan-madridin/",
+      "timestamp": 1797142031
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "PSG rallattelee sarjakärjessä – paikallisvastustajalla ei mitään palaa",
+      "url": "https://www.suomifutis.com/2026/12/psg-rallattelee-sarjakarjessa-paikallisvastustajalla-ei-mitaan-palaa/",
+      "timestamp": 1797112506
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Cristiano Ronaldon tuhannennen maalin jahti alkaa olla loppusuoralla",
+      "url": "https://www.suomifutis.com/2026/12/cristiano-ronaldon-tuhannennen-maalin-jahti-alkaa-olla-loppusuoralla/",
+      "timestamp": 1797110558
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelona järjesti murskajaiset sarjajumbon kustannuksella",
+      "url": "https://www.laliiga.com/2026/12/12/barcelona-jarjesti-murskajaiset-sarjajumbon-kustannuksella/",
+      "timestamp": 1797108998
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Tässä on Nuorten Leijonien MM-leiriryhmä – mukana 15 pelaajaa Liigasta",
+      "url": "https://www.suomikiekko.com/2026/12/tassa-on-nuorten-leijonien-mm-leiriryhma-mukana-15-pelaajaa-liigasta/",
+      "timestamp": 1797106275
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Olipahan show Etihad Stadiumilla! Manchester City ja Chelsea tasasivat pisteet",
+      "url": "https://www.valioliiga.com/2026/12/12/olipahan-show-etihad-stadiumilla-manchester-city-ja-chelsea-tasasivat-pisteet/",
+      "timestamp": 1797105615
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tässä on Nuorten Leijonien joukkue MM-leiritykseen!",
+      "url": "https://www.leijonat.com/2026/12/12/tassa-on-nuorten-leijonien-joukkue-mm-leiritykseen/",
+      "timestamp": 1797104664
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Tästä syystä Jesse Pulkkinen siirtyi Pohjois-Amerikasta Tapparaan",
+      "url": "https://www.suomikiekko.com/2026/12/tasta-syysta-jesse-pulkkinen-siirtyi-pohjois-amerikasta-tapparaan/",
+      "timestamp": 1797101403
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Turkin liigapelaaja yllättyi: teki vahingossa maalin lopetettuaan jo pelaamisen",
+      "url": "https://www.suomifutis.com/2026/12/turkin-liigapelaaja-yllattyi-teki-vahingossa-maalin-lopetettuaan-jo-pelaamisenkin/",
+      "timestamp": 1797100654
+    },
+    {
+      "site": "Leijonat",
+      "title": "HIFK- ja kärppäfanit antoivat Liigalle rajua palautetta talviklassikossa!",
+      "url": "https://www.leijonat.com/2026/12/12/hifk-ja-karppafanit-antoivat-liigalle-rajua-palautetta-talviklassikossa/",
+      "timestamp": 1797099268
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Davosissa nähtiin melkoinen sensaatio – Jasmi Joensuulle katkera pettymys",
+      "url": "https://www.suomiurheilu.com/2026/12/davosissa-nahtiin-melkoinen-sensaatio-jasmi-joensuulle-katkera-pettymys/",
+      "timestamp": 1797098593
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Kärppäfanit haistattelivat Liigalle – HIFK-fanit kertoivat lakanoillaan selvän viestin",
+      "url": "https://www.suomikiekko.com/2026/12/karppafanit-haistattelivat-liigalle-hifk-fanit-kertoivat-lakanoillaan-selvan-viestin/",
+      "timestamp": 1797097458
+    },
+    {
+      "site": "Valioliiga",
+      "title": "James Traffordin torjunnat eivät riittäneet – Leeds otti takapakkia sarjataulukossa",
+      "url": "https://www.valioliiga.com/2026/12/12/james-traffordin-torjunnat-eivat-riittaneet-leeds-otti-takapakkia-sarjataulukossa/",
+      "timestamp": 1797096475
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen MM-haaveille julma loppu – käsittämätön romahdus",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-mm-haaveille-julma-loppu-kasittamaton-romahdus/",
+      "timestamp": 1797094654
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Sky: Harvey Elliott pysyy Espanjassa",
+      "url": "https://www.valioliiga.com/2026/12/12/sky-harvey-elliott-pysyy-espanjassa/",
+      "timestamp": 1797093209
+    },
     {
       "site": "LaLiiga",
       "title": "Ville Kosken Alavésilta nähtiin dramaattinen nousu",
