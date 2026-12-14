@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:59:53.671610+00:00",
+  "updated": "2026-12-14T09:57:00.695192+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,126 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Pelicans-pomo MTV:lle: tästä syystä Sami Kapanen sai potkut – muutokset eivät jää tähän!",
+      "url": "https://www.suomikiekko.com/2026/12/pelicans-pomo-mtvlle-tasta-syysta-sami-kapanen-sai-potkut-muutokset-eivat-jaa-tahan/",
+      "timestamp": 1797242089
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Anthony Gordon kertoi miksi pelit ovat uuvuttavampia Espanjassa kuin Englannissa",
+      "url": "https://www.laliiga.com/2026/12/14/anthony-gordon-kertoi-miksi-pelit-ovat-uuvuttavampia-espanjassa-kuin-englannissa/",
+      "timestamp": 1797241243
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Norjan hiihtopariskunnalta ihana perheuutinen – salaisuus viimein julki",
+      "url": "https://www.suomiurheilu.com/2026/12/norjan-hiihtopariskunnalta-ihana-perheuutinen-salaisuus-viimein-julki/",
+      "timestamp": 1797241193
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Näkökulma: Pelicans teki massiivisen virheen – uusi päävalmentaja jo toinen jalka ulkona",
+      "url": "https://www.suomikiekko.com/2026/12/nakokulma-pelicans-teki-massiivisen-virheen-uusi-paavalmentaja-jo-toinen-jalka-ulkona/",
+      "timestamp": 1797238215
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Sergei Bobrovskin tuska jatkuu – ajautunut todella synkkään kierteeseen",
+      "url": "https://www.nhlsuomi.com/2026/12/14/sergei-bobrovskin-tuska-jatkuu-ajautunut-todella-synkkaan-kierteeseen/",
+      "timestamp": 1797238036
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Miikka Muurisen hyvät otteet menivät vastustajan ihon alle – suomalainen taklattiin rajusti",
+      "url": "https://www.suomikoris.com/2026/12/14/miikka-muurisen-hyvat-otteet-menivat-vastustajan-ihon-alle-suomalainen-taklattiin-rajusti/",
+      "timestamp": 1797237797
+    },
+    {
+      "site": "LaLiiga",
+      "title": "José Mourinho ei suostu luopumaan pelaajastaan: ”Jos hän tulee puhumaan siitä minulle…”",
+      "url": "https://www.laliiga.com/2026/12/14/jose-mourinho-ei-suostu-luopumaan-pelaajastaan-jos-han-tulee-puhumaan-siita-minulle/",
+      "timestamp": 1797237308
+    },
+    {
+      "site": "Leijonat",
+      "title": "Sami Kapanen ulos Pelicansista – tilalle entinen NHL-nimi!",
+      "url": "https://www.leijonat.com/2026/12/14/sami-kapanen-ulos-pelicansista-tilalle-entinen-nhl-nimi/",
+      "timestamp": 1797235120
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lehti: Juventus haluaa valioliigahyökkääjän",
+      "url": "https://www.valioliiga.com/2026/12/14/lehti-juventus-haluaa-valioliigahyokkaajan/",
+      "timestamp": 1797234889
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Sami Kapaselle kenkää – tilalle 377 NHL-ottelun mies!",
+      "url": "https://www.suomikiekko.com/2026/12/sami-kapaselle-kenkaa-tilalle-377-nhl-ottelun-mies/",
+      "timestamp": 1797234849
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Quinn Hughes jättämässä Minnesotan? Sisäpiiritoimittajalta paljonpuhuva arvio",
+      "url": "https://www.nhlsuomi.com/2026/12/14/quinn-hughes-jattamassa-minnesotan-sisapiiritoimittajalta-paljonpuhuva-arvio/",
+      "timestamp": 1797234698
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Fulhamin pitkäaikainen luottotoppari lopettaa",
+      "url": "https://www.valioliiga.com/2026/12/14/fulhamin-pitkaaikainen-luottotoppari-lopettaa/",
+      "timestamp": 1797234431
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Entinen maajoukkuekapteeni lopettaa: ”Harva pääsee elämään tätä”",
+      "url": "https://www.suomifutis.com/2026/12/entinen-maajoukkuekapteeni-lopettaa-harva-paasee-elamaan-tata/",
+      "timestamp": 1797234119
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Yksi Liigan parhaista pelaajista valitsemassa Ilveksen",
+      "url": "https://www.leijonat.com/2026/12/14/urheilucast-yksi-liigan-parhaista-pelaajista-valitsemassa-ilveksen/",
+      "timestamp": 1797233868
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Ilves lähellä jättisopimusta Liigan supertähden kanssa",
+      "url": "https://www.suomikiekko.com/2026/12/urheilucast-ilves-lahella-jattisopimusta-liigan-supertahden-kanssa/",
+      "timestamp": 1797233612
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Bryan Mbeumo kertoi mielipiteensä Man Unitedin ongelmista",
+      "url": "https://www.valioliiga.com/2026/12/14/bryan-mbeumo-kertoi-mielipiteensa-man-unitedin-ongelmista/",
+      "timestamp": 1797232503
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Wayne Rooney: Man Unitedin on vaikea päästä pelaajista eroon tammikuussa",
+      "url": "https://www.valioliiga.com/2026/12/14/wayne-rooney-man-unitedin-on-vaikea-paasta-pelaajista-eroon-tammikuussa/",
+      "timestamp": 1797230316
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:n nuori supertähti nousi Teemu Selänteen rinnalle – hurja rajapyykki rikki",
+      "url": "https://www.nhlsuomi.com/2026/12/14/nhln-nuori-supertahti-nousi-teemu-selanteen-rinnalle-hurja-rajapyykki-rikki/",
+      "timestamp": 1797229451
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Sarjajumbo voitti Man Unitedin – Mauricio Pochettino otti kantaa seuran vaikeaan tilanteeseen",
+      "url": "https://www.valioliiga.com/2026/12/14/sarjajumbo-voitti-man-unitedin-mauricio-pochettino-otti-kantaa-seuran-vaikeaan-tilanteeseen/",
+      "timestamp": 1797227890
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid murskasi Osasunan – José Mourinho ohitti Pep Guardiolan ja teki historiaa",
+      "url": "https://www.laliiga.com/2026/12/14/real-madrid-murskasi-osasunan-jose-mourinho-ohitti-pep-guardiolan-ja-teki-historiaa/",
+      "timestamp": 1797199635
+    },
     {
       "site": "Valioliiga",
       "title": "Jean-Philippe Mateta kuritti Manchester Unitedia – Mauricio Pochettinon ryhmän ahdinko jatkuu",
