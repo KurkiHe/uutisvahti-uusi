@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:06:20.738344+00:00",
+  "updated": "2026-12-16T14:16:25.272339+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,270 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Olli Jokiselle rajua ryöpytystä Sveitsissä – ”Hänen egonsa on suurempi kuin vuori”",
+      "url": "https://www.suomikiekko.com/2026/12/olli-jokiselle-rajua-ryopytysta-sveitsissa-hanen-egonsa-on-suurempi-kuin-vuori/",
+      "timestamp": 1797430500
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ranskalaistoimittaja latasi suorat sanat Suvi Minkkisestä – Sonja Leinamo ihastuttaa",
+      "url": "https://www.suomiurheilu.com/2026/12/ranskalaistoimittaja-latasi-suorat-sanat-suvi-minkkisesta-sonja-leinamo-ihastuttaa/",
+      "timestamp": 1797430200
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Tässä on Pikkuhuuhkajien uusi päävalmentaja",
+      "url": "https://www.suomifutis.com/2026/12/pikkuhuuhkajien-uusi-paavalmentaja-nimetty/",
+      "timestamp": 1797428591
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Jonathan Huberdeaun epäonni on jo käsittämätöntä – loukkaantui paluupelissä",
+      "url": "https://www.nhlsuomi.com/2026/12/16/jonathan-huberdeaun-epaonni-on-jo-kasittamatonta-loukkaantui-paluupelissa/",
+      "timestamp": 1797427876
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Times: Tottenham suunnittelee jättihankintaa tammikuussa",
+      "url": "https://www.valioliiga.com/2026/12/16/times-tottenham-suunnittelee-jattihankintaa-tammikuussa/",
+      "timestamp": 1797427377
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Pyrintö-luotsi Tero Hassinen jakeli hulvattomia kommentteja lehdistötilaisuudessa – ”Nyt lähti kyllä laukalle”",
+      "url": "https://www.suomikoris.com/2026/12/16/pyrinto-luotsi-tero-hassinen-jakeli-hulvattomia-kommentteja-lehdistotilaisuudessa-nyt-lahti-kylla-laukalle/",
+      "timestamp": 1797427189
+    },
+    {
+      "site": "Leijonat",
+      "title": "IS: Jokerit teki siirtomarkkinoilla jättilöydön – ”Olisi pitänyt olla kauden alusta asti”",
+      "url": "https://www.leijonat.com/2026/12/16/is-jokerit-teki-siirtomarkkinoilla-jattiloydon-olisi-pitanyt-olla-kauden-alusta-asti/",
+      "timestamp": 1797426600
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Lasse Kukkoselta hurja tarina Jaromir Jagrista – lähti lätkimään joulupöydästä",
+      "url": "https://www.suomiurheilu.com/2026/12/lasse-kukkoselta-hurja-tarina-jaromir-jagrista-lahti-latkimaan-joulupoydasta/",
+      "timestamp": 1797426420
+    },
+    {
+      "site": "Leijonat",
+      "title": "IL: Iiro Pakarinen teki valintansa – tässä ensi kauden seura",
+      "url": "https://www.leijonat.com/2026/12/16/il-iiro-pakarinen-teki-valintansa-tassa-ensi-kauden-seura/",
+      "timestamp": 1797423012
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IL: Iiro Pakarisen ensi kauden seurasta jättiuutinen!",
+      "url": "https://www.suomikiekko.com/2026/12/il-iiro-pakarisen-ensi-kauden-seurasta-jattiuutinen/",
+      "timestamp": 1797422765
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venla Lehtoselta rehellinen päivitys raskaan alkukauden jälkeen",
+      "url": "https://www.suomiurheilu.com/2026/12/venla-lehtoselta-rehellinen-paivitys-raskaan-alkukauden-jalkeen/",
+      "timestamp": 1797422458
+    },
+    {
+      "site": "Leijonat",
+      "title": "JYP koki kovan kolauksen – Sami Vatanen joutui sivuun",
+      "url": "https://www.leijonat.com/2026/12/16/jyp-koki-kovan-kolauksen-sami-vatanen-joutui-sivuun/",
+      "timestamp": 1797421659
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Sami Vatasesta tipahti ikävä uutinen",
+      "url": "https://www.suomikiekko.com/2026/12/sami-vatasesta-tipahti-ikava-uutinen/",
+      "timestamp": 1797421326
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IS: Jokerit löysi uuden ykköstähden – ”Parempi myöhään kuin ei milloinkaan”",
+      "url": "https://www.suomikiekko.com/2026/12/is-jokerit-loysi-uuden-ykkostahden-parempi-myohaan-kuin-ei-milloinkaan/",
+      "timestamp": 1797420210
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen hiihtoa uhkaa synkkä ennätys – Jari Isometsältä karu arvio",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-hiihtoa-uhkaa-synkka-ennatys-jari-isometsalta-karu-arvio/",
+      "timestamp": 1797418844
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Arsenalille tärkeä jatkosopimus",
+      "url": "https://www.valioliiga.com/2026/12/16/arsenalille-tarkea-jatkosopimus/",
+      "timestamp": 1797418759
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Mikael Jantunen palasi Real Madridin kokoonpanoon – heti komeasti vastuuta",
+      "url": "https://www.suomikoris.com/2026/12/16/mikael-jantunen-palasi-real-madridin-kokoonpanoon-heti-komeasti-vastuuta/",
+      "timestamp": 1797418612
+    },
+    {
+      "site": "Leijonat",
+      "title": "Pitkä odotus on ohi – HIFK:lle jättivahvistus!",
+      "url": "https://www.leijonat.com/2026/12/16/pitka-odotus-on-ohi-hifklle-jattivahvistus/",
+      "timestamp": 1797416570
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "HIFK:lle jättiuutinen – tätä on odotettu!",
+      "url": "https://www.suomikiekko.com/2026/12/hifklle-jattiuutinen-tata-on-odotettu/",
+      "timestamp": 1797416348
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Yllätyspäätös! 28-vuotias hiihtotähti lopettaa uransa – tähtäimessä vielä yksi suuri saavutus",
+      "url": "https://www.suomiurheilu.com/2026/12/yllatyspaatos-28-vuotias-hiihtotahti-lopettaa-uransa-tahtaimessa-viela-yksi-suuri-saavutus/",
+      "timestamp": 1797415217
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelona-pelaaja roolistaan: ”Tämä on minulle vaikea tilanne”",
+      "url": "https://www.laliiga.com/2026/12/16/barcelona-pelaaja-roolistaan-tama-on-minulle-vaikea-tilanne/",
+      "timestamp": 1797414736
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tappara iski kaikessa hiljaisuudessa – uudet pelaajat hankittu!",
+      "url": "https://www.leijonat.com/2026/12/16/tappara-iski-kaikessa-hiljaisuudessa-uudet-pelaajat-hankittu/",
+      "timestamp": 1797414300
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Toimittaja: Liverpoolin laitahyökkääjä valmis jättämään seuran",
+      "url": "https://www.valioliiga.com/2026/12/16/toimittaja-liverpoolin-laitahyokkaaja-valmis-jattamaan-seuran/",
+      "timestamp": 1797414210
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: HJK hankki maajoukkuehyökkääjän",
+      "url": "https://www.suomifutis.com/2026/12/virallista-hjk-hankki-maajoukkuehyokkaajan/",
+      "timestamp": 1797413498
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Tennistähti katosi pelikentiltä – nyt paljastui, mitä hän on tehnyt",
+      "url": "https://www.suomitennis.com/2026/12/16/tennistahti-katosi-pelikentilta-nyt-paljastui-mita-han-on-tehnyt/",
+      "timestamp": 1797413485
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Sebastian Ahosta hurjaa puhetta – nousi arvostetun NHL-palkinnon ennakkosuosikiksi",
+      "url": "https://www.nhlsuomi.com/2026/12/16/sebastian-ahosta-hurjaa-puhetta-nousi-arvostetun-nhl-palkinnon-ennakkosuosikiksi/",
+      "timestamp": 1797413066
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Podcast: Tappara iski pelaajamarkkinoilla – joululahja faneille luvassa",
+      "url": "https://www.suomikiekko.com/2026/12/podcast-tappara-iski-pelaajamarkkinoilla-joululahja-faneille-luvassa/",
+      "timestamp": 1797412873
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaiset kovaan testiin Itävallassa – vastassa hurja tähtikaarti",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaiset-kovaan-testiin-itavallassa-vastassa-hurja-tahtikaarti/",
+      "timestamp": 1797412124
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Luvut julki: Näin paljon Real Madridille ja Barcelonalle maksettiin tv-tuloja",
+      "url": "https://www.laliiga.com/2026/12/16/luvut-julki-nain-paljon-real-madridille-ja-barcelonalle-maksettiin-tv-tuloja/",
+      "timestamp": 1797411388
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Palermo putosi Coppa Italiasta – Joel Pohjanpalo epäonnistui rangaistuspotkussa",
+      "url": "https://www.suomifutis.com/2026/12/palermo-putosi-coppa-italiasta-joel-pohjanpalo-epaonnistui-rangaistuspotkussa/",
+      "timestamp": 1797409833
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Tässä Jouko Myrrän uusi Liiga-pesti – valmennustiimistäkin uutta tietoa",
+      "url": "https://www.leijonat.com/2026/12/16/urheilucast-tassa-jouko-myrran-uusi-liiga-pesti-valmennustiimistakin-uutta-tietoa/",
+      "timestamp": 1797409402
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Jouko Myrrä uuteen Liiga-seuraan – monivuotinen sopimus!",
+      "url": "https://www.suomikiekko.com/2026/12/urheilucast-jouko-myrra-uuteen-liiga-seuraan-monivuotinen-sopimus/",
+      "timestamp": 1797409159
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: Robert Taylorin ura jatkuu MLS:ssä",
+      "url": "https://www.suomifutis.com/2026/12/virallista-robert-taylorin-ura-jatkuu-mlsssa/",
+      "timestamp": 1797408621
+    },
+    {
+      "site": "Leijonat",
+      "title": "Jokerien pelaajakauppa uhkaa kaatua",
+      "url": "https://www.leijonat.com/2026/12/16/jokerien-pelaajakauppa-uhkaa-kaatua/",
+      "timestamp": 1797408608
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jokereille lyötiin ovi kiinni siirtomarkkinoilla – ”Ei mitään mahdollisuutta”",
+      "url": "https://www.suomikiekko.com/2026/12/jokereille-lyotiin-ovi-kiinni-siirtomarkkinoilla-ei-mitaan-mahdollisuutta/",
+      "timestamp": 1797407831
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Puolustaja haluaa poistua Man Citystä – tarjotaan pian Espanjan suurseuralle",
+      "url": "https://www.valioliiga.com/2026/12/16/puolustaja-haluaa-poistua-man-citysta-tarjotaan-pian-espanjan-suurseuralle/",
+      "timestamp": 1797407177
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Patrice Evra haluaa Manchester Unitedin putoavan Valioliigasta",
+      "url": "https://www.valioliiga.com/2026/12/16/patrice-evra-haluaa-manchester-unitedin-putoavan-valioliigasta/",
+      "timestamp": 1797405206
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Jani Hakanpään pelaajaura päättyi – tässä uusi työ",
+      "url": "https://www.nhlsuomi.com/2026/12/16/jani-hakanpaan-pelaajaura-paattyi-tassa-uusi-tyo/",
+      "timestamp": 1797404400
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Jamie Carragher antoi vinkin Man Unitedille",
+      "url": "https://www.valioliiga.com/2026/12/16/jamie-carragher-antoi-vinkin-man-unitedille/",
+      "timestamp": 1797403972
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Prinssi William: Yksi asia pelottaa minua Aston Villan kannattajana – ”En halua edes ajatella sitä”",
+      "url": "https://www.valioliiga.com/2026/12/16/prinssi-william-yksi-asia-pelottaa-minua-aston-villan-kannattajana-en-halua-edes-ajatella-sita/",
+      "timestamp": 1797403670
+    },
+    {
+      "site": "Leijonat",
+      "title": "Jani Hakanpää ripusti luistimet naulaan – seuraava työ jo selvillä",
+      "url": "https://www.leijonat.com/2026/12/16/jani-hakanpaa-ripusti-luistimet-naulaan-seuraava-tyo-jo-selvilla/",
+      "timestamp": 1797403181
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Uransa päättänyt Jani Hakanpää: uusi työ selvisi",
+      "url": "https://www.suomikiekko.com/2026/12/uransa-paattanyt-jani-hakanpaa-uusi-tyo-selvisi/",
+      "timestamp": 1797402977
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:n tähtimaalivahti katosi kaukalosta – päävalmentaja avasi tilannetta",
+      "url": "https://www.nhlsuomi.com/2026/12/16/nhln-tahtimaalivahti-katosi-kaukalosta-paavalmentaja-avasi-tilannetta/",
+      "timestamp": 1797402210
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Mitä tapahtuu Tampereella? Yleisurheilun kärkinimet karkasivat muualle",
+      "url": "https://www.suomiurheilu.com/2026/12/mita-tapahtuu-tampereella-yleisurheilun-karkinimet-karkasivat-muualle/",
+      "timestamp": 1797399443
+    },
     {
       "site": "Valioliiga",
       "title": "Manchester Citylle murskavoitto",
