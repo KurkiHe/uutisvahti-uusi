@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:16:25.272339+00:00",
+  "updated": "2026-12-16T22:14:51.838431+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,204 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "Atléticon lähes tuntematon pelaaja takoi neljä maalia Copa del Reyssä",
+      "url": "https://www.laliiga.com/2026/12/16/atleticon-liki-tuntematon-pelaaja-iski-perati-nelja-maalia-copa-del-reyn-ottelussa/",
+      "timestamp": 1797458120
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Joulupukiksi pukeutunut Erling Haaland ei malttanut olla kuittailematta nuorelle Manchester Unitedin kannattajalle",
+      "url": "https://www.valioliiga.com/2026/12/16/joulupukiksi-pukeutunut-erling-haaland-ei-malttanut-olla-kuittailematta-nuorelle-manchester-unitedin-kannattajalle/",
+      "timestamp": 1797457046
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Cristiano Ronaldo pilkkasi järjestyksenvalvojaa: ”Pieni ja läski”",
+      "url": "https://www.suomifutis.com/2026/12/cristiano-ronaldo-pilkkasi-jarjestyksenvalvojaa-pieni-ja-laski/",
+      "timestamp": 1797455756
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Suurlupaukselle debyytti Barcelonassa – fanit vaativat heti pois kokoonpanosta",
+      "url": "https://www.laliiga.com/2026/12/16/suurlupaukselle-debyytti-barcelonassa-fanit-vaativat-heti-pois-kokoonpanosta/",
+      "timestamp": 1797452798
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NY Rangers ja Vancouver pelaajakaupoilla – tuttu mies palaa vanhaan seuraan",
+      "url": "https://www.nhlsuomi.com/2026/12/16/ny-rangers-ja-vancouver-pelaajakaupoilla-tuttu-mies-palaa-vanhaan-seuraan/",
+      "timestamp": 1797452503
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Robert Lewandowski kommentoi mahdollista paluuta Bayern Müncheniin: ”Auttaisin enemmän kuin mielelläni”",
+      "url": "https://www.bundesliiga.com/2026/12/16/robert-lewandowski-olisi-avoin-palaamaan-bayern-muncheniin/",
+      "timestamp": 1797451267
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lukko sikaili: Kolme ulosajoa – Jokerit taipui silti Helsingissä",
+      "url": "https://www.suomikiekko.com/2026/12/lukolta-sikaili-kolme-ulosajoa-jokerit-taipui-silti-helsingissa/",
+      "timestamp": 1797449128
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "PSG:n mestaruus ei kirvoittanut hurraahuutoja, kirjaimellisesti",
+      "url": "https://www.suomifutis.com/2026/12/psgn-mestaruus-ei-kirvoittanut-hurraahuutoja-kirjaimellisesti/",
+      "timestamp": 1797447691
+    },
+    {
+      "site": "Leijonat",
+      "title": "Lukolta lähti lapasesta – kolme ulosajoa kahteen erään!",
+      "url": "https://www.leijonat.com/2026/12/16/lukolta-lahti-lapasesta-kolme-ulosajoa-kahteen-eraan/",
+      "timestamp": 1797445310
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Dani Alvesin kujanjuoksussa ei kalkkiviivoja näy: pelaajat kapinoivat Portugalissa",
+      "url": "https://www.suomifutis.com/2026/12/dani-alvesin-kujanjuoksussa-ei-kalkkiviivoja-nay-pelaajat-kapinoivat-portugalissa/",
+      "timestamp": 1797444840
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Kyseenalainen temppu Nikola Jokicilta – potkaisi Ja Morantia sukukalleuksille",
+      "url": "https://www.suomikoris.com/2026/12/16/kyseenalainen-temppu-nikola-jokicilta-potkaisi-ja-morantia-sukukalleuksille/",
+      "timestamp": 1797444751
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Erik Karlsson flirttailee Ottawan kanssa – paluu Senatorsiin houkuttaa: ”Se olisi siistiä”",
+      "url": "https://www.nhlsuomi.com/2026/12/16/erik-karlsson-flirttailee-ottawan-kanssa-paluu-senatorsiin-houkuttaa-se-olisi-siistia/",
+      "timestamp": 1797444300
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madridin tähtitoppari loukkaantui – sivussa vuodenvaihteeseen saakka",
+      "url": "https://www.laliiga.com/2026/12/16/real-madridin-tahtitoppari-loukkaantui-sivussa-vuodenvaihteeseen-saakka/",
+      "timestamp": 1797443458
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Salon Vilpas varmisti historiallisen saavutuksen eurokentillä jo ennen viimeistä lohkopeliään",
+      "url": "https://www.suomikoris.com/2026/12/16/salon-vilpas-varmisti-historiallisen-saavutuksen-eurokentilla-jo-ennen-viimeista-lohkopeliaan/",
+      "timestamp": 1797442860
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaismäkihyppääjä avautui vaikeasta viikonlopustaan – ”Täysin riman alta”",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaismakihyppaaja-avautui-vaikeasta-viikonlopustaan-taysin-riman-alta/",
+      "timestamp": 1797442413
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Sergio Ramos harkitsee valmennusuraa – pelaajaura ei ole vielä ohi",
+      "url": "https://www.laliiga.com/2026/12/16/sergio-ramos-harkitsee-valmennusuraa-pelaajaura-ei-ole-viela-ohi/",
+      "timestamp": 1797441495
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Alexander Zverevin isä palkittiin arvostetulla tunnustuksella – yksi hetki nousi ylitse muiden",
+      "url": "https://www.suomitennis.com/2026/12/16/alexander-zverevin-isa-palkittiin-arvostetulla-tunnustuksella-yksi-hetki-nousi-ylitse-muiden/",
+      "timestamp": 1797441025
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Tuoreen Miss Ranskan unelma liittyy Cristiano Ronaldoon",
+      "url": "https://www.suomifutis.com/2026/12/tuoreen-miss-ranskan-unelma-liittyy-cristiano-ronaldoon/",
+      "timestamp": 1797440361
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Supertähti flirttailee vanhan NHL-seuransa kanssa – paluu houkuttelee",
+      "url": "https://www.suomikiekko.com/2026/12/supertahti-flirttailee-vanhan-nhl-seuransa-kanssa-paluu-houkuttelee/",
+      "timestamp": 1797439500
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Matthew Tkachukista uutta tietoa – Paul Maurice avasi Florida-tähden tilannetta",
+      "url": "https://www.nhlsuomi.com/2026/12/16/matthew-tkachukista-uutta-tietoa-paul-maurice-avasi-florida-tahden-tilannetta/",
+      "timestamp": 1797439200
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Javion Ogunyemi jättää Loimaa Bisonsin – kaksi uutta vahvistusta haussa",
+      "url": "https://www.suomikoris.com/2026/12/16/javion-ogunyemi-jattaa-loimaa-bisonsin-kaksi-uutta-vahvistusta-haussa/",
+      "timestamp": 1797439023
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Bild: Bayern München löi hintalapun teinisensaatiolleen",
+      "url": "https://www.bundesliiga.com/2026/12/16/bild-bayern-munchen-loi-hintalapun-teinisensaatiolleen/",
+      "timestamp": 1797438882
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Suomen Jalkapalloliigassa peli on soljuvampaa kuin La Ligassa tai Valioliigassa",
+      "url": "https://www.suomifutis.com/2026/12/suomen-jalkapalloliigassa-peli-on-soljuvampaa-kuin-la-ligassa-tai-valioliigassa/",
+      "timestamp": 1797437455
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuorille Leijonille heti hurja haaste – Ruotsilla riveissään yhdeksän maailmanmestaria",
+      "url": "https://www.leijonat.com/2026/12/16/nuorille-leijonille-heti-hurja-haaste-ruotsilla-riveissaan-yhdeksan-maailmanmestaria/",
+      "timestamp": 1797437100
+    },
+    {
+      "site": "LaLiiga",
+      "title": "José Mourinho ei pelleile Copa del Reyn kanssa: ”Jos putoamme, syy on täysin meidän”",
+      "url": "https://www.laliiga.com/2026/12/16/jose-mourinho-ei-pelleile-copa-del-reyn-kanssa-jos-putoamme-syy-on-taysin-meidan/",
+      "timestamp": 1797436688
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "FIFA teki historiallisen päätöksen – kuusi maata suoraan MM-kisoihin",
+      "url": "https://www.suomifutis.com/2026/12/fifa-teki-historiallisen-paatoksen-kuusi-maata-suoraan-mm-kisoihin/",
+      "timestamp": 1797436420
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Harri Heliövaara tarttui rahakkaaseen tarjoukseen – mukana tennismaailman huippunimiä",
+      "url": "https://www.suomitennis.com/2026/12/16/harri-heliovaara-tarttui-rahakkaaseen-tarjoukseen-mukana-tennismaailman-huippunimia/",
+      "timestamp": 1797436294
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Marko Saloranta jatkaa Helmareiden peräsimessä",
+      "url": "https://www.suomifutis.com/2026/12/marko-saloranta-jatkaa-helmareiden-perasimessa/",
+      "timestamp": 1797434315
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Raiskauksista tuomittu entinen KuPS-pelaaja on jäämässä Suomeen",
+      "url": "https://www.suomifutis.com/2026/12/raiskauksista-tuomittu-entinen-kups-pelaaja-on-jaamassa-suomeen/",
+      "timestamp": 1797433117
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Pudotuspelit uusiksi? NHL kaavailee NBA:sta tuttua mallia",
+      "url": "https://www.nhlsuomi.com/2026/12/16/pudotuspelit-uusiksi-nhl-kaavailee-nbasta-tuttua-mallia/",
+      "timestamp": 1797432300
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Amad Diallon maaliton putki Manchester Unitedissa venynyt jo yli vuoden mittaiseksi",
+      "url": "https://www.valioliiga.com/2026/12/16/hurja-tilasto-amad-diallon-maaliton-putki-venynyt-jo-yli-vuoden-mittaiseksi/",
+      "timestamp": 1797432118
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Romano: Cristiano Ronaldon poika lähellä ensimmäistä ammattilaissopimustaan",
+      "url": "https://www.suomifutis.com/2026/12/romano-cristiano-ronaldon-poika-lahella-ensimmaista-ammattilaissopimustaan/",
+      "timestamp": 1797432087
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madridille jättimäinen taloudellinen etu? EU selvittää mahdollista sääntörikkomusta",
+      "url": "https://www.laliiga.com/2026/12/16/real-madridille-jattimainen-taloudellinen-etu-eu-selvittaa-mahdollista-saantorikkomusta/",
+      "timestamp": 1797430623
+    },
     {
       "site": "SuomiKiekko",
       "title": "Olli Jokiselle rajua ryöpytystä Sveitsissä – ”Hänen egonsa on suurempi kuin vuori”",
