@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:55:47.696136+00:00",
+  "updated": "2026-12-17T23:28:48.914761+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,36 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiFutis",
+      "title": "KuPSin taival Konferenssiliigassa päättyi selkäsaunaan",
+      "url": "https://www.suomifutis.com/2026/12/kupsin-taival-konferenssiliigassa-paattyi-selkasaunaan/",
+      "timestamp": 1797545040
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Tunnin ajan vaisusti pelannut Real Madrid eteni jatkoon Copa del Reyssä",
+      "url": "https://www.laliiga.com/2026/12/17/tunnin-ajan-vaisusti-pelannut-real-madrid-eteni-jatkoon-copa-del-reyssa/",
+      "timestamp": 1797544569
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Toronto Raptorsin supertähdelle karu takaisku – edessä pitkä sairausloma",
+      "url": "https://www.suomikoris.com/2026/12/17/toronto-raptorsin-supertahdelle-karu-takaisku-edessa-pitka-sairausloma/",
+      "timestamp": 1797542574
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Jude Bellingham teki jotain, mihin yksikään keskikenttäpelaaja ei ole aiemmin pystynyt",
+      "url": "https://www.laliiga.com/2026/12/17/jude-bellingham-teki-jotain-mihin-yksikaan-keskikenttapelaaja-ei-ole-aiemmin-pystynyt/",
+      "timestamp": 1797537934
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelona-pelaajan kotiin murtauduttiin – jo kolmas kerta",
+      "url": "https://www.laliiga.com/2026/12/17/barcelona-pelaajan-kotiin-murtauduttiin-jo-kolmas-kerta/",
+      "timestamp": 1797537738
+    },
     {
       "site": "LaLiiga",
       "title": "Lamine Yamal on maailman arvokkain pelaaja – ainakin tämän sivuston mukaan",
