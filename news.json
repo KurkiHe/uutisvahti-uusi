@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:14:51.838431+00:00",
+  "updated": "2026-12-17T02:34:41.085103+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,12 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiFutis",
+      "title": "Cristiano Ronaldolta tehoilta – osumissa vastassa sama ex-KuPS-pelaaja kuin kuuluisassa maalissa",
+      "url": "https://www.suomifutis.com/2026/12/cristiano-ronaldolta-tehoilta-osumissa-vastassa-sama-ex-kups-pelaaja-kuin-kuuluisassa-maalissa/",
+      "timestamp": 1797459955
+    },
     {
       "site": "LaLiiga",
       "title": "Atléticon lähes tuntematon pelaaja takoi neljä maalia Copa del Reyssä",
