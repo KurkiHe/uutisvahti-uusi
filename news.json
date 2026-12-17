@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:31:18.436203+00:00",
+  "updated": "2026-12-17T19:55:47.696136+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,120 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "Lamine Yamal on maailman arvokkain pelaaja – ainakin tämän sivuston mukaan",
+      "url": "https://www.laliiga.com/2026/12/17/lamine-yamal-on-maailman-arvokkain-pelaaja-ainakin-taman-sivuston-mukaan/",
+      "timestamp": 1797536634
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liigassa rävähti jättipommi",
+      "url": "https://www.leijonat.com/2026/12/17/liigassa-ravahti-jattipommi/",
+      "timestamp": 1797534395
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Donald Trumpin väitetty väliintulo MM-kisoissa kuohuttaa edelleen – Belgia harkitsee oikeustoimia",
+      "url": "https://www.suomifutis.com/2026/12/donald-trumpin-vaitetty-valiintulo-mm-kisoissa-kuohuttaa-edelleen-belgia-harkitsee-oikeustoimia/",
+      "timestamp": 1797534308
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Toimittaja: Valioliigaseura haluaa tutun kasvon takaisin riveihinsä",
+      "url": "https://www.valioliiga.com/2026/12/17/toimittaja-valioliigaseura-haluaa-tutun-kasvon-takaisin-riveihinsa/",
+      "timestamp": 1797534149
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jättipommi Liigassa – Ilvekselle nöyryytys!",
+      "url": "https://www.suomikiekko.com/2026/12/jattipommi-liigassa-ilvekselle-noyryytys/",
+      "timestamp": 1797533951
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Toimittaja: Arsenal hieroo jättikauppaa – Bundesliiga-tähti teki valintansa",
+      "url": "https://www.valioliiga.com/2026/12/17/toimittaja-arsenal-hieroo-jattikauppaa-bundesliiga-tahti-teki-valintansa/",
+      "timestamp": 1797532614
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Yksi kaikkien aikojen parhaista puolustajista kertoi, miten sopeutuisi nykyjalkapalloon",
+      "url": "https://www.suomifutis.com/2026/12/yksi-kaikkien-aikojen-parhaista-puolustajista-kertoi-miten-sopeutuisi-nykyjalkapalloon/",
+      "timestamp": 1797528728
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "ESPN: Nyt Quinn Hughesille povataan täysin uutta NHL-osoitetta",
+      "url": "https://www.nhlsuomi.com/2026/12/17/espn-nyt-quinn-hughesille-povataan-taysin-uutta-nhl-osoitetta/",
+      "timestamp": 1797528041
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: Tässä on FC Interin uusi hyökkääjä",
+      "url": "https://www.suomifutis.com/2026/12/virallista-tassa-on-fc-interin-uusi-hyokkaaja/",
+      "timestamp": 1797526142
+    },
+    {
+      "site": "Leijonat",
+      "title": "IL: Liiga-seura ei aio lähteä B-sarjaan pikkurahalla",
+      "url": "https://www.leijonat.com/2026/12/17/il-liiga-seura-ei-aio-lahtea-b-sarjaan-pikkurahalla/",
+      "timestamp": 1797525900
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Piskuinen futismaa rämpii – kansallissankari hälytettiin apuun",
+      "url": "https://www.suomifutis.com/2026/12/piskuinen-futismaa-rampii-kansallissankari-halytettiin-apuun/",
+      "timestamp": 1797525276
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Aikoinaan huippupelaajiin verrattu puolustaja loukkaantui uusiksi – aika laittaa myyntiin?",
+      "url": "https://www.laliiga.com/2026/12/17/aikoinaan-huippupelaajiin-verrattu-puolustaja-loukkaantui-uusiksi-aika-laittaa-myyntiin/",
+      "timestamp": 1797525181
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IL: Liiga-seura kaavailee jo miljoonajoukkuetta B-sarjaan",
+      "url": "https://www.suomikiekko.com/2026/12/il-liiga-seura-kaavailee-jo-miljoonajoukkuetta-b-sarjaan/",
+      "timestamp": 1797524463
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Podcast: Henry Patten paljasti eron taustat – Harri Heliövaaran vaikeudet nousivat esiin",
+      "url": "https://www.suomitennis.com/2026/12/17/podcast-henry-patten-paljasti-eron-taustat-harri-heliovaaran-vaikeudet-nousivat-esiin/",
+      "timestamp": 1797523639
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Seitsemän ruotsalaisseuraa yhdisti voimansa – tavoitteena avoimemmat siirtomarkkinat",
+      "url": "https://www.suomifutis.com/2026/12/seitseman-ruotsalaisseuraa-yhdisti-voimansa-tavoitteena-avoimemmat-siirtomarkkinat/",
+      "timestamp": 1797523239
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Independent: Man United iskenyt silmänsä Saksan maajoukkuetähteen",
+      "url": "https://www.valioliiga.com/2026/12/17/independent-man-united-iskenyt-silmansa-saksan-maajoukkuetahteen/",
+      "timestamp": 1797522970
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen ampumahiihtäjille karu tuloslista Itävallassa",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-ampumahiihtajille-karu-tuloslista-itavallassa/",
+      "timestamp": 1797522800
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Alisa Vainion uusi mentori avasi yhteistyön todellista luonnetta Ylelle",
+      "url": "https://www.suomiurheilu.com/2026/12/alisa-vainion-uusi-mentori-avasi-yhteistyon-todellista-luonnetta-ylelle/",
+      "timestamp": 1797521930
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "KTP hankki Färsaarten maajoukkuepelaajan kahden vuoden sopimuksella",
+      "url": "https://www.suomifutis.com/2026/12/ktp-hankki-farsaarten-maajoukkuepelaajan-kahden-vuoden-sopimuksella/",
+      "timestamp": 1797521876
+    },
     {
       "site": "Bundesliiga",
       "title": "Hurja tilanne kesken Bayern Münchenin harjoitusten – poliisin erikoisyksikkö hälytettiin paikalle",
