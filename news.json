@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:34:41.085103+00:00",
+  "updated": "2026-12-17T08:52:50.068080+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,114 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ilkka Herolan kilpakumppanille takaisku – jää pois kotikisoistaan",
+      "url": "https://www.suomiurheilu.com/2026/12/ilkka-herolan-kilpakumppanille-takaisku-jaa-pois-kotikisoistaan/",
+      "timestamp": 1797496981
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liiga-seuralle synkkä uutinen – ykkösvahti pitkälle sairauslomalle",
+      "url": "https://www.leijonat.com/2026/12/17/liiga-seuralle-synkka-uutinen-ykkosvahti-pitkalle-sairauslomalle/",
+      "timestamp": 1797496776
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Ässille karmea takaisku – tähtivahti pitkään sivussa!",
+      "url": "https://www.suomikiekko.com/2026/12/assille-karmea-takaisku-tahtivahti-pitkaan-sivussa/",
+      "timestamp": 1797496463
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Aamulehti: Matias Rale siirtymässä ulkomaille",
+      "url": "https://www.suomifutis.com/2026/12/aamulehti-matias-rale-siirtymassa-ulkomaille/",
+      "timestamp": 1797494920
+    },
+    {
+      "site": "Leijonat",
+      "title": "NHL kutsuu – suomalaispelaajalle iso mahdollisuus",
+      "url": "https://www.leijonat.com/2026/12/17/nhl-kutsuu-suomalaispelaajalle-iso-mahdollisuus/",
+      "timestamp": 1797494487
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "NHL-kutsu kävi! Suomalaispakille avautumassa näytönpaikka",
+      "url": "https://www.suomikiekko.com/2026/12/nhl-kutsu-kavi-suomalaispakille-avautumassa-naytonpaikka/",
+      "timestamp": 1797494112
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Suomalaispakille huippu-uutinen – sai kutsun NHL:ään",
+      "url": "https://www.nhlsuomi.com/2026/12/17/suomalaispakille-huippu-uutinen-sai-kutsun-nhlaan/",
+      "timestamp": 1797493867
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Edmonton ja Pittsburgh pyöräyttivät pelaajakaupan NHL:ssä – hyökkääjät vaihtoon",
+      "url": "https://www.nhlsuomi.com/2026/12/17/edmonton-ja-pittsburgh-pyorayttivat-pelaajakaupan-nhlssa-hyokkaajat-vaihtoon/",
+      "timestamp": 1797491086
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Olli Jokisen joukkue sai jälleen kylmää kyytiä – valahti sarjan pohjalle",
+      "url": "https://www.suomikiekko.com/2026/12/olli-jokisen-joukkue-sai-jalleen-kylmaa-kyytia-valahti-sarjan-pohjalle/",
+      "timestamp": 1797489485
+    },
+    {
+      "site": "Leijonat",
+      "title": "Olli Jokisen ahdinko syvenee – joukkue putosi sarjajumboksi",
+      "url": "https://www.leijonat.com/2026/12/17/olli-jokisen-ahdinko-syvenee-joukkue-putosi-sarjajumboksi/",
+      "timestamp": 1797489020
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Ville Koski urakoi taas täydet minuutit – Alavés jatkoon Copa del Reyssä",
+      "url": "https://www.suomifutis.com/2026/12/ville-koski-urakoi-taas-taydet-minuutit-alaves-jatkoon-copa-del-reyssa/",
+      "timestamp": 1797489004
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Ottaisitko Erling Haalandin Barcelonaan, Pau Cubarsí?",
+      "url": "https://www.valioliiga.com/2026/12/17/ottaisitko-erling-haalandin-barcelonaan-pau-cubarsi/",
+      "timestamp": 1797488041
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Konkarivahdilla kiehahti NHL:ssä – tuomaristo passitti suihkuun",
+      "url": "https://www.suomikiekko.com/2026/12/konkarivahdilla-kiehahti-nhlssa-tuomaristo-passitti-suihkuun/",
+      "timestamp": 1797487720
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:n konkarivahti menetti malttinsa – ruma temppu johti ulosajoon",
+      "url": "https://www.nhlsuomi.com/2026/12/17/nhln-konkarivahti-menetti-malttinsa-ruma-temppu-johti-ulosajoon/",
+      "timestamp": 1797487439
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Neuvottelut käynnissä – Man United saattaa myydä hyökkääjänsä Ruotsin Allsvenskaniin",
+      "url": "https://www.valioliiga.com/2026/12/17/neuvottelut-kaynnissa-man-united-saattaa-myyda-hyokkaajansa-ruotsin-allsvenskaniin/",
+      "timestamp": 1797486526
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Lotta Haralalta ikävä ilmoitus joulun alla – ei ole koskaan kokenut vastaavaa",
+      "url": "https://www.suomiurheilu.com/2026/12/lotta-haralalta-ikava-ilmoitus-joulun-alla-ei-ole-koskaan-kokenut-vastaavaa/",
+      "timestamp": 1797485089
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Potkitaanko Oliver Nkamhouan valmentaja? Menossa historiallisen huono jakso",
+      "url": "https://www.suomikoris.com/2026/12/17/potkitaanko-oliver-nkamhouan-valmentaja-menossa-historiallisen-huono-jakso/",
+      "timestamp": 1797484860
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Haastattelu: Juho Lähteenmäki puhui tulevaisuudestaan – ”Olen ihan valmis lähtemään”",
+      "url": "https://www.suomifutis.com/2026/12/haastattelu-juho-lahteenmaki-puhui-tulevaisuudestaan/",
+      "timestamp": 1797483600
+    },
     {
       "site": "SuomiFutis",
       "title": "Cristiano Ronaldolta tehoilta – osumissa vastassa sama ex-KuPS-pelaaja kuin kuuluisassa maalissa",
