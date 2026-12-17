@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:52:50.068080+00:00",
+  "updated": "2026-12-17T15:31:18.436203+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,192 @@
     }
   },
   "articles": [
+    {
+      "site": "Bundesliiga",
+      "title": "Hurja tilanne kesken Bayern Münchenin harjoitusten – poliisin erikoisyksikkö hälytettiin paikalle",
+      "url": "https://www.bundesliiga.com/2026/12/17/bayern-munchenin-harjoituksissa-hurja-tilanne-poliisin-erikoisyksikko-halytettiin-paikalle/",
+      "timestamp": 1797520218
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Raju välikohtaus Münchenissä – Vincent Kompany suostui naamioituneen miehen vaatimukseen",
+      "url": "https://www.suomifutis.com/2026/12/raju-valikohtaus-munchenissa-vincent-kompany-suostui-naamioituneen-miehen-vaatimukseen/",
+      "timestamp": 1797519353
+    },
+    {
+      "site": "Leijonat",
+      "title": "MTV: Juhamatti Aaltonen jyrähtää – Jokerit luopui väärästä miehestä",
+      "url": "https://www.leijonat.com/2026/12/17/mtv-juhamatti-aaltonen-jyrahtaa-jokerit-luopui-vaarasta-miehesta/",
+      "timestamp": 1797519000
+    },
+    {
+      "site": "LaLiiga",
+      "title": "La Ligan presidentti vaatii muutosta olutkieltoon: ”Olemme ainoa liiga Euroopassa”",
+      "url": "https://www.laliiga.com/2026/12/17/la-ligan-presidentti-vaatii-muutosta-olutkieltoon-olemme-ainoa-liiga-euroopassa/",
+      "timestamp": 1797518694
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Tennispomon härski toiminta paljastui – uskomaton rangaistus",
+      "url": "https://www.suomitennis.com/2026/12/17/tennispomon-harski-toiminta-paljastui-uskomaton-rangaistus/",
+      "timestamp": 1797517548
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "MTV: Juhamatti Aaltonen ei voinut käsittää Jokerien peliliikettä – ”Iso virhe”",
+      "url": "https://www.suomikiekko.com/2026/12/mtv-juhamatti-aaltonen-ei-voinut-kasittaa-jokerien-peliliiketta-iso-virhe/",
+      "timestamp": 1797517431
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "SJK:lle tärkeä jatko – Kelvin Pires jatkaa seurassa",
+      "url": "https://www.suomifutis.com/2026/12/sjklle-tarkea-jatko-kelvin-pires-jatkaa-seurassa/",
+      "timestamp": 1797517104
+    },
+    {
+      "site": "Susijengi",
+      "title": "Elias Valtonen tekee paluun Espanjan ACB-liigaan",
+      "url": "https://www.susijengi.com/elias-valtonen-tekee-paluun-espanjan-acb-liigaan/",
+      "timestamp": 1797513986
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Susijengi-laituri palaa Espanjan ACB-liigaan – putoamistaistelu edessä",
+      "url": "https://www.suomikoris.com/2026/12/17/susijengi-laituri-palaa-espanjan-acb-liigaan-putoamistaistelu-edessa/",
+      "timestamp": 1797513926
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Lleyton Hewitille ikimuistoinen kunnianosoitus",
+      "url": "https://www.suomitennis.com/2026/12/17/lleyton-hewitille-ikimuistoinen-kunnianosoitus/",
+      "timestamp": 1797513488
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Voiko yli 50 vuoden takainen historia toistaa itseään tällä kaudella?",
+      "url": "https://www.suomifutis.com/2026/12/voiko-yli-50-vuoden-takainen-historia-toistaa-itseaan-talla-kaudella/",
+      "timestamp": 1797513379
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Sami Pajarin historiallinen temppu huomioitiin maailmalla – arvostettu autourheilulehti yllätti",
+      "url": "https://www.suomiurheilu.com/2026/12/sami-pajarin-historiallinen-temppu-huomioitiin-maailmalla-arvostettu-autourheilulehti-yllatti/",
+      "timestamp": 1797512700
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Denver Nuggets ja LA Clippers täräyttivät ison treidin – viisi pelaajaa vaihtaa maisemaa",
+      "url": "https://www.suomikoris.com/2026/12/17/denver-nuggets-ja-la-clippers-tarayttivat-ison-treidin-viisi-pelaajaa-vaihtaa-maisemaa/",
+      "timestamp": 1797511260
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Guardian: Man United haluaa Saudi-Arabiassa pelaavan topparin",
+      "url": "https://www.valioliiga.com/2026/12/17/guardian-man-united-haluaa-saudi-arabiassa-pelaavan-topparin/",
+      "timestamp": 1797511117
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ässät löi tiskiin isoja uutisia – kolme tärkeää kiinnitystä!",
+      "url": "https://www.leijonat.com/2026/12/17/assat-loi-tiskiin-isoja-uutisia-kolme-tarkeaa-kiinnitysta/",
+      "timestamp": 1797510606
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Ässät teki merkittäviä kiinnityksiä – kolme jatkosopimusta julki",
+      "url": "https://www.suomikiekko.com/2026/12/assat-teki-merkittavia-kiinnityksia-kolme-jatkosopimusta-julki/",
+      "timestamp": 1797510242
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaisampumahiihtäjän upea alku vaihtui pettymykseen",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaisampumahiihtajan-upea-alku-vaihtui-pettymykseen/",
+      "timestamp": 1797508999
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Matheus Cunha: Man United pystyy voittamaan Arsenalin vieraskentällä",
+      "url": "https://www.valioliiga.com/2026/12/17/matheus-cunha-man-united-pystyy-voittamaan-arsenalin-vieraskentalla/",
+      "timestamp": 1797508973
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Coppa Italiassa nähtiin väkivaltainen välikohtaus",
+      "url": "https://www.suomifutis.com/2026/12/coppa-italiassa-nahtiin-vakivaltainen-valikohtaus/",
+      "timestamp": 1797508662
+    },
+    {
+      "site": "Leijonat",
+      "title": "MTV: Jokerien kohupäätös herättää isoja kysymyksiä: ”Äärimmäisessä hädässä”",
+      "url": "https://www.leijonat.com/2026/12/17/mtv-jokerien-kohupaatos-herattaa-isoja-kysymyksia-aarimmaisessa-hadassa/",
+      "timestamp": 1797507474
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jokerien kohuratkaisu hämmästyttää – MTV:llä esitettiin synkkä arvio seuran tilanteesta",
+      "url": "https://www.suomikiekko.com/2026/12/jokerien-kohuratkaisu-hammastyttaa-mtvlla-esitettiin-synkka-arvio-seuran-tilanteesta/",
+      "timestamp": 1797507069
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Ashley Young: Man Unitedin pitäisi myydä Bruno Fernandes tammikuussa",
+      "url": "https://www.valioliiga.com/2026/12/17/ashley-young-man-unitedin-pitaisi-myyda-bruno-fernandes-tammikuussa/",
+      "timestamp": 1797506293
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Newcastle haluaa jättää ikonisen kotistadioninsa – uusi suunnitelma julki",
+      "url": "https://www.valioliiga.com/2026/12/17/newcastle-haluaa-jattaa-ikonisen-kotistadioninsa-uusi-suunnitelma-julki/",
+      "timestamp": 1797505598
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "KTP-Basket vahvistuu jälleen – 211-senttinen kanadalaisjätti korin alle",
+      "url": "https://www.suomikoris.com/2026/12/17/ktp-basket-vahvistuu-jalleen-211-senttinen-kanadalaisjatti-korin-alle/",
+      "timestamp": 1797505412
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Elias Petterssonin ottelu päättyi karmivalla tavalla – oma joukkuekaveri osallisena",
+      "url": "https://www.nhlsuomi.com/2026/12/17/elias-petterssonin-ottelu-paattyi-karmivalla-tavalla-oma-joukkuekaveri-osallisena/",
+      "timestamp": 1797505137
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Liverpool ja Crystal Palace etenivät liigacupin välieriin",
+      "url": "https://www.valioliiga.com/2026/12/17/liverpool-ja-crystal-palace-etenivat-liigacupin-valieriin/",
+      "timestamp": 1797501301
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ratkaisu tuli – Jokerit-tähti Maxime Fortier siirtyy toiseen Liiga-seuraan!",
+      "url": "https://www.leijonat.com/2026/12/17/ratkaisu-tuli-jokerit-tahti-maxime-fortier-siirtyy-toiseen-liiga-seuraan/",
+      "timestamp": 1797500808
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Kärpiltä hurja kaappaus – Jokerien tähtihyökkääjä haaviin!",
+      "url": "https://www.suomikiekko.com/2026/12/karpilta-hurja-kaappaus-jokerien-tahtihyokkaaja-haaviin/",
+      "timestamp": 1797500420
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venäläishiihtäjille merkittävä uutinen – FIS avasi jälleen ovia",
+      "url": "https://www.suomiurheilu.com/2026/12/venalaishiihtajille-merkittava-uutinen-fis-avasi-jalleen-ovia/",
+      "timestamp": 1797500400
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Keskikenttäpelaaja jättää FC Interin: ”Tämä kausi kruunasi tämän ajanjakson”",
+      "url": "https://www.suomifutis.com/2026/12/keskikenttapelaaja-jattaa-fc-interin-tama-kausi-kruunasi-taman-ajanjakson/",
+      "timestamp": 1797499093
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Paul Scholes: Man Unitedin syytä luopua useista pelaajistaan – ”Todella kaukana parhaista päivistään”",
+      "url": "https://www.valioliiga.com/2026/12/17/paul-scholes-man-unitedin-syyta-luopua-useista-pelaajistaan-todella-kaukana-parhaista-paivistaan/",
+      "timestamp": 1797498615
+    },
     {
       "site": "SuomiUrheilu",
       "title": "Ilkka Herolan kilpakumppanille takaisku – jää pois kotikisoistaan",
