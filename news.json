@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:47:12.940144+00:00",
+  "updated": "2026-12-18T15:26:06.792098+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,162 @@
     }
   },
   "articles": [
+    {
+      "site": "Leijonat",
+      "title": "Sami Kapanen puhuu MTV:llä Patrik Bartosak -kohusta: ”Hämmennystä ja epäselvyyttä”",
+      "url": "https://www.leijonat.com/2026/12/18/sami-kapanen-puhuu-mtvlla-patrik-bartosak-kohusta-hammennysta-ja-epaselvyytta/",
+      "timestamp": 1797606247
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Ruotsalaisjoukkue menetti Konferenssiliigan jatkopaikan uskomattomalla tavalla",
+      "url": "https://www.suomifutis.com/2026/12/ruotsalaisjoukkue-menetti-konferenssiliigan-jatkopaikan-uskomattomalla-tavalla/",
+      "timestamp": 1797605589
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Sami Kapanen Patrik Bartosakin kohutilanteesta MTV:llä: ”Ravisteli koko joukkuetta”",
+      "url": "https://www.suomikiekko.com/2026/12/sami-kapanen-patrik-bartosakin-kohutilanteesta-mtvlla-ravisteli-koko-joukkuetta/",
+      "timestamp": 1797604943
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "NBA:n laajennukseen ehdotettu kammottavaa ideaa – uudet joukkueet vaarassa jäädä tyhjän päälle",
+      "url": "https://www.suomikoris.com/2026/12/18/nban-laajennukseen-ehdotettu-kammottavaa-ideaa-uudet-joukkueet-vaarassa-jaada-tyhjan-paalle/",
+      "timestamp": 1797603175
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Hansi Flick antoi suoran vastauksen tammikuun mahdollisista siirroista",
+      "url": "https://www.laliiga.com/2026/12/18/hansi-flick-antoi-suoran-vastauksen-tammikuun-mahdollisista-siirroista/",
+      "timestamp": 1797600167
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Marcus Rashford: Puhuttelu!",
+      "url": "https://www.valioliiga.com/2026/12/18/marcus-rashford-puhuttelu/",
+      "timestamp": 1797598923
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mauricio Pochettino näkee valoa tunnelin päässä: ”Uskon, että tuloksia tulee”",
+      "url": "https://www.valioliiga.com/2026/12/18/mauricio-pochettino-nakee-valoa-tunnelin-paassa-uskon-etta-tuloksia-tulee/",
+      "timestamp": 1797597929
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "NBA:n supertulokas kieltäytyi Yhdysvaltojen maajoukkueesta – valitsi toisin",
+      "url": "https://www.suomikoris.com/2026/12/18/nban-supertulokas-kieltaytyi-yhdysvaltojen-maajoukkueesta-valitsi-toisin/",
+      "timestamp": 1797596040
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Pilasiko Otto Ruopin Mainz-siirto KuPSin kauden? – ”Tiesimme keväästä lähtien…”",
+      "url": "https://www.bundesliiga.com/2026/12/18/pilasiko-otto-ruopin-mainz-siirto-kupsin-kauden-tiesimme-kevaasta-lahtien/",
+      "timestamp": 1797595729
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Kuolemaan johtaneen taklauksen tehnyt maalivahti haluaa palata pelikentille",
+      "url": "https://www.laliiga.com/2026/12/18/kuolemaan-johtaneen-taklauksen-tehnyt-maalivahti-haluaa-palata-pelikentille/",
+      "timestamp": 1797595120
+    },
+    {
+      "site": "Leijonat",
+      "title": "TPS sai huippu-uutisen",
+      "url": "https://www.leijonat.com/2026/12/18/tps-sai-huippu-uutisen/",
+      "timestamp": 1797594833
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Viiden viikon odotus päättyy – TPS saa kaivatun vahvistuksen",
+      "url": "https://www.suomikiekko.com/2026/12/viiden-viikon-odotus-paattyy-tps-saa-kaivatun-vahvistuksen/",
+      "timestamp": 1797594557
+    },
+    {
+      "site": "Leijonat",
+      "title": "HIFK:n tähden ympärillä tapahtuu taas kummia",
+      "url": "https://www.leijonat.com/2026/12/18/hifkn-tahden-ymparilla-tapahtuu-taas-kummia/",
+      "timestamp": 1797593185
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "HIFK:n tähti katosi taas – erikoinen käänne",
+      "url": "https://www.suomikiekko.com/2026/12/hifkn-tahti-katosi-taas-erikoinen-kaanne/",
+      "timestamp": 1797592803
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Jannik Sinner teki sen taas – tennismaailmalta komea kunnianosoitus!",
+      "url": "https://www.suomitennis.com/2026/12/18/jannik-sinner-teki-sen-taas-tennismaailmalta-komea-kunnianosoitus/",
+      "timestamp": 1797592632
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Alisa Vainion loukkaantumisesta uutta tietoa – vamma oli luultua vakavampi",
+      "url": "https://www.suomiurheilu.com/2026/12/alisa-vainion-loukkaantumisesta-uutta-tietoa-vamma-oli-luultua-vakavampi/",
+      "timestamp": 1797592071
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "NBA-fanilta erikoinen tapa rekrytoida tähtipelaajaa: ”Asetta saa kantaa avoimesti Indianassa”",
+      "url": "https://www.suomikoris.com/2026/12/18/nba-fanilta-erikoinen-tapa-rekrytoida-tahtipelaajaa-asetta-saa-kantaa-avoimesti-indianassa/",
+      "timestamp": 1797591904
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Lehti: Bayern München on ollut yhteydessä entisen Hannover 96 -pelaajan edustajiin",
+      "url": "https://www.bundesliiga.com/2026/12/18/lehti-bayern-munchen-on-ollut-yhteydessa-entisen-hannover-96-pelaajan-edustajiin/",
+      "timestamp": 1797591398
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaishiihtäjä oli kiinni kärkikymmenikössä – loppumatkalla tuli takapakkia",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaishiihtaja-oli-kiinni-karkikymmenikossa-loppumatkalla-tuli-takapakkia/",
+      "timestamp": 1797590987
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "AL: Iivo Niskasen tilanteesta uutta tietoa – päävalmentaja vastasi suureen kysymykseen",
+      "url": "https://www.suomiurheilu.com/2026/12/al-iivo-niskasen-tilanteesta-uutta-tietoa-paavalmentaja-vastasi-suureen-kysymykseen/",
+      "timestamp": 1797589320
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Thierry Henry komeilee Men’s Health -lehden kannessa: ”Olen vanhan liiton mies”",
+      "url": "https://www.suomifutis.com/2026/12/thierry-henry-komeilee-mens-health-lehden-kannessa-olen-vanhan-liiton-mies/",
+      "timestamp": 1797588132
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Jokerit maksoi kovan hinnan Maxime Fortierin lähdöstä",
+      "url": "https://www.leijonat.com/2026/12/18/urheilucast-jokerit-maksoi-kovan-hinnan-maxime-fortierin-lahdosta/",
+      "timestamp": 1797588041
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Jokerien ja Kärppien siirtokuviossa melkoinen juju",
+      "url": "https://www.suomikiekko.com/2026/12/urheilucast-jokerien-ja-karppien-siirtokuviossa-melkoinen-juju/",
+      "timestamp": 1797587243
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "FBref: Schalke-pelaajat löivät suosiossa Lionel Messin ja kumppanit",
+      "url": "https://www.bundesliiga.com/2026/12/18/fbref-schalke-pelaajat-loivat-suosiossa-lionel-messin-ja-kumppanit/",
+      "timestamp": 1797586970
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Therese Johaug latasi suorat sanat urheilijoiden rahahuolista",
+      "url": "https://www.suomiurheilu.com/2026/12/therese-johaug-latasi-suorat-sanat-urheilijoiden-rahahuolista/",
+      "timestamp": 1797585720
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Connor McDavidilta jälleen hurja näytös – Jari Kurri jäi taakse",
+      "url": "https://www.nhlsuomi.com/2026/12/18/connor-mcdavidilta-jalleen-hurja-naytos-jari-kurri-jai-taakse/",
+      "timestamp": 1797585300
+    },
     {
       "site": "SuomiTennis",
       "title": "Wimbledon-voittajalle tyly päätös – ei saa edes istua katsomossa",
