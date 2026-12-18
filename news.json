@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:26:06.792098+00:00",
+  "updated": "2026-12-18T23:30:46.948471+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,156 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiFutis",
+      "title": "Lazion hurjalle vireelle ei näytä löytyvän pysäyttäjää",
+      "url": "https://www.suomifutis.com/2026/12/lazion-hurjalle-vireelle-ei-nayta-loytyvan-pysayttajaa/",
+      "timestamp": 1797630222
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Bayern Müncheniltä vakuuttava paluu voittokantaan",
+      "url": "https://www.bundesliiga.com/2026/12/18/bayern-munchenilta-vakuuttava-paluu-voittokantaan/",
+      "timestamp": 1797629988
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Pelicansin tähtihyökkääjälle jatkosopimus kouraan: ”Monipuolinen ja kilpailullinen pelaaja”",
+      "url": "https://www.suomikiekko.com/2026/12/pelicansin-tahtihyokkaajalle-jatkosopimus-kouraan-monipuolinen-ja-kilpailullinen-pelaaja/",
+      "timestamp": 1797628960
+    },
+    {
+      "site": "Leijonat",
+      "title": "Pelicans-tähden ensi kauden osoite on selvillä!",
+      "url": "https://www.leijonat.com/2026/12/18/pelicans-tahden-ensi-kauden-osoite-on-selvilla/",
+      "timestamp": 1797628438
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Näin Real Madrid reagoi Endrickin siirtovaatimukseen",
+      "url": "https://www.laliiga.com/2026/12/18/nain-real-madrid-reagoi-endrickin-siirtovaatimukseen/",
+      "timestamp": 1797628190
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Adam Marhiev jälleen maalinteossa 2. Bundesliigassa",
+      "url": "https://www.suomifutis.com/2026/12/adam-marhiev-jalleen-maalinteossa-2-bundesliigassa/",
+      "timestamp": 1797626110
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Tappara kiinnitti tähtihyökkääjänsä jatkosopimukseen",
+      "url": "https://www.suomikiekko.com/2026/12/tappara-kiinnitti-tahtihyokkaajansa-jatkosopimukseen/",
+      "timestamp": 1797625017
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Adam Marhieville kauden neljäs täysosuma",
+      "url": "https://www.bundesliiga.com/2026/12/18/adam-marhieville-kauden-neljas-taysosuma/",
+      "timestamp": 1797623165
+    },
+    {
+      "site": "Valioliiga",
+      "title": "20-vuotiasta hyökkääjälupausta tuodaan Valioliigaan",
+      "url": "https://www.valioliiga.com/2026/12/18/20-vuotiasta-hyokkaajalupausta-tuodaan-valioliigaan/",
+      "timestamp": 1797623153
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tapparalta iso sopimusjulkaisu: ”Pelaaja, jota jokainen joukkue kaipaa”",
+      "url": "https://www.leijonat.com/2026/12/18/tapparalta-iso-sopimusjulkaisu-pelaaja-jota-jokainen-joukkue-kaipaa/",
+      "timestamp": 1797621756
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Halli tyhjäksi! Jokerifanit laukaisivat palohälytyksen Mikkelissä",
+      "url": "https://www.suomikiekko.com/2026/12/halli-tyhjaksi-jokerifanit-laukaisivat-palohalytyksen-mikkelissa/",
+      "timestamp": 1797620452
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "St. Louis Blues rajuun ratkaisuun: kaksi 40 miljoonan dollarin miestä kaupan",
+      "url": "https://www.nhlsuomi.com/2026/12/18/st-louis-blues-rajuun-ratkaisuun-kaksi-40-miljoonan-dollarin-miesta-kaupan/",
+      "timestamp": 1797619601
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Leverkusenin 20-vuotiasta hyökkääjälupausta huhutaan Valioliigaan",
+      "url": "https://www.bundesliiga.com/2026/12/18/leverkusenin-20-vuotiasta-hyokkaajalupausta-huhutaan-valioliigaan/",
+      "timestamp": 1797619560
+    },
+    {
+      "site": "Leijonat",
+      "title": "HIFK:n pistelinko sairaslomalle",
+      "url": "https://www.leijonat.com/2026/12/18/hifkn-pistelinko-sairaslomalle/",
+      "timestamp": 1797618119
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Thomas Frank hermostui englantilaisjoukkueiden ottelutahdista – 14 peliä 45 päivään",
+      "url": "https://www.valioliiga.com/2026/12/18/thomas-frank-hermostui-englantilaisjoukkueiden-ottelutahdista-14-pelia-45-paivaan/",
+      "timestamp": 1797617701
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "HIFK julkaisi massiivisen sopimusuutisen!",
+      "url": "https://www.suomikiekko.com/2026/12/hifk-julkaisi-massiivisen-sopimusuutisen/",
+      "timestamp": 1797615074
+    },
+    {
+      "site": "Leijonat",
+      "title": "HIFK jysäytti jättimäisen sopimusuutisen!",
+      "url": "https://www.leijonat.com/2026/12/18/hifk-jysaytti-jattimaisen-sopimusuutisen/",
+      "timestamp": 1797613568
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mikel Artetalta paljastus Arsenal-kapteenin jatkosta seurassa",
+      "url": "https://www.valioliiga.com/2026/12/18/mikel-artetalta-paljastus-arsenal-kapteenin-jatkosta-seurassa/",
+      "timestamp": 1797613031
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "HIFK:lle kova takaisku!",
+      "url": "https://www.suomikiekko.com/2026/12/hifklle-kova-takaisku/",
+      "timestamp": 1797612617
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Aitio: Gnistan neuvottelee Rasmus Schüllerin kanssa",
+      "url": "https://www.suomifutis.com/2026/12/aitio-gnistan-neuvottelee-rasmus-schullerin-kanssa/",
+      "timestamp": 1797612601
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaisvoitto oli lähellä – Ilkka Herola säväytti maailmancupissa",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaisvoitto-oli-lahella-ilkka-herola-savaytti-maailmancupissa/",
+      "timestamp": 1797612185
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mikel Arteta kommentoi Manchester Unitedia ennen kohtaamista: ”Hyvin vaarallinen”",
+      "url": "https://www.valioliiga.com/2026/12/18/mikel-arteta-kommentoi-manchester-unitedia-ennen-kohtaamista-hyvin-vaarallinen/",
+      "timestamp": 1797609745
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Fox: Mauricio Pochettinon korvaaja löytyi – tässä on USA:n uusi päävalmentaja",
+      "url": "https://www.suomifutis.com/2026/12/fox-mauricio-pochettinon-korvaaja-loytyi-tassa-on-usan-uusi-paavalmentaja/",
+      "timestamp": 1797609667
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "UEFAlta kova rangaistus Marseillen kannattajille",
+      "url": "https://www.suomifutis.com/2026/12/uefalta-kova-rangaistus-marseillen-kannattajille/",
+      "timestamp": 1797609291
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Yliopistokentiltä maailman huipulle – 20-vuotiaan tarina on uskomaton",
+      "url": "https://www.suomitennis.com/2026/12/18/yliopistokentilta-maailman-huipulle-20-vuotiaan-tarina-on-uskomaton/",
+      "timestamp": 1797608266
+    },
     {
       "site": "Leijonat",
       "title": "Sami Kapanen puhuu MTV:llä Patrik Bartosak -kohusta: ”Hämmennystä ja epäselvyyttä”",
