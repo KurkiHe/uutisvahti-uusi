@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:38:31.584105+00:00",
+  "updated": "2026-12-18T08:47:12.940144+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,102 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiTennis",
+      "title": "Wimbledon-voittajalle tyly päätös – ei saa edes istua katsomossa",
+      "url": "https://www.suomitennis.com/2026/12/18/wimbledon-voittajalle-tyly-paatos-ei-saa-edes-istua-katsomossa/",
+      "timestamp": 1797583552
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Sky: Manchester United hamuaa pahimman kilpailijansa parasta maalintekijää",
+      "url": "https://www.valioliiga.com/2026/12/18/sky-manchester-united-hamuaa-pahimman-kilpailijansa-parasta-maalintekijaa/",
+      "timestamp": 1797583043
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Mikael Jantunen onnistui toisessa ottelussaan paluun jälkeen – Real Madrid -uran paras pistepotti",
+      "url": "https://www.suomikoris.com/2026/12/18/mikael-jantunen-onnistui-toisessa-ottelussaan-paluun-jalkeen-real-madrid-uran-paras-pistepotti/",
+      "timestamp": 1797582590
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen nuorilla hiihtolupauksilla iso mahdollisuus viikonloppuna Vuokatissa",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-nuorilla-hiihtolupauksilla-iso-mahdollisuus-viikonloppuna-vuokatissa/",
+      "timestamp": 1797582154
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Floridassa tapahtuu – iso NHL-treidi esillä!",
+      "url": "https://www.nhlsuomi.com/2026/12/18/floridassa-tapahtuu-iso-nhl-treidi-esilla/",
+      "timestamp": 1797580919
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Jotain iloa nöyryytyksestä: KuPS-kannattajat saivat säälistä kaljaa",
+      "url": "https://www.suomifutis.com/2026/12/jotain-iloa-noyryytyksesta-kups-kannattajat-saivat-saalista-kaljaa/",
+      "timestamp": 1797579308
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Juho Lähteenmäki ei poissulje siirtoa: ”Jos tulee hyvä tarjous ja Nordsjælland pitää sitä hyvänä…”",
+      "url": "https://www.suomifutis.com/2026/12/juho-lahteenmaki-ei-poissulje-siirtoa-jos-tulee-hyva-tarjous-ja-nordsjaelland-pitaa-sita-hyvana/",
+      "timestamp": 1797577200
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Fantasy Premier League: GW16 – parhaat hyökkääjät joulun otteluruuhkaan",
+      "url": "https://www.valioliiga.com/2026/12/18/fantasy-premier-league-gw16-parhaat-hyokkaajat-joulun-otteluruuhkaan/",
+      "timestamp": 1797576938
+    },
+    {
+      "site": "Leijonat",
+      "title": "Kultaleijona Harri Säteristä surkea uutinen",
+      "url": "https://www.leijonat.com/2026/12/18/kultaleijona-harri-saterista-surkea-uutinen/",
+      "timestamp": 1797576517
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Olli Jokisen joukoille karu takaisku – kultaleijona pitkään sivussa",
+      "url": "https://www.suomikiekko.com/2026/12/olli-jokisen-joukoille-karu-takaisku-kultaleijona-pitkaan-sivussa/",
+      "timestamp": 1797576264
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "KuPSin murskatappiossa hattutempun tehnyt pelaaja nousi maalipörssin kärkeen",
+      "url": "https://www.suomifutis.com/2026/12/kupsin-murskatappiossa-hattutempun-tehnyt-pelaaja-nousi-maaliporssin-karkeen/",
+      "timestamp": 1797576060
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid -hyökkääjä pudotti pommin: ”Haluan lähteä”",
+      "url": "https://www.laliiga.com/2026/12/18/real-madrid-hyokkaaja-pudotti-pommin-haluan-lahtea/",
+      "timestamp": 1797573655
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "”Kausi avattu” – Jari Litmanen paljasti tuoreen aluevaltauksensa",
+      "url": "https://www.suomiurheilu.com/2026/12/kausi-avattu-jari-litmanen-paljasti-tuoreen-aluevaltauksensa/",
+      "timestamp": 1797573592
+    },
+    {
+      "site": "Leijonat",
+      "title": "Joel Armia jyräsi NHL:n venäläislegendan – sitten alkoi tappelu",
+      "url": "https://www.leijonat.com/2026/12/18/joel-armia-jyrasi-nhln-venalaislegendan-sitten-alkoi-tappelu/",
+      "timestamp": 1797573523
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Joel Armia taklasi NHL-supertähteä päähän – joutui vastaamaan teostaan nyrkein",
+      "url": "https://www.suomikiekko.com/2026/12/joel-armia-taklasi-nhl-supertahtea-paahan-joutui-vastaamaan-teostaan-nyrkein/",
+      "timestamp": 1797573129
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Joel Armia jyräsi NHL-supertähden – sitten putosivat hanskat",
+      "url": "https://www.nhlsuomi.com/2026/12/18/joel-armia-jyrasi-nhl-supertahden-sitten-putosivat-hanskat/",
+      "timestamp": 1797572772
+    },
     {
       "site": "SuomiFutis",
       "title": "KuPSin taival Konferenssiliigassa päättyi selkäsaunaan",
