@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:33:22.158042+00:00",
+  "updated": "2026-12-19T08:35:16.263027+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,96 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiTennis",
+      "title": "Matteo Berrettiniltä huonoja uutisia – synkkä kierre jatkuu",
+      "url": "https://www.suomitennis.com/2026/12/19/matteo-berrettinilta-huonoja-uutisia-synkka-kierre-jatkuu/",
+      "timestamp": 1797668761
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuoret Leijonat taipui Kanadalle – kahdelta suomalaiselta väkevät näytöt",
+      "url": "https://www.leijonat.com/2026/12/19/nuoret-leijonat-taipui-kanadalle-kahdelta-suomalaiselta-vakevat-naytot/",
+      "timestamp": 1797668100
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Nuorten Leijonien kapteenisto MM-kisoihin valittu – ”En olisi voinut uskoa”",
+      "url": "https://www.suomikiekko.com/2026/12/nuorten-leijonien-kapteenisto-mm-kisoihin-valittu-en-olisi-voinut-uskoa/",
+      "timestamp": 1797667500
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Maalivahti pyssytti pallon yläkulmaan Ranskan cupissa – harmiksi omaan maaliin",
+      "url": "https://www.suomifutis.com/2026/12/maalivahti-pyssytti-pallon-ylakulmaan-ranskan-cupissa-harmiksi-omaan-maaliin/",
+      "timestamp": 1797667368
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid pettyi Copan arvontatulokseen",
+      "url": "https://www.laliiga.com/2026/12/19/real-madrid-pettyi-copan-arvontatulokseen/",
+      "timestamp": 1797666484
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Romelu Lukakua tarjottiin La Liga -seuralle",
+      "url": "https://www.laliiga.com/2026/12/19/romelu-lukakua-tarjottiin-la-liga-seuralle/",
+      "timestamp": 1797665925
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Boston Bruinsin tähden ympärillä kuhisee – kaksi NHL-seuraa kintereillä",
+      "url": "https://www.nhlsuomi.com/2026/12/19/boston-bruinsin-tahden-ymparilla-kuhisee-kaksi-nhl-seuraa-kintereilla/",
+      "timestamp": 1797665700
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen joukkue valittu – nuori MM-mitalisti jatkaa kilpailutaukoaan",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-joukkue-valittu-nuori-mm-mitalisti-jatkaa-kilpailutaukoaan/",
+      "timestamp": 1797665314
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Michael Owen nimesi Sami Hyypiän aliarvostetuimmaksi pelaajaksi",
+      "url": "https://www.valioliiga.com/2026/12/19/michael-owen-nimesi-sami-hyypian-aliarvostetuimmaksi-pelaajaksi/",
+      "timestamp": 1797665297
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuorten Leijonien MM-kapteenisto valittu – superlupaus paljasti esikuvansa",
+      "url": "https://www.leijonat.com/2026/12/19/nuorten-leijonien-mm-kapteenisto-valittu-superlupaus-paljasti-esikuvansa/",
+      "timestamp": 1797662848
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Steven Gerrard kummasteli Arne Slotin väitettä: ”Se on hänen vastuullaan”",
+      "url": "https://www.valioliiga.com/2026/12/19/steven-gerrard-kummasteli-arne-slotin-vaitetta-se-on-hanen-vastuullaan/",
+      "timestamp": 1797662640
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaislaskija järjesti hurjan yllätyksen Italiassa – upea voitto",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaislaskija-jarjesti-hurjan-yllatyksen-italiassa-upea-voitto/",
+      "timestamp": 1797662531
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Wayne Rooney: Man Unitedin pitäisi hankkia Evertonin puolustaja",
+      "url": "https://www.valioliiga.com/2026/12/19/wayne-rooney-man-unitedin-pitaisi-hankkia-evertonin-puolustaja/",
+      "timestamp": 1797661709
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Ismo Lehkonen nosti esiin Jokereiden ison ongelman – ”Mua häiritsee”",
+      "url": "https://www.suomikiekko.com/2026/12/ismo-lehkonen-nosti-esiin-jokereiden-ison-ongelman-mua-hairitsee/",
+      "timestamp": 1797660770
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Tulikuuma Buffalo teki NHL-historiaa – täysin ennennäkemätön temppu",
+      "url": "https://www.nhlsuomi.com/2026/12/19/tulikuuma-buffalo-teki-nhl-historiaa-taysin-ennennakematon-temppu/",
+      "timestamp": 1797659561
+    },
     {
       "site": "SuomiFutis",
       "title": "Lazion hurjalle vireelle ei näytä löytyvän pysäyttäjää",
