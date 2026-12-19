@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:35:16.263027+00:00",
+  "updated": "2026-12-19T14:38:35.432230+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -64,6 +64,144 @@
   },
   "articles": [
     {
+      "site": "SuomiKiekko",
+      "title": "41-vuotias 500 NHL-ottelun veteraani tekee paluun! Tässä on uusi seura",
+      "url": "https://www.suomikiekko.com/2026/12/41-vuotias-500-nhl-ottelun-veteraani-tekee-paluun-tassa-on-uusi-seura/",
+      "timestamp": 1797690820
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Liverpoolin entinen megahankinta paukutti hattutempun Saudi-Arabiassa",
+      "url": "https://www.valioliiga.com/2026/12/19/liverpoolin-entinen-megahankinta-paukutti-hattutempun-saudi-arabiassa/",
+      "timestamp": 1797690739
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Suora punainen! Siitä alkoi täysi romahdus valioliigapelissä",
+      "url": "https://www.valioliiga.com/2026/12/19/suora-punainen-siita-alkoi-taysi-romahdus-valioliigapelissa/",
+      "timestamp": 1797690438
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Sofia Mattila teki huiman tempun maailmancupissa – uran paras sijoitus!",
+      "url": "https://www.suomiurheilu.com/2026/12/sofia-mattila-teki-huiman-tempun-maailmancupissa-uran-paras-sijoitus/",
+      "timestamp": 1797690416
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "41-vuotias NHL-veteraani tekee paluun kolmen eläkevuoden jälkeen – tässä on uusi seura",
+      "url": "https://www.nhlsuomi.com/2026/12/19/41-vuotias-nhl-veteraani-tekee-paluun-kolmen-elakevuoden-jalkeen-tassa-on-uusi-seura/",
+      "timestamp": 1797690064
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Huhut yltyvät: Liverpool-pelaaja lähdössä tammikuussa?",
+      "url": "https://www.valioliiga.com/2026/12/19/huhut-yltyvat-liverpool-pelaaja-lahdossa-tammikuussa/",
+      "timestamp": 1797688454
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Sky: Tässä ovat Bayern Münchenin vaihtoehdot Manuel Neuerin seuraajaksi",
+      "url": "https://www.bundesliiga.com/2026/12/19/sky-tassa-ovat-bayern-munchenin-vaihtoehdot-manuel-neuerin-seuraajaksi/",
+      "timestamp": 1797686588
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: José Riveiro poistuu AIK:sta – sopimus purettu valmentajan aloitteesta",
+      "url": "https://www.suomifutis.com/2026/12/virallista-jose-riveiro-poistuu-aiksta-sopimus-purettu-valmentajan-aloitteesta/",
+      "timestamp": 1797684191
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Alan Shearer: Manchester United voi pudota Valioliigasta",
+      "url": "https://www.valioliiga.com/2026/12/19/alan-shearer-manchester-united-voi-pudota-valioliigasta/",
+      "timestamp": 1797683290
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Maxime Fortier debytoi – HIFK:n tähtihyökkääjä jälleen sivussa",
+      "url": "https://www.suomikiekko.com/2026/12/maxime-fortier-debytoi-hifkn-tahtihyokkaaja-jalleen-telakalle/",
+      "timestamp": 1797680700
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Lukolta jättikiinnitys – kultakypärä jatkaa Raumalla",
+      "url": "https://www.leijonat.com/2026/12/19/urheilucast-lukolta-jattikiinnitys-kultakypara-jatkaa-raumalla/",
+      "timestamp": 1797679834
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Arsenal havittelee tähtipelaajaa – hintapyyntö 100 miljoonaa euroa?",
+      "url": "https://www.valioliiga.com/2026/12/19/arsenal-havittelee-tahtipelaajaa-hintapyynto-100-miljoonaa-euroa/",
+      "timestamp": 1797679390
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Carlos Alcarazin uskomaton kausi sai arvoisensa kruunun",
+      "url": "https://www.suomitennis.com/2026/12/19/carlos-alcarazin-uskomaton-kausi-sai-arvoisensa-kruunun/",
+      "timestamp": 1797679161
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "100 miljoonaa euroa? Bundesliigatähti jättiseurojen kiikarissa",
+      "url": "https://www.bundesliiga.com/2026/12/19/100-miljoonaa-euroa-bundesliigatahti-jattiseurojen-kiikarissa/",
+      "timestamp": 1797678050
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: Diogo Tomas jättää AIK:n",
+      "url": "https://www.suomifutis.com/2026/12/virallista-diogo-tomas-jattaa-aikn/",
+      "timestamp": 1797677737
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Liverpoolin kauden valopilkku yllättyi suuresta roolistaan: ”Olen edellä aikataulua”",
+      "url": "https://www.valioliiga.com/2026/12/19/liverpoolin-kauden-valopilkku-yllattyi-suuresta-roolistaan-olen-edella-aikataulua/",
+      "timestamp": 1797676831
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Olivier Nkamhouan tehokas ilta ei auttanut – kohu Barcelonan ympärillä kasvaa",
+      "url": "https://www.suomikoris.com/2026/12/19/olivier-nkamhouan-tehokas-ilta-ei-auttanut-kohu-barcelonan-ymparilla-kasvaa/",
+      "timestamp": 1797675997
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Toronto teki kovan ratkaisun – viime kauden tehopuolustaja siirtolistalle",
+      "url": "https://www.nhlsuomi.com/2026/12/19/toronto-teki-kovan-ratkaisun-taituripuolustaja-siirtolistalle/",
+      "timestamp": 1797675300
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Miten mahdolliset rangaistukset vaikuttavat Cityn siirtoikkunaan? – Näin Enzo Maresca kommentoi",
+      "url": "https://www.valioliiga.com/2026/12/19/miten-mahdolliset-rangaistukset-vaikuttavan-cityn-siirtoikkunaan-nain-enzo-maresca-kommentoi/",
+      "timestamp": 1797674120
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Hyökkääjä haluaa jättää Real Madridin – näin José Mourinho reagoi pelaajansa kommentteihin",
+      "url": "https://www.laliiga.com/2026/12/19/hyokkaaja-haluaa-jattaa-real-madridin-nain-jose-mourinho-reagoi-pelaajansa-kommentteihin/",
+      "timestamp": 1797673695
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Eetu Randelin lähtökuopissa – Liiga-kilpailija tiukasti kintereillä!",
+      "url": "https://www.suomikiekko.com/2026/12/urheilucast-eetu-randelin-siirtymassa-liiga-kilpailijan-riveihin/",
+      "timestamp": 1797671700
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Ballon d’Or -voittaja kehottaa Michael Olisea valitsemaan ennemmin PSG:n kuin Real Madridin",
+      "url": "https://www.laliiga.com/2026/12/19/ballon-dor-voittaja-kehottaa-michael-olisea-valitsemaan-ennemmin-psgn-kuin-real-madridin/",
+      "timestamp": 1797670733
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliiga-nousija tutkintaan – rangaistus uhkaa",
+      "url": "https://www.valioliiga.com/2026/12/19/valioliiga-nousija-tutkintaan-rangaistus-uhkaa/",
+      "timestamp": 1797670190
+    },
+    {
       "site": "SuomiTennis",
       "title": "Matteo Berrettiniltä huonoja uutisia – synkkä kierre jatkuu",
       "url": "https://www.suomitennis.com/2026/12/19/matteo-berrettinilta-huonoja-uutisia-synkka-kierre-jatkuu/",
@@ -119,7 +257,7 @@
     },
     {
       "site": "Leijonat",
-      "title": "Nuorten Leijonien MM-kapteenisto valittu – superlupaus paljasti esikuvansa",
+      "title": "Nuorten Leijonien MM-kapteenisto valittu – superlupaus Barkovin jalanjäljissä",
       "url": "https://www.leijonat.com/2026/12/19/nuorten-leijonien-mm-kapteenisto-valittu-superlupaus-paljasti-esikuvansa/",
       "timestamp": 1797662848
     },
