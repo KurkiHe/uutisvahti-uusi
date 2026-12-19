@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:49:49.069876+00:00",
+  "updated": "2026-12-19T21:46:25.308285+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,42 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiFutis",
+      "title": "Yllätys Skotlannissa – suomalaispuolustaja bongattiin tunnetun seuran katsomosta",
+      "url": "https://www.suomifutis.com/2026/12/yllatys-skotlannissa-suomalaispuolustaja-bongattiin-tunnetun-seuran-katsomosta/",
+      "timestamp": 1797715670
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Oklahoma City Thunderilla epäonni on jo uskomatonta – jälleen avainpelaaja loppukaudeksi sivuun",
+      "url": "https://www.suomikoris.com/2026/12/19/oklahoma-city-thunderilla-epaonni-on-jo-uskomatonta-jalleen-avainpelaaja-loppukaudeksi-sivuun/",
+      "timestamp": 1797712408
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Cody Gakpo nousi Liverpoolin sankariksi Tottenhamin kaadossa",
+      "url": "https://www.valioliiga.com/2026/12/19/cody-gakpo-nousi-liverpoolin-sankariksi-tottenhamin-kaadossa/",
+      "timestamp": 1797712255
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Enzo Maresca puolusti maalivahtiaan – kuittasi toimittajan kritiikin tylysti",
+      "url": "https://www.valioliiga.com/2026/12/19/enzo-maresca-puolusti-maalivahtiaan-kuittasi-toimittajan-kritiikin-tylysti/",
+      "timestamp": 1797709001
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "KuPSin työpaikkailmoitukselle satelee kritiikkiä: ”Härskiä”",
+      "url": "https://www.suomifutis.com/2026/12/kupsin-tyopaikkailmoitukselle-satelee-kritiikkia-harskia/",
+      "timestamp": 1797708933
+    },
+    {
+      "site": "Leijonat",
+      "title": "Sveitsissä kuohuu: kaksi kovaa nimeä vapaille markkinoille",
+      "url": "https://www.leijonat.com/2026/12/19/sveitsissa-kuohuu-kaksi-kovaa-nimea-vapaille-markkinoille/",
+      "timestamp": 1797707728
+    },
     {
       "site": "SuomiKiekko",
       "title": "KooKoo valitsi uuden toimitusjohtajan: ”Haluamme rakentaa edellytyksiä uudelle urheilulliselle menestykselle”",
