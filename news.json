@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:38:35.432230+00:00",
+  "updated": "2026-12-19T18:49:49.069876+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,114 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "KooKoo valitsi uuden toimitusjohtajan: ”Haluamme rakentaa edellytyksiä uudelle urheilulliselle menestykselle”",
+      "url": "https://www.suomikiekko.com/2026/12/kookoo-valitsi-uuden-toimitusjohtajan-haluamme-rakentaa-edellytyksia-uudelle-urheilulliselle-menestykselle/",
+      "timestamp": 1797705812
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Jalkapalloliigan nousijajoukkue avasi kautensa 1–8-tappiolla – FC Lahden riveissä pelasi Suomen paras maalintekijä parin vuoden takaa",
+      "url": "https://www.suomifutis.com/2026/12/jalkapalloliigan-nousijajoukkue-avasi-kautensa-1-8-tappiolla-fc-lahden-riveissa-pelasi-suomen-paras-maalintekija-parin-vuoden-takaa/",
+      "timestamp": 1797705698
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Lähde: Kesällä Barcelonaan hankittu maalivahti haluaa jättää seuran",
+      "url": "https://www.laliiga.com/2026/12/19/lahde-kesalla-barcelonaan-hankittu-maalivahti-haluaa-jattaa-seuran/",
+      "timestamp": 1797703142
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Erling Braut Haaland osui kahdesti Man Cityn voitossa – erotuomari jekutti kotiyleisöä",
+      "url": "https://www.valioliiga.com/2026/12/19/erling-braut-haaland-osui-kahdesti-man-cityn-voitossa-erotuomari-jekutti-kotiyleisoa/",
+      "timestamp": 1797701998
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Jättiyllätys Coupe de Francessa! Thierry Henryn kasvattajaseura teki historiaa",
+      "url": "https://www.suomifutis.com/2026/12/jattiyllatys-coupe-de-francessa-thierry-henryn-kasvattajaseura-teki-historiaa/",
+      "timestamp": 1797701300
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Englannin entisen maajoukkuevahdin viikko oli napakymppi – kuusi torjuttua pilkkua kahdessa ottelussa",
+      "url": "https://www.suomifutis.com/2026/12/englannin-entisen-maajoukkuevahdin-viikko-oli-napakymppi-kuusi-torjuttua-pilkkua-kahdessa-ottelussa/",
+      "timestamp": 1797699186
+    },
+    {
+      "site": "Leijonat",
+      "title": "Lukolta iso kiinnitys: ”Sarjan paras sentteri”",
+      "url": "https://www.leijonat.com/2026/12/19/lukolta-iso-kiinnitys-sarjan-paras-sentteri/",
+      "timestamp": 1797698945
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lukko jysäytti kovan jatkosopimuksen: ”Sarjan paras sentteri”",
+      "url": "https://www.suomikiekko.com/2026/12/lukko-jysaytti-kovan-jatkosopimuksen-sarjan-paras-sentteri/",
+      "timestamp": 1797698187
+    },
+    {
+      "site": "Valioliiga",
+      "title": "VAR pilasi Yoane Wissan lauantain totaalisesti",
+      "url": "https://www.valioliiga.com/2026/12/19/var-pilasi-yoane-wissan-lauantain-totaalisesti/",
+      "timestamp": 1797695858
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Kaisa Mäkäräiseltä ja Mari Ederiltä hurja suoritus uudessa lajissa",
+      "url": "https://www.suomiurheilu.com/2026/12/kaisa-makaraiselta-ja-mari-ederilta-hurja-suoritus-uudessa-lajissa/",
+      "timestamp": 1797695580
+    },
+    {
+      "site": "Leijonat",
+      "title": "MTV: Jokerifanien toiminnasta tehtiin rikosilmoitus",
+      "url": "https://www.leijonat.com/2026/12/19/mtv-jokerifanien-toiminnasta-tehtiin-rikosilmoitus/",
+      "timestamp": 1797695504
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Tärkeä päätös julki – Arsenal nimesi uuden päävalmentajan",
+      "url": "https://www.suomifutis.com/2026/12/tarkea-paatos-julki-arsenal-nimesi-uuden-paavalmentajan/",
+      "timestamp": 1797695414
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester Cityn pelaajaa huhutaan Italiaan",
+      "url": "https://www.valioliiga.com/2026/12/19/manchester-cityn-pelaajaa-huhutaan-italiaan/",
+      "timestamp": 1797694797
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Minja Korhonen venyi huippusuoritukseen – tiukka taistelu ratkesi suomalaisen eduksi",
+      "url": "https://www.suomiurheilu.com/2026/12/minja-korhonen-venyi-huippusuoritukseen-tiukka-taistelu-ratkesi-suomalaisen-eduksi/",
+      "timestamp": 1797693765
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Hämmästyttävä tilastofakta Arsenalista – yksi pelaaja tehnyt puolet lontoolaisten maaleista",
+      "url": "https://www.suomifutis.com/2026/12/hammastyttava-tilastofakta-arsenalista-yksi-pelaaja-tehnyt-puolet-lontoolaisten-maaleista/",
+      "timestamp": 1797692797
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Bisons kuuden ottelun tappioputkessa – putoamispeikko vaanii Loimaalla",
+      "url": "https://www.suomikoris.com/2026/12/19/bisons-kuuden-ottelun-tappioputkessa-putoamispeikko-vaanii-loimaalla/",
+      "timestamp": 1797692432
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ilkka Herola löi kaiken peliin – huima nousu palkittiin!",
+      "url": "https://www.suomiurheilu.com/2026/12/ilkka-herola-loi-kaiken-peliin-huima-nousu-palkittiin/",
+      "timestamp": 1797692400
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaislupaukselta rohkaisevia näyttöjä IBU Cupissa",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaislupaukselta-rohkaisevia-nayttoja-ibu-cupissa/",
+      "timestamp": 1797691750
+    },
     {
       "site": "SuomiKiekko",
       "title": "41-vuotias 500 NHL-ottelun veteraani tekee paluun! Tässä on uusi seura",
