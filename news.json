@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:53:26.106589+00:00",
+  "updated": "2026-12-20T19:53:59.542778+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,102 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "Ville Kosken Alavés kaatoi Elchen – joukkue lähestyy europaikkoja",
+      "url": "https://www.laliiga.com/2026/12/20/ville-kosken-alaves-kaatoi-elchen-joukkue-lahestyy-europaikkoja/",
+      "timestamp": 1797795371
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Patrick Kane puhui koskettavasti menehtyneestä Antti Niemestä",
+      "url": "https://www.nhlsuomi.com/2026/12/20/patrick-kane-puhui-koskettavasti-menehtyneesta-antti-niemesta/",
+      "timestamp": 1797795269
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "MTV: Liigan puheenjohtaja kaataa vettä kapinallisten seurojen niskaan: ”Nykyisen osakassopimuksen mukaan…”",
+      "url": "https://www.suomikiekko.com/2026/12/mtv-liigan-puheenjohtaja-kaataa-vetta-kapinallisten-seurojen-niskaan-nykyisen-osakassopimuksen-mukaan/",
+      "timestamp": 1797794567
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester United on jouluna sarjan viimeinen – Arsenal taisteli itselleen kolme pistettä",
+      "url": "https://www.valioliiga.com/2026/12/20/manchester-united-on-jouluna-sarjan-viimeinen-arsenal-taisteli-itselleen-kolme-pistetta/",
+      "timestamp": 1797793046
+    },
+    {
+      "site": "Leijonat",
+      "title": "Näin Pohjois-Amerikassa reagoitiin uuteen suomalaiseen kiekkosarjaan: ”Jokerit vihaa Liigaa niin paljon…”",
+      "url": "https://www.leijonat.com/2026/12/20/nain-pohjois-amerikassa-reagoitiin-uuteen-suomalaiseen-kiekkosarjaan-jokerit-vihaa-liigaa-niin-paljon/",
+      "timestamp": 1797791183
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Tupla Joel Pohjanpalolta!",
+      "url": "https://www.suomifutis.com/2026/12/tupla-joel-pohjanpalolta/",
+      "timestamp": 1797791025
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Näkökulma: Liigan kapinalliset tekivät tarpeensa omaan pesään",
+      "url": "https://www.suomikiekko.com/2026/12/nakokulma-liigan-kapinalliset-tekivat-tarpeensa-omaan-pesaan/",
+      "timestamp": 1797790358
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Gary Neville uskoo yhden jättihankinnan muuttavan Manchester Unitedin – nosti esiin kaksi nimeä",
+      "url": "https://www.valioliiga.com/2026/12/20/gary-neville-uskoo-yhden-jattihankinnan-muuttavan-manchester-unitedin-nosti-esiin-kaksi-nimea/",
+      "timestamp": 1797789355
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Gary Neville Manchester Unitedin putoamisen mahdollisuudesta: ”En usko minuuttiakaan”",
+      "url": "https://www.valioliiga.com/2026/12/20/gary-neville-manchester-unitedin-putoamisen-mahdollisuudesta-en-usko-minuuttiakaan/",
+      "timestamp": 1797787330
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Uutispommi! Kuusi Liiga-seuraa kapinassa – perustavat uuden sarjan ensi syksyksi",
+      "url": "https://www.suomikiekko.com/2026/12/uutispommi-kuusi-liiga-seuraa-kapinassa-perustavat-uuden-sarjan-ensi-syksyksi/",
+      "timestamp": 1797785778
+    },
+    {
+      "site": "Huuhkajat",
+      "title": "Tilastot puhuvat puolestaan: Huuhkajien kaksikko loistaa Saksassa",
+      "url": "https://www.huuhkajat.com/2026/12/tilastot-puhuvat-puolestaan-huuhkajien-kaksikko-loistaa-saksassa/",
+      "timestamp": 1797785703
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Suomalaiskaksikko kovassa vireessä Saksassa – tilastot puhuvat puolestaan",
+      "url": "https://www.suomifutis.com/2026/12/suomalaiskaksikko-kovassa-vireessa-saksassa-tilastot-puhuvat-puolestaan/",
+      "timestamp": 1797785014
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liigalle uusi kilpailija? Nämä seurat perustamassa uutta sarjaa",
+      "url": "https://www.leijonat.com/2026/12/20/is-liigalle-uusi-kilpailija-nama-seurat-perustamassa-uutta-sarjaa/",
+      "timestamp": 1797784789
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Näkökulma: Kaksi asiaa jarruttaa Jokereiden nousua",
+      "url": "https://www.suomikiekko.com/2026/12/nakokulma-kaksi-asiaa-jarruttaa-jokereiden-nousua/",
+      "timestamp": 1797784295
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Onko tässä Chilen seuraava Valioliiga-tähti? – Crystal Palacen johto suli",
+      "url": "https://www.valioliiga.com/2026/12/20/onko-tassa-chilen-seuraava-valioliiga-tahti-crystal-palacen-johto-suli/",
+      "timestamp": 1797783842
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Tehokas Brighton jyräsi Ipswichin maanrakoon – Diego Gómez osui kahdesti",
+      "url": "https://www.valioliiga.com/2026/12/20/tehokas-brighton-jyrasi-ipswichin-maanrakoon-diego-gomez-osui-kahdesti/",
+      "timestamp": 1797782103
+    },
     {
       "site": "Bundesliiga",
       "title": "Lähde: Bayern München ei luovuta – Liverpoolin laitahyökkääjä yhä kiikarissa",
