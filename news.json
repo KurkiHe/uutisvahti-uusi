@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:00:04.848891+00:00",
+  "updated": "2026-12-20T10:43:19.837913+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,132 @@
     }
   },
   "articles": [
+    {
+      "site": "NHLSuomi",
+      "title": "Kasperi Kapanen avautui NHL-uransa synkimmästä hetkestä – ”Tämä seura pelasti urani”",
+      "url": "https://www.nhlsuomi.com/2026/12/20/kasperi-kapanen-avautui-nhl-uransa-synkimmasta-hetkesta-tama-seura-pelasti-urani/",
+      "timestamp": 1797761700
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Patrik Niklas-Salminen puhui Ylelle nelinpelin tulevaisuudesta – esitti huolestuttavan kysymyksen",
+      "url": "https://www.suomitennis.com/2026/12/20/patrik-niklas-salminen-puhui-ylelle-nelinpelin-tulevaisuudesta-esitti-huolestuttavan-kysymyksen/",
+      "timestamp": 1797761361
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Ville Kosken entinen valmentaja palaa La Ligaan",
+      "url": "https://www.laliiga.com/2026/12/20/ville-kosken-entinen-valmentaja-palaa-la-ligaan/",
+      "timestamp": 1797761315
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Jääkiekkomaailmaa kohtasi raskas suru-uutinen – Antti Niemi on poissa",
+      "url": "https://www.suomiurheilu.com/2026/12/jaakiekkomaailmaa-kohtasi-raskas-suru-uutinen-antti-niemi-on-poissa/",
+      "timestamp": 1797759701
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Matheus Cunha: Putoamistaisto huolestuttaa Manchester Unitedia",
+      "url": "https://www.valioliiga.com/2026/12/20/matheus-cunha-putoamistaisto-huolestuttaa-manchester-unitedia/",
+      "timestamp": 1797758536
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Suomalaisessa jääkiekossa suuri suru – Antti Niemi, 43, on kuollut",
+      "url": "https://www.suomikiekko.com/2026/12/suomalaisessa-jaakiekossa-suuri-suru-antti-niemi-43-on-kuollut/",
+      "timestamp": 1797755700
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Juventus-kapteeni ei suostunut vastaamaan Mikel Artetan puheluun: ”Tein virheen, koska…”",
+      "url": "https://www.valioliiga.com/2026/12/20/juventus-kapteeni-ei-suostunut-vastaamaan-mikel-artetan-puheluun-tein-virheen-koska/",
+      "timestamp": 1797755664
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Antti Niemi on kuollut – NHL-historiaa tehnyt suomalaisvahti oli vasta 43-vuotias",
+      "url": "https://www.nhlsuomi.com/2026/12/20/antti-niemi-on-kuollut-nhl-historiaa-tehnyt-suomalaisvahti-oli-vasta-43-vuotias/",
+      "timestamp": 1797755353
+    },
+    {
+      "site": "Leijonat",
+      "title": "Stanley Cup -voittaja Antti Niemi on kuollut",
+      "url": "https://www.leijonat.com/2026/12/20/stanley-cup-voittaja-antti-niemi-on-kuollut/",
+      "timestamp": 1797754864
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Steve McClaren palaa valmennustehtäviin Englannissa",
+      "url": "https://www.valioliiga.com/2026/12/20/steve-mcclaren-palaa-valmennustehtaviin-englannissa/",
+      "timestamp": 1797754826
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Nyt se on ohi! Juhamatti Aaltonen pelasi uransa viimeisen pelin – ”Mukava lopettaa näin”",
+      "url": "https://www.suomikiekko.com/2026/12/nyt-se-on-ohi-juhamatti-aaltonen-pelasi-uransa-viimeisen-pelin-mukava-lopettaa-nain/",
+      "timestamp": 1797753900
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid painostaa vastustajaa vaihtamaan kotikenttäänsä Copan ottelua varten",
+      "url": "https://www.laliiga.com/2026/12/20/real-madrid-painostaa-vastustajaa-vaihtamaan-kotikenttaansa-copan-ottelua-varten/",
+      "timestamp": 1797753489
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Kyle Dubas iski entisen seuransa apajille – viime kauden tehopuolustaja vaihtaa maisemaa",
+      "url": "https://www.nhlsuomi.com/2026/12/20/kyle-dubas-iski-entisen-seuransa-apajille-viime-kauden-tehopuolustaja-vaihtaa-maisemaa/",
+      "timestamp": 1797752100
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Simo Valakarin St. Johnstone iski lopussa kaksi tärkeää maalia – ”Rakastan pelaajiani”",
+      "url": "https://www.suomifutis.com/2026/12/simo-valakarin-st-johnstone-iski-lopussa-kaksi-tarkeaa-maalia-rakastan-pelaajiani/",
+      "timestamp": 1797751149
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Miika Takkula kertoi miksi José Riveiro jätti AIK:n",
+      "url": "https://www.suomifutis.com/2026/12/miika-takkula-kertoi-miksi-jose-riveiro-jatti-aikn/",
+      "timestamp": 1797749554
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Milloin Virgil van Dijk palaa pelikentille? Näin Andoni Iraola kommentoi",
+      "url": "https://www.valioliiga.com/2026/12/20/milloin-virgil-van-dijk-palaa-pelikentille-nain-andoni-iraola-kommentoi/",
+      "timestamp": 1797749013
+    },
+    {
+      "site": "Leijonat",
+      "title": "Mikko Rantanen loukkaantui NHL:ssä – nyt tuli ikäviä uutisia",
+      "url": "https://www.leijonat.com/2026/12/20/mikko-rantaselle-loukkaantui-nhlssa-nyt-tuli-ikavia-uutisia/",
+      "timestamp": 1797748102
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Mikko Rantanen loukkaantui – Miro Heiskanen nosti esiin Dallasin ison ongelman",
+      "url": "https://www.suomikiekko.com/2026/12/mikko-rantanen-loukkaantui-miro-heiskanen-nosti-esiin-dallasin-ison-ongelman/",
+      "timestamp": 1797747521
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Mikko Rantanen loukkaantui – Dallasissa varaudutaan jo pikaisiin muutoksiin",
+      "url": "https://www.nhlsuomi.com/2026/12/20/mikko-rantanen-loukkaantui-dallasissa-varaudutaan-jo-pikaisiin-muutoksiin/",
+      "timestamp": 1797746938
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Tuomareihin pettynyt Álvaro Arbeloa antoi palaa: ”Täällä on sanottava, että he ovat täydellisiä ja parhaita”",
+      "url": "https://www.valioliiga.com/2026/12/20/tuomareihin-pettynyt-alvaro-arbeloa-antoi-palaa-taalla-on-sanottava-etta-he-ovat-taydellisia-ja-parhaita/",
+      "timestamp": 1797744660
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Roberto De Zerbiltä suorat sanat tuomareista: ”Odotamme jälleen uutta tekosyytä”",
+      "url": "https://www.valioliiga.com/2026/12/20/roberto-de-zerbilta-suorat-sanat-tuomareista-odotamme-jalleen-uutta-tekosyyta/",
+      "timestamp": 1797743638
+    },
     {
       "site": "Valioliiga",
       "title": "Manchester Unitediin huhutusta hyökkääjästä paljastui tieto, joka ei jätä arvailuille sijaa",
