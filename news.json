@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:46:25.308285+00:00",
+  "updated": "2026-12-20T00:10:49.752780+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,18 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Manchester Unitediin huhutusta hyökkääjästä paljastui tieto, joka ei jätä arvailuille sijaa",
+      "url": "https://www.valioliiga.com/2026/12/20/manchester-unitediin-huhutusta-hyokkaajasta-paljastui-tieto-joka-ei-jata-arvailuille-sijaa/",
+      "timestamp": 1797718885
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelona murskasi Real Sociedadin, vaikka joutui pelaamaan lähes tunnin kymmenellä miehellä",
+      "url": "https://www.laliiga.com/2026/12/20/barcelona-murskasi-real-sociedadin-vaikka-joutui-pelaamaan-lahes-tunnin-kymmenella-miehella/",
+      "timestamp": 1797717981
+    },
     {
       "site": "SuomiFutis",
       "title": "Yllätys Skotlannissa – suomalaispuolustaja bongattiin tunnetun seuran katsomosta",
