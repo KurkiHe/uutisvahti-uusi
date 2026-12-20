@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:43:19.837913+00:00",
+  "updated": "2026-12-20T15:53:26.106589+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,114 @@
     }
   },
   "articles": [
+    {
+      "site": "Bundesliiga",
+      "title": "Lähde: Bayern München ei luovuta – Liverpoolin laitahyökkääjä yhä kiikarissa",
+      "url": "https://www.bundesliiga.com/2026/12/20/lahde-bayern-munchen-ei-luovuta-liverpoolin-laitahyokkaaja-yha-kiikarissa/",
+      "timestamp": 1797781587
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaiselta taitoluistelutähdeltä vakuuttava mestaruusnäytös",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaiselta-taitoluistelutahdelta-vakuuttava-mestaruusnaytos/",
+      "timestamp": 1797779668
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Neljä Valioliiga-seuraa kiinnostunut Ollie Watkinsista",
+      "url": "https://www.valioliiga.com/2026/12/20/nelja-valioliiga-seuraa-kiinnostunut-ollie-watkinsista/",
+      "timestamp": 1797779649
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Ornstein: Manchester Unitedin tammikuun siirtobudjetti ei välttämättä jää 50 miljoonaan puntaan",
+      "url": "https://www.valioliiga.com/2026/12/20/ornstein-manchester-unitedin-tammikuun-siirtobudjetti-ei-valttamatta-jaa-50-miljoonaan-puntaan/",
+      "timestamp": 1797778872
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Näin Chicago Blackhawks muisti menehtynyttä Antti Niemeä",
+      "url": "https://www.nhlsuomi.com/2026/12/20/nain-chicago-blackhawks-muisti-menehtynytta-antti-niemea/",
+      "timestamp": 1797777757
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Norjalaisilta järjetön ylivoima – Anton Kemppi parhaana haastajana",
+      "url": "https://www.suomiurheilu.com/2026/12/norjalaisilta-jarjeton-ylivoima-anton-kemppi-parhaana-haastajana/",
+      "timestamp": 1797777116
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venäläinen ampumahiihtomestari kuollut Venäjän hyökkäyssodassa",
+      "url": "https://www.suomiurheilu.com/2026/12/venalainen-ampumahiihtomestari-kuollut-venajan-hyokkayssodassa/",
+      "timestamp": 1797777000
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "HC Davos hermostui: kaksi hyökkääjää pihalle erikoisesta syystä – uusi seura etsinnässä",
+      "url": "https://www.suomikiekko.com/2026/12/hc-davos-hermostui-kaksi-hyokkaajaa-pihalle-erikoisesta-syysta-uusi-seura-etsinnassa/",
+      "timestamp": 1797775601
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliigasta tuttu nimi sai merkittävän pestin Norjasta",
+      "url": "https://www.valioliiga.com/2026/12/20/valioliigasta-tuttu-nimi-sai-merkittavan-pestin-norjasta/",
+      "timestamp": 1797774980
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ampumahiihdossa vakava tietomurto – myös suomalaisten tiedot vaarassa",
+      "url": "https://www.suomiurheilu.com/2026/12/ampumahiihdossa-vakava-tietomurto-myos-suomalaisten-tiedot-vaarassa/",
+      "timestamp": 1797773101
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Thomas Müller voitti MLS:n mestaruuden – latasi heti perään rajua tekstiä",
+      "url": "https://www.suomifutis.com/2026/12/thomas-muller-voitti-mlsn-mestaruuden-latasi-heti-peraan-rajua-tekstia/",
+      "timestamp": 1797772142
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Yllättävä käänne! Suomen EM-mitalisti jättää seuransa kesken kauden",
+      "url": "https://www.suomiurheilu.com/2026/12/yllattava-kaanne-suomen-em-mitalisti-jattaa-seuransa-kesken-kauden/",
+      "timestamp": 1797770728
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Nick Kyrgiosilta odottamaton veto – Grand Slam -paluu mutkistui",
+      "url": "https://www.suomitennis.com/2026/12/20/nick-kyrgiosilta-odottamaton-veto-grand-slam-paluu-mutkistui/",
+      "timestamp": 1797769918
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Tänään tv:ssä: Huippuvireinen Philadelphia kovassa paikassa – jaossa jättimäiset pisteet",
+      "url": "https://www.nhlsuomi.com/2026/12/20/tanaan-tvssa-huippuvireinen-philadelphia-kovassa-paikassa-jaossa-jattimaiset-pisteet/",
+      "timestamp": 1797768580
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Huuhkajien kaksikko loistaa Saksassa – tilastot puhuvat puolestaan",
+      "url": "https://www.bundesliiga.com/2026/12/20/huuhkajien-kaksikko-loistaa-saksassa-tilastot-puhuvat-puolestaan/",
+      "timestamp": 1797768389
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Näin jääkiekkomaailma reagoi Antti Niemen kuolemaan – ”Valtava menetys”",
+      "url": "https://www.suomikiekko.com/2026/12/nain-jaakiekkomaailma-reagoi-antti-niemen-kuolemaan-valtava-menetys/",
+      "timestamp": 1797767153
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Harri Heliövaara paljasti suunnitelmansa – edessä poikkeuksellinen ratkaisu",
+      "url": "https://www.suomitennis.com/2026/12/20/harri-heliovaara-paljasti-suunnitelmansa-edessa-poikkeuksellinen-ratkaisu/",
+      "timestamp": 1797765520
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Antony sai vakavat syytteet niskoilleen",
+      "url": "https://www.laliiga.com/2026/12/20/antony-sai-vakavat-syytteet-niskoilleen/",
+      "timestamp": 1797765428
+    },
     {
       "site": "NHLSuomi",
       "title": "Kasperi Kapanen avautui NHL-uransa synkimmästä hetkestä – ”Tämä seura pelasti urani”",
