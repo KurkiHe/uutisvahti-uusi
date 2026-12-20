@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:53:59.542778+00:00",
+  "updated": "2026-12-20T23:17:50.094041+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,36 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid päihitti Deportivo de A Coruñan – Kylian Mbappé osui kahdesti",
+      "url": "https://www.laliiga.com/2026/12/20/real-madrid-kaatoi-deportivo-de-a-corunan-kylian-mbappe-osui-kahdesti/",
+      "timestamp": 1797803775
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Mehiläiset keskeyttivät pääsarjapelin Afrikassa",
+      "url": "https://www.suomifutis.com/2026/12/mehilaiset-keskeyttivat-paasarjapelin-afrikassa/",
+      "timestamp": 1797803210
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Erling Haaland kääntyi pahimpien kilpailijoidensa puoleen",
+      "url": "https://www.valioliiga.com/2026/12/20/erling-haaland-kaantyi-pahimpien-kilpailijoidensa-puoleen/",
+      "timestamp": 1797800424
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mauricio Pochettinolle karu ennätys Manchester Unitedin peräsimessä",
+      "url": "https://www.valioliiga.com/2026/12/20/mauricio-pochettinolle-karu-ennatys-manchester-unitedin-perasimessa/",
+      "timestamp": 1797797294
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Virallista: Ipswich Town antoi potkut Gary O’Neilille",
+      "url": "https://www.valioliiga.com/2026/12/20/virallista-ipswich-town-antoi-potkut-gary-oneilille/",
+      "timestamp": 1797796737
+    },
     {
       "site": "LaLiiga",
       "title": "Ville Kosken Alavés kaatoi Elchen – joukkue lähestyy europaikkoja",
