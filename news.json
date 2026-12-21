@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:21:48.949717+00:00",
+  "updated": "2026-12-21T09:17:30.517209+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,126 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Roy Keane latasi suorat sanat Marcus Rashfordista",
+      "url": "https://www.valioliiga.com/2026/12/21/roy-keane-latasi-suorat-sanat-marcus-rashfordista-2/",
+      "timestamp": 1797844238
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: HIFK ja Jokerit saman maalihirmun perässä",
+      "url": "https://www.leijonat.com/2026/12/21/urheilucast-hifk-ja-jokerit-saman-maalihirmun-perassa/",
+      "timestamp": 1797843900
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Eduard Hallbergille ilouutinen – nousi palkintopallille viikko kisan jälkeen",
+      "url": "https://www.suomiurheilu.com/2026/12/eduard-hallbergille-ilouutinen-nousi-palkintopallille-viikko-kisan-jalkeen/",
+      "timestamp": 1797843815
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: HIFK ja Jokerit kilpailevat Liigan kuumimmasta maalitykistä",
+      "url": "https://www.suomikiekko.com/2026/12/urheilucast-hifk-ja-jokerit-kilpailevat-liigan-kuumimmasta-maalitykista/",
+      "timestamp": 1797842700
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "NBA-kauden toinen tuomio palkkakaton kierrosta – seuralle ja agentille kovat seuraukset",
+      "url": "https://www.suomikoris.com/2026/12/21/nba-kauden-toinen-tuomio-palkkakaton-kierrosta-seuralle-ja-agentille-kovat-seuraukset/",
+      "timestamp": 1797842534
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "MTV: Lasse Kukkoselta suorat sanat Liigan tilanteesta – ”Asiat eivät ole kauhean hyvin”",
+      "url": "https://www.suomikiekko.com/2026/12/mtv-lasse-kukkoselta-suorat-sanat-liigan-tilanteesta-asiat-eivat-ole-kauhean-hyvin/",
+      "timestamp": 1797841967
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Oona Kettusen kilpailu sai karun lopun – paljasti nyt, mitä tapahtui",
+      "url": "https://www.suomiurheilu.com/2026/12/oona-kettusen-kilpailu-sai-karun-lopun-paljasti-nyt-mita-tapahtui/",
+      "timestamp": 1797840926
+    },
+    {
+      "site": "Leijonat",
+      "title": "IL: Nyt puhuu Kalervo Kummola – mielipide on selvä",
+      "url": "https://www.leijonat.com/2026/12/21/il-nyt-puhuu-kalervo-kummola-mielipide-on-selva/",
+      "timestamp": 1797840900
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IL: Kalervo Kummola kertoi kantansa Liigan hajoamiseen",
+      "url": "https://www.suomikiekko.com/2026/12/il-kalervo-kummola-kertoi-kantansa-liigan-hajoamiseen/",
+      "timestamp": 1797840300
+    },
+    {
+      "site": "LaLiiga",
+      "title": "José Mourinho kertoi miksei Vinícius saa peliaikaa",
+      "url": "https://www.laliiga.com/2026/12/21/jose-mourinho-kertoi-miksei-vinicius-saa-peliaikaa/",
+      "timestamp": 1797840059
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Athletic: Ipswich etsii uutta päävalmentajaa – tässä ehdokkaat",
+      "url": "https://www.valioliiga.com/2026/12/21/athletic-ipswich-etsii-uutta-paavalmentajaa-tassa-ehdokkaat/",
+      "timestamp": 1797838171
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nyt puhuu Jääkiekkoliitto – Liiga-seurojen toiminnasta raju syytös: ”Tyrmistyttävä”",
+      "url": "https://www.leijonat.com/2026/12/21/nyt-puhuu-jaakiekkoliitto-liiga-seurojen-toiminnasta-raju-syytos-tyrmistyttava/",
+      "timestamp": 1797837837
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jääkiekkoliitolta nyt raju väite Liigan kulisseista – ”On käsittämätöntä”",
+      "url": "https://www.suomikiekko.com/2026/12/jaakiekkoliitolta-nyt-raju-vaite-liigan-kulisseista-on-kasittamatonta/",
+      "timestamp": 1797837395
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Kaksi hyökkääjää ilmoittivat poistuvansa KuPSista",
+      "url": "https://www.suomifutis.com/2026/12/kaksi-hyokkaajaa-ilmoittivat-poistuvansa-kupsista/",
+      "timestamp": 1797834883
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Toni Koskela jäämässä ilman huippupestiä? AIK teki tarjouksen ruotsalaisvalmentajalle",
+      "url": "https://www.suomifutis.com/2026/12/toni-koskela-jaamassa-ilman-huippupestia-aik-teki-tarjouksen-ruotsalaisvalmentajalle/",
+      "timestamp": 1797833879
+    },
+    {
+      "site": "Leijonat",
+      "title": "NHL-lupauksen visiitti Liiga-seurassa päättyi lyhyeen – sopimus purettu",
+      "url": "https://www.leijonat.com/2026/12/21/nhl-lupauksen-visiitti-liiga-seurassa-paattyi-lyhyeen-sopimus-purettu/",
+      "timestamp": 1797833185
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Ovi kävi – Liiga-seuran NHL-lupaus sai lähteä",
+      "url": "https://www.suomikiekko.com/2026/12/ovi-kavi-liiga-seuran-nhl-lupaus-sai-lahtea/",
+      "timestamp": 1797832924
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Bruno Fernandes: Man United ei putoa Valioliigasta",
+      "url": "https://www.valioliiga.com/2026/12/21/bruno-fernandes-man-united-ei-putoa-valioliigasta/",
+      "timestamp": 1797831216
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man United viimeisenä sarjataulukossa – Pochettino: ”Järkyttävä tilanne”",
+      "url": "https://www.valioliiga.com/2026/12/21/man-united-viimeisena-sarjataulukossa-pochettino-jarkyttava-tilanne/",
+      "timestamp": 1797830831
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Haastattelu: Jussi Niska kertoi siirrostaan Sveitsin pääsarjaan – ”Tämä oli paras vaihtoehto”",
+      "url": "https://www.suomifutis.com/2026/12/haastattelu-jussi-niska-kertoi-siirrostaan-sveitsin-paasarjaan/",
+      "timestamp": 1797829200
+    },
     {
       "site": "SuomiKoris",
       "title": "Lähde: Lähes kaikki hallitsevan NBA-mestarin pelaajat kaupan",
