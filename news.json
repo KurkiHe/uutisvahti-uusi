@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:17:50.094041+00:00",
+  "updated": "2026-12-21T02:21:48.949717+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,12 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKoris",
+      "title": "Lähde: Lähes kaikki hallitsevan NBA-mestarin pelaajat kaupan",
+      "url": "https://www.suomikoris.com/2026/12/21/lahde-lahes-kaikki-hallitsevan-nba-mestarin-pelaajat-kaupan/",
+      "timestamp": 1797809251
+    },
     {
       "site": "LaLiiga",
       "title": "Real Madrid päihitti Deportivo de A Coruñan – Kylian Mbappé osui kahdesti",
