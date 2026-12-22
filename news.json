@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:57:30.942866+00:00",
+  "updated": "2026-12-22T15:43:26.580234+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,240 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Sport: Liverpool kiinnostunut Barcelonan puolustajasta",
+      "url": "https://www.valioliiga.com/2026/12/22/sport-liverpool-kiinnostunut-barcelonan-puolustajasta/",
+      "timestamp": 1797953648
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NY Rangers löi taalat tiskiin – hylkiöhyökkääjälle jättisopimus",
+      "url": "https://www.nhlsuomi.com/2026/12/22/ny-rangers-loi-taalat-tiskiin-hylkiohyokkaajalle-jattisopimus/",
+      "timestamp": 1797953483
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Englantilaistähti Phil Foden lomaili Suomessa",
+      "url": "https://www.suomifutis.com/2026/12/phil-foden-lomaili-suomessa/",
+      "timestamp": 1797952777
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Patrik Laine mullisti koko NHL-seuran – näin Blake Wheeler muisteli Winnipeg-vuosia",
+      "url": "https://www.suomikiekko.com/2026/12/patrik-laine-mullisti-koko-nhl-seuran-nain-blake-wheeler-muisteli-winnipeg-vuosia/",
+      "timestamp": 1797952588
+    },
+    {
+      "site": "LaLiiga",
+      "title": "MD: Barcelonalle hyviä uutisia – luottopelaaja palaa lähiaikoina pelikentille",
+      "url": "https://www.laliiga.com/2026/12/22/md-barcelonalle-hyvia-uutisia-luottopelaaja-palaa-lahiaikoina-pelikentille/",
+      "timestamp": 1797951386
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Joe Hart: Man Cityn pelaajat eivät luota täysin Gianluigi Donnarummaan – ”Ei ole mukava tunne maalivahtina”",
+      "url": "https://www.valioliiga.com/2026/12/22/joe-hart-man-cityn-pelaajat-eivat-luota-taysin-gianluigi-donnarummaan-ei-ole-mukava-tunne-maalivahtina/",
+      "timestamp": 1797950489
+    },
+    {
+      "site": "Leijonat",
+      "title": "Petteri Sihvonen hämmästyi Nuorten Leijonien superlupauksesta – ”Yksi sadasta”",
+      "url": "https://www.leijonat.com/2026/12/22/petteri-sihvonen-hammastyi-nuorten-leijonien-superlupauksesta-yksi-sadasta/",
+      "timestamp": 1797950100
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomi lähettää kovan joukkueen Faluniin – mukana 12 hiihtäjää",
+      "url": "https://www.suomiurheilu.com/2026/12/suomi-lahettaa-kovan-joukkueen-faluniin-mukana-12-hiihtajaa/",
+      "timestamp": 1797949671
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "William Nylanderin ja päävalmentajan välirikko kärjistyi – Torontossa vaaditaan jo lähtöpasseja",
+      "url": "https://www.nhlsuomi.com/2026/12/22/william-nylanderin-ja-paavalmentajan-valirikko-karjistyi-torontossa-vaaditaan-jo-lahtopasseja/",
+      "timestamp": 1797947617
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Tottenham-hyökkääjä ei saanut haluamiaan tarjouksia Valioliigasta – lähtee Turkkiin",
+      "url": "https://www.valioliiga.com/2026/12/22/tottenham-hyokkaaja-ei-saanut-haluamiaan-tarjouksia-valioliigasta-lahtee-turkkiin/",
+      "timestamp": 1797945376
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Arsenal kiinnostunut tanskalaistähdestä – hintalappu sata miljoonaa euroa",
+      "url": "https://www.valioliiga.com/2026/12/22/arsenal-kiinnostunut-tanskalaistahdesta-hintalappu-sata-miljoonaa-euroa/",
+      "timestamp": 1797944495
+    },
+    {
+      "site": "Leijonat",
+      "title": "SaiPa rysäytti pöytään kolme jatkosopimusta – luottomies jatkaa",
+      "url": "https://www.leijonat.com/2026/12/22/saipa-rysaytti-poytaan-kolme-jatkosopimusta-luottomies-jatkaa/",
+      "timestamp": 1797943415
+    },
+    {
+      "site": "Leijonat",
+      "title": "JYPin mainos meni pieleen – somessa raivokas vastaanotto: ”Veditte koko sarjan vessanpöntöstä alas”",
+      "url": "https://www.leijonat.com/2026/12/22/jypin-mainos-meni-pieleen-somessa-raivokas-vastaanotto-veditte-koko-sarjan-vessanpontosta-alas/",
+      "timestamp": 1797943020
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "SaiPalta jouluyllätys – kolme jatkosopimusta julki!",
+      "url": "https://www.suomikiekko.com/2026/12/saipalta-jouluyllatys-kolme-jatkosopimusta-julki/",
+      "timestamp": 1797942988
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Urheilujohtaja ei halua myydä Man Unitedin kiinnostuksen herättänyttä hyökkääjää",
+      "url": "https://www.valioliiga.com/2026/12/22/urheilujohtaja-ei-halua-myyda-man-unitedin-kiinnostuksen-herattanytta-hyokkaajaa/",
+      "timestamp": 1797942781
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Borussia Dortmundin huippumaalivahti herättää kiinnostusta Euroopan suurseuroissa",
+      "url": "https://www.suomifutis.com/2026/12/borussia-dortmundin-huippumaalivahti-herattaa-kiinnostusta-euroopan-suurseuroissa/",
+      "timestamp": 1797942661
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Alisa Vainiolle komea rahapotti – ministeriö julkisti päätöksensä",
+      "url": "https://www.suomiurheilu.com/2026/12/alisa-vainiolle-komea-rahapotti-ministerio-julkisti-paatoksensa/",
+      "timestamp": 1797942049
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Jamie Carragher kertoi miksei Man Unitedin pitäisi myydä Bruno Fernandesia tammikuussa",
+      "url": "https://www.valioliiga.com/2026/12/22/jamie-carragher-kertoi-miksei-man-unitedin-pitaisi-myyda-bruno-fernandesia-tammikuussa/",
+      "timestamp": 1797940705
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Juho Markkanen: pätkäpesti huippuseuraan",
+      "url": "https://www.suomikiekko.com/2026/12/juho-markkanen-patkapesti-huippuseuraan/",
+      "timestamp": 1797940200
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "MTV: Harri Heliövaara rikkoi hiljaisuuden sokkierostaan – yksi asia jäi erityisesti harmittamaan",
+      "url": "https://www.suomitennis.com/2026/12/22/mtv-harri-heliovaara-rikkoi-hiljaisuuden-sokkierostaan-yksi-asia-jai-erityisesti-harmittamaan/",
+      "timestamp": 1797939857
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Lionel Messi: ”Kaipaan maajoukkueessa olemista”",
+      "url": "https://www.suomifutis.com/2026/12/lionel-messi-kaipaan-maajoukkueessa-pelaamista/",
+      "timestamp": 1797939668
+    },
+    {
+      "site": "Leijonat",
+      "title": "Vahvaa kautta pelaavalle Juho Markkaselle pikakomennus Sveitsin huippuseuraan",
+      "url": "https://www.leijonat.com/2026/12/22/vahvaa-kautta-pelaavalle-juho-markkaselle-pikakomennus-sveitsin-huippuseuraan/",
+      "timestamp": 1797939465
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Marcos Llorente: Tämä olisi maailmanmestaruuttakin erityisempi pokaali",
+      "url": "https://www.laliiga.com/2026/12/22/marcos-llorente-tama-olisi-maailmanmestaruuttakin-erityisempi-pokaali/",
+      "timestamp": 1797938202
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Ukko-Pekka Luukkonen löysi huippuvireen – isoja sanoja joukkueen sisältä",
+      "url": "https://www.nhlsuomi.com/2026/12/22/ukko-pekka-luukkonen-loysi-huippuvireen-isoja-sanoja-joukkueen-sisalta/",
+      "timestamp": 1797937689
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Entinen Real Madrid -pelaaja José Mourinhosta: ”Olemme todella kriittisiä, ajoittain jopa liian”",
+      "url": "https://www.laliiga.com/2026/12/22/entinen-real-madrid-pelaaja-jose-mourinhosta-olemme-todella-kriittisia-ajoittain-jopa-liian/",
+      "timestamp": 1797937068
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Patrice Evra: Bruno Fernandesin pitäisi lähteä Man Unitedista tammikuussa",
+      "url": "https://www.valioliiga.com/2026/12/22/patrice-evra-bruno-fernandesin-pitaisi-lahtea-man-unitedista-tammikuussa/",
+      "timestamp": 1797936851
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Kapinaseura-JYPiä tylytetään urakalla: ”Juurihan te veditte koko sarjan vessanpöntöstä alas”",
+      "url": "https://www.suomikiekko.com/2026/12/kapinaseura-jypia-tylytetaan-urakalla-juurihan-te-veditte-koko-sarjan-vessanpontosta-alas/",
+      "timestamp": 1797936639
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Eduard Hallberg häikäisi maailmalla – Saksasta upeaa hehkutusta",
+      "url": "https://www.suomiurheilu.com/2026/12/eduard-hallberg-haikaisi-maailmalla-saksasta-upeaa-hehkutusta/",
+      "timestamp": 1797935359
+    },
+    {
+      "site": "Leijonat",
+      "title": "Pelicansin toimitusjohtajalta äärimmäisen synkkä näkemys Liigan superkaudesta",
+      "url": "https://www.leijonat.com/2026/12/22/pelicansin-toimitusjohtajalta-aarimmaisen-synkka-nakemys-liigan-superkaudesta/",
+      "timestamp": 1797934200
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuorten Leijonien tähtikaksikon seurajoukkueessa kuohuu – toiminta keskeytetään",
+      "url": "https://www.leijonat.com/2026/12/22/nuorten-leijonien-tahtikaksikon-seurajoukkueessa-kuohuu-toiminta-keskeytetaan/",
+      "timestamp": 1797930533
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Wimbledonin historiallinen muutos askeleen lähempänä",
+      "url": "https://www.suomitennis.com/2026/12/22/wimbledonin-historiallinen-muutos-askeleen-lahempana/",
+      "timestamp": 1797929955
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Suomen NHL-lupausten joukkue keskellä vakavaa kohua – toiminta keskeytetään",
+      "url": "https://www.suomikiekko.com/2026/12/suomen-nhl-lupausten-joukkue-keskella-vakavaa-kohua-toiminta-keskeytetaan/",
+      "timestamp": 1797929895
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Tässä ovat Jalkapalloliigan ja Ykkösliigan ensi kauden erotuomarit ja avustavat erotuomarit",
+      "url": "https://www.suomifutis.com/2026/12/tassa-ovat-jalkapalloliigan-ja-ykkosliigan-ensi-kauden-erotuomarit-ja-avustavat-erotuomarit/",
+      "timestamp": 1797929741
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Pelicansin toimitusjohtaja tiukkana jakautuneille kiekkopomoille: ”Ehdotan kaikille seurajohtajille ulkomaanmatkoja”",
+      "url": "https://www.suomikiekko.com/2026/12/pelicansin-toimitusjohtajalta-tiukkana-jakautuneille-kiekkopomoille-ehdotan-kaikille-seurajohtajille-ulkomaanmatkoja/",
+      "timestamp": 1797929017
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen mäkiviikon joukkue julki – edessä historiallinen kiertue",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-makiviikon-joukkue-julki-edessa-historiallinen-kiertue/",
+      "timestamp": 1797928765
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen Tour de Ski -joukkue julki – mukana 13 hiihtäjää",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-tour-de-ski-joukkue-julki-mukana-13-hiihtajaa/",
+      "timestamp": 1797927732
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man City -tähti ajoi ylinopeutta eikä tehnyt yhteistyötä poliisin kanssa – tuomio tuli",
+      "url": "https://www.valioliiga.com/2026/12/22/man-city-tahti-ajoi-ylinopeutta-eika-tehnyt-yhteistyota-poliisin-kanssa-tuomio-tuli/",
+      "timestamp": 1797927676
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Kevin Durant: Massiivinen uutinen!",
+      "url": "https://www.suomikoris.com/2026/12/22/kevin-durant-massiivinen-uutinen/",
+      "timestamp": 1797926643
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester United on hyökkäyspäässä Valioliigan parhaimmistoa",
+      "url": "https://www.valioliiga.com/2026/12/22/manchester-united-on-hyokkayspaassa-valioliigan-parhaimmistoa/",
+      "timestamp": 1797926397
+    },
     {
       "site": "SuomiUrheilu",
       "title": "Nyt tuli karu tieto Iivo Niskasesta – Tour de Ski jää väliin",
