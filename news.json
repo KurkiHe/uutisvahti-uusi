@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:14:08.342782+00:00",
+  "updated": "2026-12-22T01:39:05.753240+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,60 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKoris",
+      "title": "Lähde: Kolme seuraa Kyrie Irvingin perässä",
+      "url": "https://www.suomikoris.com/2026/12/22/lahde-kolme-seuraa-kyrie-irvingin-perassa/",
+      "timestamp": 1797896702
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Aston Villa voitti komeasti Chelsean",
+      "url": "https://www.valioliiga.com/2026/12/22/aston-villa-voitti-komeasti-chelsean/",
+      "timestamp": 1797892388
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Amerikkalaistubettaja nosti KuPSin tikunnokkaan",
+      "url": "https://www.suomifutis.com/2026/12/amerikkalaistubettaja-nosti-kupsin-tikunnokkaan/",
+      "timestamp": 1797887322
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Detroit osui kultasuoneen? Yksikään NHL-seura ei varannut – nyt koko sarjan ykköstähti",
+      "url": "https://www.nhlsuomi.com/2026/12/21/detroit-osui-kultasuoneen-yksikaan-nhl-seura-ei-varannut-nyt-koko-sarjan-ykkostahti/",
+      "timestamp": 1797884100
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liigan kulisseissa kuohuu – kuuden seuran suunnitelmasta julki kovia yksityiskohtia",
+      "url": "https://www.suomikiekko.com/2026/12/liigan-kulisseissa-kuohuu-kuuden-seuran-suunnitelmasta-julki-kovia-yksityiskohtia/",
+      "timestamp": 1797883500
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Päätös tuli: Pikkuhuuhkajien ykkösvahti koki karun kohtalon Saksassa",
+      "url": "https://www.suomifutis.com/2026/12/paatos-tuli-pikkuhuuhkajien-ykkosvahti-koki-karun-kohtalon-saksassa/",
+      "timestamp": 1797883426
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liiga-seurojen kapina etenee – hurja lista suunnitelluista mullistuksista julki",
+      "url": "https://www.leijonat.com/2026/12/21/liiga-seurojen-kapina-etenee-hurja-lista-suunnitelluista-mullistuksista-julki/",
+      "timestamp": 1797881824
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Rafael Nadal tekee paluun Las Vegasiin – vastassa yksi maailman kuumimmista nimistä",
+      "url": "https://www.suomitennis.com/2026/12/21/rafael-nadal-tekee-paluun-las-vegasiin-vastassa-yksi-maailman-kuumimmista-nimista/",
+      "timestamp": 1797881221
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jokerit-hylkiö Maxime Fortier ilmiliekeissä – iski TPS:n kanveesiin",
+      "url": "https://www.suomikiekko.com/2026/12/jokerit-hylkio-maxime-fortier-ilmiliekeissa-iski-tpsn-kanveesiin/",
+      "timestamp": 1797880630
+    },
     {
       "site": "SuomiFutis",
       "title": "Uusi tieto: Pikkuhuuhkajien sankarihyökkääjä vaihtaa pysyvästi seuraa",
