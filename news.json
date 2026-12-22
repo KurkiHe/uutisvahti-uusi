@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:43:26.580234+00:00",
+  "updated": "2026-12-22T21:04:17.060607+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,132 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiFutis",
+      "title": "Erkka V. Lehtola vaihtaa alaa – ehdolla eduskuntavaaleissa",
+      "url": "https://www.suomifutis.com/2026/12/erkka-v-lehtola-vaihtaa-alaa-ehdolla-eduskuntavaaleissa/",
+      "timestamp": 1797970567
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Dallasille painajaismainen joululahja – Mikko Rantasesta ja Tyler Seguinista karu päivitys",
+      "url": "https://www.nhlsuomi.com/2026/12/22/dallasille-painajaismainen-joululahja-mikko-rantasesta-ja-tyler-seguinista-karu-paivitys/",
+      "timestamp": 1797969900
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Mikko Rantaselle karu joululahja – Dallasin päävalmentaja vahvisti pelätyn tiedon",
+      "url": "https://www.suomikiekko.com/2026/12/mikko-rantaselle-karu-joululahja-dallasin-paavalmentaja-vahvisti-pelatyn-tiedon/",
+      "timestamp": 1797969720
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Maradonan kuolema johti vankeustuomioihin – kuusi hoitotiimin jäsentä tuomittiin",
+      "url": "https://www.suomifutis.com/2026/12/maradonan-kuolema-johti-vankeustuomioihin-kuusi-hoitotiimin-jasenta-tuomittiin/",
+      "timestamp": 1797966808
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tapparan kulisseissa kuohuu – IS: Painava viesti Aleksander Barkovin ja miljardöörin toiminnasta",
+      "url": "https://www.leijonat.com/2026/12/22/tapparan-kulisseissa-kuohuu-is-seurapomolta-painava-viesti-aleksander-barkovin-ja-miljardoorin-toiminnasta/",
+      "timestamp": 1797965100
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liiga-seuran faneilta raju ulostulo – kapinaseurat boikottiin",
+      "url": "https://www.suomikiekko.com/2026/12/liiga-seuran-faneilta-kova-ulostulo-kapinaseurat-boikottiin/",
+      "timestamp": 1797963300
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Patrik Laineen NHL-urasta painavaa puhetta – Blake Wheeler muisteli yhteisiä Winnipeg-vuosia",
+      "url": "https://www.nhlsuomi.com/2026/12/22/patrik-laineesta-painavaa-puhetta-blake-wheeler-muisteli-maalitykin-vaikutusta/",
+      "timestamp": 1797963300
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Britannian tennismaajoukkueessa historiallinen muutos – tässä on uusi kapteeni",
+      "url": "https://www.suomitennis.com/2026/12/22/britannian-tennismaajoukkueessa-historiallinen-muutos-tassa-on-uusi-kapteeni/",
+      "timestamp": 1797962847
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Urheilujohtaja torjui Man Unitedin yhteydenoton – suuntaa Tottenhamiin",
+      "url": "https://www.valioliiga.com/2026/12/22/urheilujohtaja-torjui-man-unitedin-yhteydenoton-suuntaa-tottenhamiin/",
+      "timestamp": 1797962782
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Skandaali Korisliigassa? KTP-Basketin päävalmentajalta hurjia väitteitä muiden seurojen työlupa-asioista",
+      "url": "https://www.suomikoris.com/2026/12/22/skandaali-korisliigassa-ktp-basketin-paavalmentajalta-hurjia-vaitteita-muiden-seurojen-tyolupa-asioista/",
+      "timestamp": 1797962314
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Mikael Jantusen Real Madridin uskotaan jättävän Euroliigan – muutoksella yksi huono puoli",
+      "url": "https://www.suomikoris.com/2026/12/22/mikael-jantusen-real-madridin-uskotaan-jattavan-euroliigan-muutoksella-yksi-huono-puoli/",
+      "timestamp": 1797961929
+    },
+    {
+      "site": "Leijonat",
+      "title": "Lukko teki huippukiinnityksen",
+      "url": "https://www.leijonat.com/2026/12/22/lukko-teki-huippukiinnityksen/",
+      "timestamp": 1797961500
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Antti Raannan syrjäyttänyt Liiga-sensaatio palkittiin – Lukko julkisti kovan kiinnityksen",
+      "url": "https://www.suomikiekko.com/2026/12/antti-raannan-syrjayttanyt-maalivahtisensaatio-palkittiin-lukko-julkisti-kovan-kiinnityksen/",
+      "timestamp": 1797959700
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Alan Shearer latasi Man Unitedista: ”He putoavat”",
+      "url": "https://www.valioliiga.com/2026/12/22/alan-shearer-latasi-man-unitedista-he-putoavat/",
+      "timestamp": 1797958905
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Six Kings Slam sai kaksi kovaa vahvistusta",
+      "url": "https://www.suomitennis.com/2026/12/22/six-kings-slam-sai-kaksi-kovaa-vahvistusta/",
+      "timestamp": 1797958415
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "MTV: Harri Heliövaara avautui shokkierosta – näin kävi ystävyydelle",
+      "url": "https://www.suomiurheilu.com/2026/12/mtv-harri-heliovaara-avautui-shokkierosta-nain-kavi-ystavyydelle/",
+      "timestamp": 1797957447
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Espanjan entisen jalkapallopomon valitus hylättiin – tuomio lainvoimainen",
+      "url": "https://www.suomifutis.com/2026/12/espanjan-entisen-jalkapallopomon-valitus-hylattiin-tuomio-lainvoimainen/",
+      "timestamp": 1797956750
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Ilveksen tehomies: Jatkosopimus – ”Ansainnut paikkansa”",
+      "url": "https://www.suomikiekko.com/2026/12/ilveksen-tehomies-jatkosopimus-ansainnut-paikkansa/",
+      "timestamp": 1797956100
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Eduard Hallbergin menestys näkyy pankkitilillä – komeat tienestit",
+      "url": "https://www.suomiurheilu.com/2026/12/eduard-hallbergin-menestys-nakyy-pankkitililla-komeat-tienestit/",
+      "timestamp": 1797955440
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Oikeus hylkäsi Espanjan entisen jalkapallopomon valituksen",
+      "url": "https://www.laliiga.com/2026/12/22/oikeus-hylkasi-espanjan-entisen-jalkapallopomon-valituksen/",
+      "timestamp": 1797954943
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ilves kiinnitti tehohyökkääjänsä jatkosopimuksella – ”Helppo päätös”",
+      "url": "https://www.leijonat.com/2026/12/22/ilves-kiinnitti-tehohyokkaajansa-jatkosopimuksella-helppo-paatos/",
+      "timestamp": 1797954625
+    },
     {
       "site": "Valioliiga",
       "title": "Sport: Liverpool kiinnostunut Barcelonan puolustajasta",
