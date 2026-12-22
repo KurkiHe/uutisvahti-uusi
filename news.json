@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:39:05.753240+00:00",
+  "updated": "2026-12-22T07:57:30.942866+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,84 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiUrheilu",
+      "title": "Nyt tuli karu tieto Iivo Niskasesta – Tour de Ski jää väliin",
+      "url": "https://www.suomiurheilu.com/2026/12/nyt-tuli-karu-tieto-iivo-niskasesta-tour-de-ski-jaa-valiin/",
+      "timestamp": 1797925786
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Ollie Watkins vahvisti Unitedin kiinnostuksen ja murskasi fanien haaveet siirrosta",
+      "url": "https://www.valioliiga.com/2026/12/22/ollie-watkins-vahvisti-unitedin-kiinnostuksen-ja-murskasi-fanien-haaveet-siirrosta/",
+      "timestamp": 1797924663
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jukka Rautakorpi jyrähti vaasalaisyleisön protestista – sivalsi myös Sportia",
+      "url": "https://www.suomikiekko.com/2026/12/jukka-rautakorpi-jyrahti-vaasalaisyleison-protestista-sivalsi-myos-sportia/",
+      "timestamp": 1797923865
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Wayne Rooneylta karu arvio Man Unitedin siirtoikkunasta",
+      "url": "https://www.valioliiga.com/2026/12/22/wayne-rooneylta-karu-arvio-man-unitedin-siirtoikkunasta/",
+      "timestamp": 1797923681
+    },
+    {
+      "site": "Leijonat",
+      "title": "Vaasalaisyleisön tempaus sai Jukka Rautakorven ärähtämään – vaatii asiaan puuttumista",
+      "url": "https://www.leijonat.com/2026/12/22/vaasalaisyleison-tempaus-sai-jukka-rautakorven-arahtamaan-vaatii-asiaan-puuttumista/",
+      "timestamp": 1797923489
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Santos-kannattajille aikainen joululahja – Neymar jatkaa seurassa",
+      "url": "https://www.suomifutis.com/2026/12/santos-kannattajille-aikainen-joululahja-neymar-jatkaa-seurassa/",
+      "timestamp": 1797922938
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Loimaa Bisons tiedotti kahdesta vahvistuksesta – toinen jo tuttu mies Suomessa",
+      "url": "https://www.suomikoris.com/2026/12/22/loimaa-bisons-tiedotti-kahdesta-vahvistuksesta-toinen-jo-tuttu-mies-suomessa/",
+      "timestamp": 1797920682
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "NHL-supertähti passitettiin koirankoppiin – päävalmentajalta suorat sanat: ”Puheet saivat riittää”",
+      "url": "https://www.suomikiekko.com/2026/12/nhl-supertahti-passitettiin-koirankoppiin-paavalmentajalta-suorat-sanat-puheet-saivat-riittaa/",
+      "timestamp": 1797920354
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "William Nylander penkitettiin – Toronton luotsilta suoraa tekstiä",
+      "url": "https://www.nhlsuomi.com/2026/12/22/william-nylander-penkitettiin-toronton-luotsilta-suoraa-tekstia/",
+      "timestamp": 1797919884
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester Unitedin hyökkääjä halutaan takaisin Italiaan – yllättävä joukkue perässä",
+      "url": "https://www.valioliiga.com/2026/12/22/manchester-unitedin-hyokkaaja-halutaan-takaisin-italiaan-yllattava-joukkue-perassa/",
+      "timestamp": 1797919285
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Sveitsin pääsarjaan siirtynyt Jussi Niska kertoi millaista kiinnostusta herätti siirtomarkkinoilla",
+      "url": "https://www.suomifutis.com/2026/12/sveitsin-paasarjaan-siirtynyt-jussi-niska-kertoi-millaista-kiinnostusta-heratti-siirtomarkkinoilla/",
+      "timestamp": 1797919200
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Emma Tainio näytti, mitä kulisseissa tapahtuu – maisema vaihtuu pian",
+      "url": "https://www.suomiurheilu.com/2026/12/emma-tainio-naytti-mita-kulisseissa-tapahtuu-maisema-vaihtuu-pian/",
+      "timestamp": 1797918487
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Xabi Alonso kommentoi Chelsean tappiota: ”Yritimme kaikkia mahdollisia keinoja”",
+      "url": "https://www.valioliiga.com/2026/12/22/xabi-alonso-kommentoi-chelsean-tappiota-yritimme-kaikkia-mahdollisia-keinoja/",
+      "timestamp": 1797917810
+    },
     {
       "site": "SuomiKoris",
       "title": "Lähde: Kolme seuraa Kyrie Irvingin perässä",
