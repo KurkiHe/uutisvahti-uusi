@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:20:34.322901+00:00",
+  "updated": "2026-12-23T07:25:00.070431+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,48 @@
     }
   },
   "articles": [
+    {
+      "site": "LaLiiga",
+      "title": "Paljastus kulisseista: Barcelonan isopalkkaiset tähdet tekivät tyylikkään eleen ennen joulua",
+      "url": "https://www.laliiga.com/2026/12/23/paljastus-kulisseista-barcelonan-isopalkkaiset-tahdet-tekivat-tyylikkaan-eleen-ennen-joulua/",
+      "timestamp": 1798009128
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuorille Leijonille voitto MM-kenraalista – Sveitsi nurin pitkän kaavan kautta",
+      "url": "https://www.leijonat.com/2026/12/23/nuorille-leijonille-voitto-mm-kenraalista-sveitsi-nurin-pitkan-kaavan-kautta/",
+      "timestamp": 1798008979
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man Unitedin fanit aikovat tehdä uuden protestin seuraavassa ottelussa",
+      "url": "https://www.valioliiga.com/2026/12/23/man-unitedin-fanit-aikovat-tehda-uuden-protestin-seuraavassa-ottelussa/",
+      "timestamp": 1798007508
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Ensin Mikko Rantanen – nyt Dallas koki jälleen karmean takaiskun",
+      "url": "https://www.suomikiekko.com/2026/12/ensin-mikko-rantanen-nyt-dallas-koki-jalleen-karmean-takaiskun/",
+      "timestamp": 1798007040
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Dallasin loukkaantumissuma pahenee – jälleen yksi supertähti sivuun",
+      "url": "https://www.nhlsuomi.com/2026/12/23/dallasin-loukkaantumissuma-pahenee-jalleen-yksi-supertahti-sivuun/",
+      "timestamp": 1798006631
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Marca: Barcelona-puolustajan sopimus puretaan kauden päätteeksi?",
+      "url": "https://www.laliiga.com/2026/12/23/marca-barcelona-puolustajan-sopimus-puretaan-kauden-paatteeksi/",
+      "timestamp": 1798005545
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Haastattelu: Casper Terho kertoi mielipiteensä haastavasta tilanteestaan",
+      "url": "https://www.suomifutis.com/2026/12/haastattelu-casper-terho-kertoi-mielipiteensa-haastavasta-tilanteestaan/",
+      "timestamp": 1798002000
+    },
     {
       "site": "Valioliiga",
       "title": "Romano: Nico O’Reilly solmii uuden sopimuksen Manchester Cityn kanssa",
