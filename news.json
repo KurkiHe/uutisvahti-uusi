@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:06:36.490336+00:00",
+  "updated": "2026-12-23T20:38:41.198549+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,120 @@
     }
   },
   "articles": [
+    {
+      "site": "NHLSuomi",
+      "title": "Jättikaappaus muhii! NHL-tähtisikermä Erik Karlssonin perässä",
+      "url": "https://www.nhlsuomi.com/2026/12/23/jattikaappaus-muhii-nhl-tahtisikerma-erik-karlssonin-perassa/",
+      "timestamp": 1798056300
+    },
+    {
+      "site": "Leijonat",
+      "title": "Pikkuleijonien MM-mitalistin sopimus purettu – lähtöpassit Liiga-seurasta",
+      "url": "https://www.leijonat.com/2026/12/23/pikkuleijonien-mm-mitalistin-sopimus-purettu-lahtopassit-liiga-seurasta/",
+      "timestamp": 1798053600
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jukureissa ovet käyvät – jälleen yksi NHL-varaus sai lähteä",
+      "url": "https://www.suomikiekko.com/2026/12/jukureissa-ovet-kayvat-jalleen-yksi-nhl-varaus-sai-lahtea/",
+      "timestamp": 1798053083
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Huuhkajista tuttu Stuart Baxter, 73, poistuu Ruotsista: ”Kyse ei ole rahasta”",
+      "url": "https://www.suomifutis.com/2026/12/huuhkajista-tuttu-stuart-baxter-73-poistuu-ruotsista-kyse-ei-ole-rahasta/",
+      "timestamp": 1798051500
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Eduard Hallbergille karu pettymys Italiassa – kaikki meni pieleen",
+      "url": "https://www.suomiurheilu.com/2026/12/eduard-hallbergille-karu-pettymys-italiassa-kaikki-meni-pieleen/",
+      "timestamp": 1798051075
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuorten Leijonien MM-joukkueessa yllättävä käänne – NHL-lupaus hälytetty apuun",
+      "url": "https://www.leijonat.com/2026/12/23/nuorten-leijonien-mm-joukkueessa-yllattava-kaanne-nhl-lupaus-halytetty-apuun/",
+      "timestamp": 1798047600
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: Santeri Väänäsen valmentaja vaihtuu",
+      "url": "https://www.suomifutis.com/2026/12/virallista-santeri-vaanasen-valmentaja-vaihtuu/",
+      "timestamp": 1798047000
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Jack Draper hakee uutta alkua – Australian avoimissa edessä harvinainen tilanne",
+      "url": "https://www.suomitennis.com/2026/12/23/jack-draper-hakee-uutta-alkua-australian-avoimissa-edessa-harvinainen-tilanne/",
+      "timestamp": 1798045940
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Maalivahti uskoo jättävänsä Barcelonan ensi kesänä",
+      "url": "https://www.laliiga.com/2026/12/23/maalivahti-uskoo-jattavansa-barcelonan-ensi-kesana/",
+      "timestamp": 1798044540
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lähde: Sunderland kiinnostunut Man Unitedin laitahyökkääjästä",
+      "url": "https://www.valioliiga.com/2026/12/23/lahde-sunderland-kiinnostunut-man-unitedin-laitahyokkaajasta/",
+      "timestamp": 1798043400
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jättikäänne Liiga–kriisissä – kapinakuusikko teki aloitteen",
+      "url": "https://www.suomikiekko.com/2026/12/jattikaanne-liiga-kriisissa-kapinakuusikko-teki-aloitteen/",
+      "timestamp": 1798042800
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Lähde: Viljami Sinisalo herättää kiinnostusta siirtomarkkinoilla",
+      "url": "https://www.suomifutis.com/2026/12/lahde-viljami-sinisalo-herattaa-kiinnostusta-siirtomarkkinoilla/",
+      "timestamp": 1798042752
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL-seura purki miljoonasopimuksen – veteraanipuolustaja palaamassa kotimaahansa",
+      "url": "https://www.nhlsuomi.com/2026/12/23/nhl-seura-purki-miljoonasopimuksen-veteraanipuolustaja-palaamassa-kotimaahansa/",
+      "timestamp": 1798042207
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ministeriö jakoi urheilijoille tuhansien eurojen apurahoja – katso koko lista",
+      "url": "https://www.suomiurheilu.com/2026/12/ministerio-jakoi-urheilijoille-tuhansien-eurojen-apurahoja-katso-koko-lista/",
+      "timestamp": 1798041960
+    },
+    {
+      "site": "Valioliiga",
+      "title": "”Ei ole harjoitellut tällä viikolla” – Liverpool-kapteenin pelikunto herättää kysymyksiä",
+      "url": "https://www.valioliiga.com/2026/12/23/ei-ole-harjoitellut-talla-viikolla-liverpool-kapteenin-pelikunto-herattaa-kysymyksia/",
+      "timestamp": 1798041501
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Liverpoolilta karu paljastus tähtihyökkääjästä",
+      "url": "https://www.valioliiga.com/2026/12/23/liverpoolilta-karu-paljastus-tahtihyokkaajasta/",
+      "timestamp": 1798040794
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Salon Vilpas jatkoon Mestarien liigassa – pysäyttävä ero seuraavan vastuksen budjettiin",
+      "url": "https://www.suomikoris.com/2026/12/23/salon-vilpas-jatkoon-mestarien-liigassa-pysayttava-ero-seuraavan-vastuksen-budjettiin/",
+      "timestamp": 1798040738
+    },
+    {
+      "site": "Leijonat",
+      "title": "Mysteeri Nuorten Leijonien superlupauksen ympärillä – Ruotsissakin ihmetellään",
+      "url": "https://www.leijonat.com/2026/12/23/mysteeri-nuorten-leijonien-superlupauksen-ymparilla-ruotsissakin-ihmetellaan/",
+      "timestamp": 1798040429
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Turkin suurseura kiinnostunut Liverpool-pelaajasta",
+      "url": "https://www.valioliiga.com/2026/12/23/turkin-suurseura-kiinnostunut-liverpool-pelaajasta/",
+      "timestamp": 1798038672
+    },
     {
       "site": "Valioliiga",
       "title": "Englannin maajoukkuekonkari vaihtamassa joukkuetta? Valioliigaseura perässä",
@@ -131,7 +245,7 @@
     },
     {
       "site": "SuomiKiekko",
-      "title": "Pelicansin maalivahtiosastolla tapahtuu – nuori lupaus siirtyy ulkomaille",
+      "title": "Pelicans-vahti vaihtaa maisemaa – matka jatkuu ulkomaille!",
       "url": "https://www.suomikiekko.com/2026/12/pelicansin-maalivahtiosastolla-tapahtuu-nuori-lupaus-siirtyy-ulkomaille/",
       "timestamp": 1798031700
     },
