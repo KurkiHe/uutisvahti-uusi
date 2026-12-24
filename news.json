@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:28:32.348661+00:00",
+  "updated": "2026-12-24T20:11:07.294039+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,18 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Pelaajalta paljastus: Manchester Unitedin uusien valmentajien toimintatavat olivat alkuun järkytys",
+      "url": "https://www.valioliiga.com/2026/12/24/pelaajalta-paljastus-manchester-unitedin-uusien-valmentajien-toimintatavat-olivat-alkuun-jarkytys/",
+      "timestamp": 1798135140
+    },
+    {
+      "site": "Leijonat",
+      "title": "Pelicans naarasi puolustajavahvistuksen: ”Nuori ja potentiaalinen”",
+      "url": "https://www.leijonat.com/2026/12/24/pelicans-naarasi-puolustajavahvistuksen-nuori-ja-potentiaalinen/",
+      "timestamp": 1798122921
+    },
     {
       "site": "Valioliiga",
       "title": "Liverpoolin 18-vuotias superlupaus: siirto ulkomaille?",
