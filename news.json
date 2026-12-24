@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:50:43.909125+00:00",
+  "updated": "2026-12-24T14:28:32.348661+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,162 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Liverpoolin 18-vuotias superlupaus: siirto ulkomaille?",
+      "url": "https://www.valioliiga.com/2026/12/24/liverpoolin-18-vuotias-superlupaus-siirto-ulkomaille/",
+      "timestamp": 1798122480
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Crystal Palacelle valtava takaisku – paras maalintekijä loukkaantui",
+      "url": "https://www.valioliiga.com/2026/12/24/crystal-palacelle-valtava-takaisku-paras-maalintekija-loukkaantui/",
+      "timestamp": 1798119709
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Lindsey Vonn ei luovuta – suunnitteilla jälleen hurja paluu",
+      "url": "https://www.suomiurheilu.com/2026/12/lindsey-vonn-ei-luovuta-suunnitteilla-jalleen-hurja-paluu/",
+      "timestamp": 1798119180
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Virallista: Hyökkääjä poistuu Tottenhamista",
+      "url": "https://www.valioliiga.com/2026/12/24/virallista-hyokkaaja-poistuu-tottenhamista/",
+      "timestamp": 1798118991
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Liverpool vahvistamassa urheilujohtoaan",
+      "url": "https://www.valioliiga.com/2026/12/24/liverpool-vahvistamassa-urheilujohtoaan/",
+      "timestamp": 1798116120
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Joutuuko Pelicans turvautumaan tyhjennysmyynteihin? Näin seurasta vastataan",
+      "url": "https://www.suomikiekko.com/2026/12/joutuuko-pelicans-turvautumaan-tyhjennysmyynteihin-nain-seurasta-vastataan/",
+      "timestamp": 1798114526
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Tennispelaajat antoivat tuomionsa – nämä turnaukset nousivat parhaiksi",
+      "url": "https://www.suomitennis.com/2026/12/24/tennispelaajat-antoivat-tuomionsa-nama-turnaukset-nousivat-parhaiksi/",
+      "timestamp": 1798114500
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen olympiahistorian suurimmat yllätysmitalit – muistatko nämä unohtumattomat hetket?",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-olympiahistorian-suurimmat-yllatysmitalit-muistatko-nama-unohtumattomat-hetket/",
+      "timestamp": 1798114200
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Sky: Arsenalilla mielessä todellinen megakaappaus",
+      "url": "https://www.valioliiga.com/2026/12/24/sky-arsenalilla-mielessa-todellinen-megakaappaus/",
+      "timestamp": 1798113842
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Seksuaalirikollinen vieraili NHL-seuran pukukopissa – ruotsalaistähti: ”Meitä hävettää”",
+      "url": "https://www.nhlsuomi.com/2026/12/24/seksuaalirikollinen-vieraili-nhl-seuran-pukukopissa-ruotsalaistahti-meita-havettaa/",
+      "timestamp": 1798113368
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Bild: Otto Ruoppi saattaa jättää Mainzin tammikuussa",
+      "url": "https://www.suomifutis.com/2026/12/bild-otto-ruoppi-saattaa-jattaa-mainzin-tammikuussa/",
+      "timestamp": 1798111716
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Boxing Dayn aikataulut talteen! Näin Valioliigassa pelataan tulevina päivinä",
+      "url": "https://www.valioliiga.com/2026/12/24/boxing-dayn-aikataulut-talteen-nain-valioliigassa-pelataan-tulevina-paivina/",
+      "timestamp": 1798110900
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Mikael Jantusen ja Olivier Nkamhouan arvioidaan tienaavan jättisummia Espanjassa",
+      "url": "https://www.suomikoris.com/2026/12/24/mikael-jantusen-ja-olivier-nkamhouan-arvioidaan-tienaavan-jattisummia-espanjassa/",
+      "timestamp": 1798110840
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Norjalaismedia: Noah Pallas palaamassa Suomeen",
+      "url": "https://www.suomifutis.com/2026/12/norjalaismedia-noah-pallas-palaamassa-suomeen/",
+      "timestamp": 1798109745
+    },
+    {
+      "site": "Leijonat",
+      "title": "Leijonat-hyökkääjän ura jatkuu! Ollut yli vuoden pelaamatta",
+      "url": "https://www.leijonat.com/2026/12/24/leijonat-hyokkaajan-ura-jatkuu-ollut-yli-vuoden-pelaamatta/",
+      "timestamp": 1798108882
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "NHL-hyökkääjä Otto Koivula siirtyy uuteen seuraan",
+      "url": "https://www.suomikiekko.com/2026/12/nhl-hyokkaaja-otto-koivula-siirtyy-uuteen-seuraan/",
+      "timestamp": 1798108069
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Nämä Suomen ennätykset ovat kestäneet vuosikymmeniä – listalla todellisia legendoja",
+      "url": "https://www.suomiurheilu.com/2026/12/nama-suomen-ennatykset-ovat-kestaneet-vuosikymmenia-listalla-todellisia-legendoja/",
+      "timestamp": 1798106520
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelona viettää joulua La Ligan piikkipaikalla – hurja syyskausi numeroina",
+      "url": "https://www.laliiga.com/2026/12/24/barcelona-viettaa-joulua-la-ligan-piikkipaikalla-hurja-syyskausi-numeroina/",
+      "timestamp": 1798105627
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Cristiano Ronaldolle uusi pokaali – maaginen rajapyykki lähestyy",
+      "url": "https://www.suomifutis.com/2026/12/cristiano-ronaldolle-uusi-pokaali-maaginen-rajapyykki-lahestyy/",
+      "timestamp": 1798100119
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Hiihtomaailman tähtipariskunta avasi suhdettaan – yksi asia helpottaa arkea",
+      "url": "https://www.suomiurheilu.com/2026/12/hiihtomaailman-tahtipariskunta-avasi-suhdettaan-yksi-asia-helpottaa-arkea/",
+      "timestamp": 1798098840
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Bayern München viettää joulua neljäntenä – nyt jos koskaan on haastajien sauma iskeä",
+      "url": "https://www.bundesliiga.com/2026/12/24/bayern-munchen-viettaa-joulua-neljantena-nyt-jos-koskaan-on-haastajien-sauma-iskea/",
+      "timestamp": 1798098740
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man United on syöksykierteessä – seuralegendalta yllättävä ehdotus",
+      "url": "https://www.valioliiga.com/2026/12/24/man-united-on-syoksykierteessa-seuralegenda-ehdottaa-yllattavaa-pelastajaa/",
+      "timestamp": 1798098522
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid onnitteli Cristiano Ronaldoa",
+      "url": "https://www.laliiga.com/2026/12/24/real-madrid-onnitteli-cristiano-ronaldoa/",
+      "timestamp": 1798097941
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Man United on jouluna sarjataulukon viimeisenä – siitä se saa syyttää vain itseään",
+      "url": "https://www.valioliiga.com/2026/12/24/man-united-on-jouluna-sarjataulukon-viimeisena-siita-se-saa-syyttaa-vain-itseaan/",
+      "timestamp": 1798096080
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Marca: Serie A:n tähtivahti Real Madridin kiikarissa",
+      "url": "https://www.laliiga.com/2026/12/24/marca-serie-an-tahtivahti-real-madridin-kiikarissa/",
+      "timestamp": 1798095925
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venäjän ampumahiihtäjille kylmä suihku – CAS teki lopullisen päätöksen",
+      "url": "https://www.suomiurheilu.com/2026/12/venajan-ampumahiihtajille-kylma-suihku-cas-teki-lopullisen-paatoksen/",
+      "timestamp": 1798095224
+    },
     {
       "site": "SuomiTennis",
       "title": "Emil Ruusuvuori avautui vaikeasta kuntoutuksestaan – yksi asia turhauttaa",
