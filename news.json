@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:49:22.904658+00:00",
+  "updated": "2026-12-24T06:50:43.909125+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,30 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiTennis",
+      "title": "Emil Ruusuvuori avautui vaikeasta kuntoutuksestaan – yksi asia turhauttaa",
+      "url": "https://www.suomitennis.com/2026/12/24/emil-ruusuvuori-avautui-vaikeasta-kuntoutuksestaan-yksi-asia-turhauttaa/",
+      "timestamp": 1798094100
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Valioliigan superlupaus yhdistetty Bayern Müncheniin – nyt puhuu valmentaja",
+      "url": "https://www.bundesliiga.com/2026/12/24/valioliigan-superlupaus-yhdistetty-bayern-muncheniin-nyt-puhuu-valmentaja/",
+      "timestamp": 1798093050
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Casper Terho jäämässä Sparta Rotterdamiin: ”Tämä on sellainen mesta, missä haluan olla”",
+      "url": "https://www.suomifutis.com/2026/12/casper-terho-jaamassa-sparta-rotterdamiin-tama-on-sellainen-mesta-missa-haluan-olla/",
+      "timestamp": 1798092000
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Uusi jääkiekkoliiga herättää tunteita – suomalaisseura kieltäytyi hulvattomalla ilmoituksella",
+      "url": "https://www.suomiurheilu.com/2026/12/uusi-jaakiekkoliiga-herattaa-tunteita-suomalaisseura-kieltaytyi-hulvattomalla-ilmoituksella/",
+      "timestamp": 1798089954
+    },
     {
       "site": "NHLSuomi",
       "title": "Jättikaappaus muhii! NHL-tähtisikermä Erik Karlssonin perässä",
