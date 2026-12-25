@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:30:29.679006+00:00",
+  "updated": "2026-12-25T14:13:38.608603+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,144 @@
     }
   },
   "articles": [
+    {
+      "site": "NHLSuomi",
+      "title": "Kevin Lankinen sai ikimuistoisen joululahjan – ”Nukuin niiden kanssa varmaan kaksi viikkoa”",
+      "url": "https://www.nhlsuomi.com/2026/12/25/kevin-lankinen-sai-ikimuistoisen-joululahjan-nukuin-niiden-kanssa-varmaan-kaksi-viikkoa/",
+      "timestamp": 1798206300
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuoret Leijonat lytättiin NHL:ssä – kolmelta asiantuntijalta tyly arvio",
+      "url": "https://www.leijonat.com/2026/12/25/nuoret-leijonat-lytattiin-nhlssa-kolmelta-asiantuntijalta-tyly-arvio/",
+      "timestamp": 1798205700
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Leijonat-tähti Sakari Manninen teki päätöksensä – ensi kauden seura selvillä",
+      "url": "https://www.suomikiekko.com/2026/12/leijonat-tahti-sakari-manninen-teki-paatoksensa-ensi-kauden-seura-selvilla/",
+      "timestamp": 1798204500
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen kultaleijonalle iso uutinen – hurjat tehot puhuvat puolestaan",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-kultaleijonalle-iso-uutinen-hurjat-tehot-puhuvat-puolestaan/",
+      "timestamp": 1798204279
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Harvey Elliott haluaa purkaa lainasopimuksensa – jäänyt täysin olemattomalle vastuulle Espanjassa",
+      "url": "https://www.valioliiga.com/2026/12/25/harvey-elliott-haluaa-purkaa-lainasopimuksensa-jaanyt-taysin-olemattomalle-vastuulle-espanjassa/",
+      "timestamp": 1798200900
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Steven Stamkosilta komea tasonnosto – tällaista ei ole nähty vuosiin",
+      "url": "https://www.nhlsuomi.com/2026/12/25/steven-stamkosilta-komea-tasonnosto-tallaista-ei-ole-nahty-vuosiin/",
+      "timestamp": 1798200900
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Aston Villa tiputti ison uutisen – komea joululahja kannattajille",
+      "url": "https://www.valioliiga.com/2026/12/25/aston-villa-tiputti-ison-uutisen-komea-joululahja-kannattajille/",
+      "timestamp": 1798197593
+    },
+    {
+      "site": "Leijonat",
+      "title": "Lähde: Ilves vahvistuu suurseuran pitkäaikaisella kapteenilla Spengler Cupin ajaksi",
+      "url": "https://www.leijonat.com/2026/12/25/lahde-ilves-vahvistuu-suurseuran-pitkaaikaisella-kapteenilla-spengler-cupin-ajaksi/",
+      "timestamp": 1798197208
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lähde: Ilvekselle kovan luokan vahvistus Spengler Cupiin – suurseuran legenda liittyy mukaan",
+      "url": "https://www.suomikiekko.com/2026/12/lahde-ilvekselle-kovan-luokan-vahvistus-spengler-cupiin-suurseuran-legenda-liittyy-mukaan/",
+      "timestamp": 1798196879
+    },
+    {
+      "site": "Valioliiga",
+      "title": "GdS: AS Roma kiinnostunut kahdesta Man Unitedin pelaajasta",
+      "url": "https://www.valioliiga.com/2026/12/25/gds-as-roma-kiinnostunut-kahdesta-man-unitedin-pelaajasta/",
+      "timestamp": 1798196400
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Quincy Promesille pitkä vankeustuomio",
+      "url": "https://www.suomifutis.com/2026/12/quincy-promesille-pitka-vankeustuomio/",
+      "timestamp": 1798194681
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Enzo Maresca: Näin Man City pystyy taistelemaan mestaruudesta",
+      "url": "https://www.valioliiga.com/2026/12/25/enzo-maresca-nain-man-city-pystyy-taistelemaan-mestaruudesta/",
+      "timestamp": 1798194176
+    },
+    {
+      "site": "Leijonat",
+      "title": "Yle: Niko Hoviselta rohkea arvio Nuorten Leijonien mahdollisuuksista – yksi iso kysymysmerkki",
+      "url": "https://www.leijonat.com/2026/12/25/yle-niko-hoviselta-rohkea-arvio-nuorten-leijonien-mahdollisuuksista-yksi-iso-kysymysmerkki/",
+      "timestamp": 1798193082
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Yle: Niko Hoviselta kova arvio Nuorista Leijonista",
+      "url": "https://www.suomikiekko.com/2026/12/yle-niko-hoviselta-kova-arvio-nuorista-leijonista/",
+      "timestamp": 1798192543
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Jasmin Kähärä paljastaa, mikä Suomen hiihtomaajoukkueessa muuttui",
+      "url": "https://www.suomiurheilu.com/2026/12/jasmin-kahara-paljastaa-mika-suomen-hiihtomaajoukkueessa-muuttui/",
+      "timestamp": 1798191900
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Toimittaja latasi kovan ennustuksen: ”Michael Olise siirtyy Real Madridiin”",
+      "url": "https://www.laliiga.com/2026/12/25/toimittaja-latasi-kovan-ennustuksen-michael-olise-siirtyy-real-madridiin/",
+      "timestamp": 1798191789
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Jack Draperin paluusuunnitelmiin yllättävä käänne",
+      "url": "https://www.suomitennis.com/2026/12/25/jack-draperin-paluusuunnitelmiin-yllattava-kaanne/",
+      "timestamp": 1798190777
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Tiger Woodsin paluu sai yllättävän käänteen – miljoonat ratkaisivat",
+      "url": "https://www.suomiurheilu.com/2026/12/tiger-woodsin-paluu-sai-yllattavan-kaanteen-miljoonat-ratkaisivat/",
+      "timestamp": 1798187880
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Onko Valioliigan mestari jo selvillä? – Arsenalin pitäisi sulaa lähes historiallisesti",
+      "url": "https://www.valioliiga.com/2026/12/25/onko-valioliigan-mestari-jo-selvilla-arsenalin-pitaisi-sulaa-lahes-historiallisesti/",
+      "timestamp": 1798185600
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Tour de Skin palkintorahat nousivat rajusti – katso hurjat summat",
+      "url": "https://www.suomiurheilu.com/2026/12/tour-de-skin-palkintorahat-nousivat-rajusti-katso-hurjat-summat/",
+      "timestamp": 1798184262
+    },
+    {
+      "site": "Leijonat",
+      "title": "NHL-seura teki ratkaisunsa – suomalaispelaajan sopimus purkuun",
+      "url": "https://www.leijonat.com/2026/12/25/nhl-seura-teki-ratkaisunsa-suomalaispelaajan-sopimus-purkuun/",
+      "timestamp": 1798181911
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liigasta tutun suomalaishyökkääjän NHL-sopimus puretaan",
+      "url": "https://www.suomikiekko.com/2026/12/liigasta-tutun-suomalaishyokkaajan-nhl-sopimus-puretaan/",
+      "timestamp": 1798181539
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Maisema vaihtuu – NHL-seura purkaa suomalaishyökkääjän sopimuksen!",
+      "url": "https://www.nhlsuomi.com/2026/12/25/maisema-vaihtuu-nhl-seura-purkaa-suomalaishyokkaajan-sopimuksen/",
+      "timestamp": 1798180850
+    },
     {
       "site": "SuomiKiekko",
       "title": "Nuorten Leijonien MM-joukkue varmistui – NHL:n ykköskierroksen varaus jää sivuun",
