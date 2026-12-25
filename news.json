@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:15:30.588939+00:00",
+  "updated": "2026-12-25T06:30:29.679006+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,18 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Nuorten Leijonien MM-joukkue varmistui – NHL:n ykköskierroksen varaus jää sivuun",
+      "url": "https://www.suomikiekko.com/2026/12/nuorten-leijonien-mm-joukkue-varmistui-nhln-ykkoskierroksen-varaus-jaa-sivuun/",
+      "timestamp": 1798179035
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tässä Nuorten Leijonien MM-joukkue – viime hetken muutos",
+      "url": "https://www.leijonat.com/2026/12/25/tassa-nuorten-leijonien-mm-joukkue-viime-hetken-muutos/",
+      "timestamp": 1798178600
+    },
     {
       "site": "Valioliiga",
       "title": "Pelaajalta paljastus: Manchester Unitedin uusien valmentajien toimintatavat olivat alkuun järkytys",
