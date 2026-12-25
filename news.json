@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:13:38.608603+00:00",
+  "updated": "2026-12-25T19:57:26.478264+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,96 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Huhumylly kiihtyy NHL:ssä – Rasmus Ristolaiselle väläytetään nyt huippusiirtoa",
+      "url": "https://www.suomikiekko.com/2026/12/huhumylly-kiihtyy-nhlssa-rasmus-ristolaiselle-valaytetaan-nyt-huippusiirtoa/",
+      "timestamp": 1798226400
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ruotsista suora arvio Nuorista Leijonista – ”Kannattaa seurata erityisen tarkasti”",
+      "url": "https://www.leijonat.com/2026/12/25/ruotsista-suora-arvio-nuorista-leijonista-kannattaa-seurata-erityisen-tarkasti/",
+      "timestamp": 1798226100
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Joulupäivän NBA-kierroksella nähtäneen historiallinen kohtaaminen",
+      "url": "https://www.suomikoris.com/2026/12/25/joulupaivan-nba-kierroksella-nahtaneen-historiallinen-kohtaaminen/",
+      "timestamp": 1798223472
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Nyt alkaa tyhjennysmyynti! NHL-seura valmis luopumaan seitsemästä pelaajastaan",
+      "url": "https://www.nhlsuomi.com/2026/12/25/nyt-alkaa-tyhjennysmyynti-nhl-seura-valmis-luopumaan-seitsemasta-pelaajastaan/",
+      "timestamp": 1798222500
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Chelsea pitkään jatkosopimukseen maalivahtinsa kanssa",
+      "url": "https://www.valioliiga.com/2026/12/25/chelsea-pitkaan-jatkosopimukseen-maalivahtinsa-kanssa/",
+      "timestamp": 1798217100
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Muistatko tämän Janne Ahosen hurjan saavutuksen?",
+      "url": "https://www.suomiurheilu.com/2026/12/muistatko-taman-janne-ahosen-hurjan-saavutuksen/",
+      "timestamp": 1798216200
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Tässäkö Liettuan koripallon pelastus? Superlupaukseksi parissa kuukaudessa",
+      "url": "https://www.suomikoris.com/2026/12/25/tassako-liettuan-koripallon-pelastus-superlupaukseksi-parissa-kuukaudessa/",
+      "timestamp": 1798215840
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Harri Heliövaara tavoittelee jotain, mitä häneltä vielä puuttuu",
+      "url": "https://www.suomitennis.com/2026/12/25/harri-heliovaara-tavoittelee-jotain-mita-hanelta-viela-puuttuu/",
+      "timestamp": 1798215424
+    },
+    {
+      "site": "Leijonat",
+      "title": "Leijonien MM-sankarista tipahti iso uutinen – ensi kauden seura selvillä",
+      "url": "https://www.leijonat.com/2026/12/25/leijonien-mm-sankarista-tipahti-kova-uutinen-ensi-kauden-seura-selvilla/",
+      "timestamp": 1798215300
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Kari Jalosen seuraajalle tyly kohtalo – pikapotkut!",
+      "url": "https://www.suomikiekko.com/2026/12/kari-jalosen-seuraajalle-tyly-kohtalo-pikapotkut/",
+      "timestamp": 1798213500
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Lähtölaskenta käynnissä? Auston Matthewsin tulevaisuudesta hurja arvio",
+      "url": "https://www.nhlsuomi.com/2026/12/25/lahtolaskenta-kaynnissa-auston-matthewsin-tulevaisuudesta-hurja-arvio/",
+      "timestamp": 1798211700
+    },
+    {
+      "site": "Susijengi",
+      "title": "Susijengin marraskuun karsintaikkunan sankari siirtyy Italiaan",
+      "url": "https://www.susijengi.com/susijengin-marraskuun-karsintaikkunan-sankari-siirtyy-italiaan/",
+      "timestamp": 1798211181
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Vähälle vastuulle Turkissa jäänyt Mustapha Amzil siirtyy Italiaan",
+      "url": "https://www.suomikoris.com/2026/12/25/vahalle-vastuulle-turkissa-jaanyt-mustapha-amzil-siirtyy-italiaan/",
+      "timestamp": 1798211175
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ristomatti Hakolalta hulvaton joulupäivitys – tällaisen lahjan kumppani sai",
+      "url": "https://www.suomiurheilu.com/2026/12/ristomatti-hakolalta-hulvaton-joulupaivitys-tallaisen-lahjan-kumppani-sai/",
+      "timestamp": 1798209300
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mikel Arteta avasi Bukayo Sakan tilannetta",
+      "url": "https://www.valioliiga.com/2026/12/25/mikel-arteta-avasi-bukayo-sakan-tilannetta/",
+      "timestamp": 1798208100
+    },
     {
       "site": "NHLSuomi",
       "title": "Kevin Lankinen sai ikimuistoisen joululahjan – ”Nukuin niiden kanssa varmaan kaksi viikkoa”",
