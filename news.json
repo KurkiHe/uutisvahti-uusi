@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:37:03.948339+00:00",
+  "updated": "2026-12-26T20:27:34.290440+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,96 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Uhkaavatko potkut David Moyesia?",
+      "url": "https://www.valioliiga.com/2026/12/26/uhkaavatko-potkut-david-moyesia/",
+      "timestamp": 1798316021
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Uskomaton putki jatkui Valioliigassa Boxing Dayn huippuottelussa",
+      "url": "https://www.valioliiga.com/2026/12/26/uskomaton-putki-jatkui-valioliigassa-boxing-dayn-huippuottelussa/",
+      "timestamp": 1798313373
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Toimittaja: Lucas Lingmanin ja HJK:n sopimusneuvottelut jäissä",
+      "url": "https://www.suomifutis.com/2026/12/toimittaja-lucas-lingmanin-ja-hjkn-sopimusneuvottelut-jaissa/",
+      "timestamp": 1798311935
+    },
+    {
+      "site": "Valioliiga",
+      "title": "The Athletic: Marcus Rashfordille tulossa siirto tammikuussa?",
+      "url": "https://www.valioliiga.com/2026/12/26/the-athletic-marcus-rashfordille-tulossa-siirto-tammikuussa/",
+      "timestamp": 1798311660
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "The Athletic: Bayern München on kiinnostunut Manchester Unitedin pelaajasta",
+      "url": "https://www.bundesliiga.com/2026/12/26/the-athletic-bayern-munchen-on-kiinnostunut-manchester-unitedin-pelaajasta/",
+      "timestamp": 1798311414
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Katso: Entinen Veikkausliiga-hyökkääjä mukana hulvattomassa maalissa",
+      "url": "https://www.suomifutis.com/2026/12/katso-entinen-veikkausliiga-hyokkaaja-mukana-hulvattomassa-maalissa/",
+      "timestamp": 1798310031
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Pikajuoksija osallistui dopingkisoihin – kuoli",
+      "url": "https://www.suomiurheilu.com/2026/12/pikajuoksija-osallistui-dopingkisoihin-kuoli/",
+      "timestamp": 1798308300
+    },
+    {
+      "site": "Valioliiga",
+      "title": "9 lainapestiä: Maalivahti sai vihdoin debyyttinsä Valioliigassa – heti nollapeli",
+      "url": "https://www.valioliiga.com/2026/12/26/9-lainapestia-maalivahti-sai-vihdoin-debyyttinsa-valioliigassa-heti-nollapeli/",
+      "timestamp": 1798306279
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Roberto De Zerbiltä kova päätös – Tottenham nappasi tärkeän voiton",
+      "url": "https://www.valioliiga.com/2026/12/26/roberto-de-zerbilta-kova-paatos-tottenham-nappasi-tarkean-voiton/",
+      "timestamp": 1798305773
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Karl-Anthony Townsille iso sopimus – jousti neuvotteluissa yli 50 miljoonaa dollaria",
+      "url": "https://www.suomikoris.com/2026/12/26/karl-anthony-townsille-iso-sopimus-jousti-neuvotteluissa-yli-50-miljoonaa-dollaria/",
+      "timestamp": 1798305742
+    },
+    {
+      "site": "Leijonat",
+      "title": "SaiPan faneilta raju viesti Liigan kapinakuusikolle ja Jokerit-pomolle",
+      "url": "https://www.leijonat.com/2026/12/26/saipan-faneilta-raju-viesti-liigan-kapinakuusikolle-ja-jokerit-pomolle/",
+      "timestamp": 1798305574
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Craven Cottagella oli yksi puheenaihe yli muiden, kun Brighton jyräsi Fulhamin",
+      "url": "https://www.valioliiga.com/2026/12/26/craven-cottagella-oli-yksi-puheenaihe-yli-muiden-kun-brighton-jyrasi-fulhamin/",
+      "timestamp": 1798305532
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Juha Mieto latasi suorat sanat Suomen hiihdosta – vaatii muutosta: ”Muuten hukka perii”",
+      "url": "https://www.suomiurheilu.com/2026/12/juha-mieto-latasi-suorat-sanat-suomen-hiihdosta-vaatii-muutosta-muuten-hukka-perii/",
+      "timestamp": 1798304400
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Petteri Pennanen nousi kovaan seuraan – ensi kaudella mahdollisuus ottaa isoja päänahkoja",
+      "url": "https://www.suomifutis.com/2026/12/petteri-pennanen-nousi-kovaan-seuraan-ensi-kaudella-mahdollisuus-ottaa-isoja-paanahkoja/",
+      "timestamp": 1798303973
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Nuori suomalaistorjuja on maailman arvokkaimpia maalivahteja omassa ikäluokassaan – tämä on mennyt monilta ohi",
+      "url": "https://www.suomifutis.com/2026/12/nuori-suomalaistorjuja-on-maailman-arvokkaimpia-maalivahteja-omassa-ikaluokassaan-tama-on-mennyt-monilta-ohi/",
+      "timestamp": 1798303843
+    },
     {
       "site": "Valioliiga",
       "title": "Paljastus heti valioliigapelin jälkeen: pelaaja lähtee",
