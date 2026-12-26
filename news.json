@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:27:15.663336+00:00",
+  "updated": "2026-12-26T10:30:40.214550+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,96 @@
     }
   },
   "articles": [
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:n työehtosopimus muuttui – suomalaislupauksille avautui uusi ovi taalaliigaan",
+      "url": "https://www.nhlsuomi.com/2026/12/26/nhln-tyoehtosopimus-muuttui-suomalaislupauksille-avautui-uusi-ovi-taalaliigaan/",
+      "timestamp": 1798280100
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ruotsalaislehti listasi nuorten MM-kisojen suurimmat tähdet – ”Turnauksen MVP”",
+      "url": "https://www.leijonat.com/2026/12/26/ruotsalaislehti-listasi-nuorten-mm-kisojen-suurimmat-tahdet-turnauksen-mvp/",
+      "timestamp": 1798279500
+    },
+    {
+      "site": "LaLiiga",
+      "title": "MD: Man Cityn havittelema suurlupaus, 18, lähellä siirtoa Barcelonaan – puolustaja oli tekemässä historiaa",
+      "url": "https://www.laliiga.com/2026/12/26/md-man-cityn-havittelema-suurlupaus-18-lahella-siirtoa-barcelonaan-puolustaja-oli-tekemassa-historiaa/",
+      "timestamp": 1798279063
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Fantasy Premier League: GW 17 – ole kärsivällinen tämän pelaajan kanssa",
+      "url": "https://www.valioliiga.com/2026/12/26/fantasy-premier-league-gw-17-ole-karsivallinen-taman-pelaajan-kanssa/",
+      "timestamp": 1798278878
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Romano: Trent Alexander-Arnoldin kohtalo selvisi",
+      "url": "https://www.laliiga.com/2026/12/26/romano-trent-alexander-arnoldin-kohtalo-selvisi/",
+      "timestamp": 1798276940
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IL: Tästä syystä Suomen NHL-superlupaus jäi ulos MM-kisoista",
+      "url": "https://www.suomikiekko.com/2026/12/il-tasta-syysta-suomen-nhl-superlupaus-jai-ulos-mm-kisoista/",
+      "timestamp": 1798274400
+    },
+    {
+      "site": "Leijonat",
+      "title": "IL: Suomen NHL-huippulupauksen tilanteesta uutta tietoa – tästä syystä MM-kisat jäävät väliin",
+      "url": "https://www.leijonat.com/2026/12/26/il-suomen-nhl-huippulupauksen-tilanteesta-uutta-tietoa-tasta-syysta-mm-kisat-jaavat-valiin/",
+      "timestamp": 1798274182
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL-tähti paljasti, miksi epäröi hyväksyä jättitreidin – ”Vanhempamme eivät enää nuorene”",
+      "url": "https://www.nhlsuomi.com/2026/12/26/nhl-tahti-paljasti-miksi-eparoi-hyvaksya-jattitreidin-vanhempamme-eivat-enaa-nuorene/",
+      "timestamp": 1798272900
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Nuorten MM-kisat ohi jo ennen avausottelua? Törkytaklauksesta hurja tuomio",
+      "url": "https://www.suomikiekko.com/2026/12/nuorten-mm-kisat-ohi-jo-ennen-avausottelua-torkytaklauksesta-hurja-tuomio/",
+      "timestamp": 1798270500
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nimekäs vahvistus – tuttu tehomies palaa Olli Jokisen alaisuuteen ensi kaudella",
+      "url": "https://www.leijonat.com/2026/12/26/nimekas-vahvistus-tuttu-tehomies-palaa-olli-jokisen-alaisuuteen-ensi-kaudella/",
+      "timestamp": 1798268700
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliigassa koittaa odotettu juhlapäivä – kaikki alkoi vuonna 1860",
+      "url": "https://www.valioliiga.com/2026/12/26/valioliigassa-koittaa-odotettu-juhlapaiva-kaikki-alkoi-vuonna-1860/",
+      "timestamp": 1798267494
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Olli Jokinen saa tutun vahvistuksen ensi kauden joukkueeseensa",
+      "url": "https://www.suomikiekko.com/2026/12/olli-jokinen-saa-tutun-vahvistuksen-ensi-kauden-joukkueeseensa/",
+      "timestamp": 1798266181
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Connor McDavidilta täysin posketon lukema – edes Nathan MacKinnon ei pääse lähelle",
+      "url": "https://www.nhlsuomi.com/2026/12/26/connor-mcdavidilta-taysin-posketon-lukema-edes-nathan-mackinnon-ei-paase-lahelle/",
+      "timestamp": 1798265928
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madrid valmis luopumaan Vinícius Júniorista – Valioliiga-seura valppaana",
+      "url": "https://www.laliiga.com/2026/12/26/real-madrid-valmis-luopumaan-vinicius-juniorista-valioliiga-seura-valppaana/",
+      "timestamp": 1798265740
+    },
+    {
+      "site": "Leijonat",
+      "title": "Jättirangaistus jo ennen nuorten MM-avausta – vastustaja loukkaantui vakavasti",
+      "url": "https://www.leijonat.com/2026/12/26/jattirangaistus-jo-ennen-nuorten-mm-avausta-vastustaja-loukkaantui-vakavasti/",
+      "timestamp": 1798265156
+    },
     {
       "site": "SuomiKiekko",
       "title": "Huhumylly kiihtyy NHL:ssä – Rasmus Ristolaiselle väläytetään nyt huippusiirtoa",
