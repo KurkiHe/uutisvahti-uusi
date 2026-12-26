@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:30:40.214550+00:00",
+  "updated": "2026-12-26T16:37:03.948339+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,168 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Paljastus heti valioliigapelin jälkeen: pelaaja lähtee",
+      "url": "https://www.valioliiga.com/2026/12/26/paljastus-heti-valioliigapelin-jalkeen-pelaaja-lahtee/",
+      "timestamp": 1798302668
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "SaiPan kannattajilta painava viesti Jokereille ja Heikki Viitikolle: ”Mieluummin kuolema divarissa kuin…”",
+      "url": "https://www.suomikiekko.com/2026/12/saipan-kannattajilta-painava-viesti-jokereille-ja-heikki-viitikolle-mieluummin-kuolema-divarissa-kuin/",
+      "timestamp": 1798301717
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Putinin läheisistä väleistä tunnettu kiekkopomo nostettiin kunniagalleriaan",
+      "url": "https://www.suomiurheilu.com/2026/12/putinin-laheisista-valeista-tunnettu-kiekkopomo-nostettiin-kunniagalleriaan/",
+      "timestamp": 1798300800
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mauricio Pochettinon viesti Manchester Unitedin pelaajille: ”Älkää kuunnelko huhuja”",
+      "url": "https://www.valioliiga.com/2026/12/26/mauricio-pochettinon-viesti-manchester-unitedin-pelaajille-alkaa-kuunnelko-huhuja/",
+      "timestamp": 1798300603
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Gradient: Suomalaisvahti on ollut Englannin viidenneksi paras",
+      "url": "https://www.suomifutis.com/2026/12/gradient-suomalaisvahti-on-ollut-englannin-viidenneksi-paras/",
+      "timestamp": 1798299600
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Kuuluisiko tämä pelaaja Englannin maajoukkueeseen?",
+      "url": "https://www.valioliiga.com/2026/12/26/kuuluisiko-tama-pelaaja-englannin-maajoukkueeseen/",
+      "timestamp": 1798299139
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Arsenalin ex-tähti kuumaa kamaa valmentajamarkkinoilla – uudet kuviot edessä tammikuussa?",
+      "url": "https://www.valioliiga.com/2026/12/26/arsenalin-ex-tahti-kuumaa-kamaa-valmentajamarkkinoilla-uudet-kuviot-edessa-tammikuussa/",
+      "timestamp": 1798299017
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Lauri Markkaselle jälleen ikävä takaisku – kärsii uudesta vammasta",
+      "url": "https://www.suomiurheilu.com/2026/12/lauri-markkaselle-jalleen-ikava-takaisku-karsii-uudesta-vammasta/",
+      "timestamp": 1798296914
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Häviääkö Aston Villa enää koskaan? Poikkeuksellinen oma maali löi leimansa Leedsin tappioon",
+      "url": "https://www.valioliiga.com/2026/12/26/haviaako-aston-villa-enaa-koskaan-poikkeuksellinen-oma-maali-loi-leimansa-leedsin-tappioon/",
+      "timestamp": 1798296292
+    },
+    {
+      "site": "LaLiiga",
+      "title": "AS: Real Madridissa voi jysähtää siirtopommi jo tammikuussa",
+      "url": "https://www.laliiga.com/2026/12/26/as-real-madridissa-voi-jysahtaa-siirtopommi-jo-tammikuussa/",
+      "timestamp": 1798296035
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lähde: Neljä suurseuraa tarkkailee Arsenalin puolustajaa",
+      "url": "https://www.valioliiga.com/2026/12/26/lahde-nelja-suurseuraa-tarkkailee-arsenalin-puolustajaa/",
+      "timestamp": 1798295222
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Hallitus jyrähti – vedonlyöntiyhtiöille tuli lähtö Valioliigasta",
+      "url": "https://www.valioliiga.com/2026/12/26/hallitus-jyrahti-vedonlyontiyhtioille-tuli-lahto-valioliigasta/",
+      "timestamp": 1798295086
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaishiihtäjältä rehellinen paljastus vaikeasta kaudestaan",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaishiihtajalta-rehellinen-paljastus-vaikeasta-kaudestaan/",
+      "timestamp": 1798293420
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Matias Siltanen on maailman paras – kahdella ehdolla",
+      "url": "https://www.suomifutis.com/2026/12/matias-siltanen-on-maailman-paras-kahdella-ehdolla/",
+      "timestamp": 1798292518
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Toimittaja: Man United iski silmänsä nuoreen laitapuolustajaan",
+      "url": "https://www.valioliiga.com/2026/12/26/toimittaja-man-united-iski-silmansa-nuoreen-laitapuolustajaan/",
+      "timestamp": 1798292087
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Näin kävi NBA:n joulupäivän kierroksella – LeBron James ja Bronny James tekivät historiaa",
+      "url": "https://www.suomikoris.com/2026/12/26/nain-kavi-nban-joulupaivan-kierroksella-lebron-james-ja-bronny-james-tekivat-historiaa/",
+      "timestamp": 1798289957
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venäläiselle olympiavoittajalle kova takaisku – suljettiin ulos",
+      "url": "https://www.suomiurheilu.com/2026/12/venalaiselle-olympiavoittajalle-kova-takaisku-suljettiin-ulos/",
+      "timestamp": 1798289170
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "HJK:n Osku Maukonen samalla listalla Liverpool-maalivahdin kanssa",
+      "url": "https://www.suomifutis.com/2026/12/hjkn-osku-maukonen-samalla-listalla-liverpool-maalivahdin-kanssa/",
+      "timestamp": 1798288443
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Columbuksessa muhii pelaajakauppa – venäläishyökkääjän seura saattaa vaihtua pian",
+      "url": "https://www.nhlsuomi.com/2026/12/26/columbuksessa-muhii-pelaajakauppa-venalaishyokkaajan-seura-saattaa-vaihtua-pian/",
+      "timestamp": 1798288329
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Interille povataan jälleen miljoonasiirtoa",
+      "url": "https://www.suomifutis.com/2026/12/interille-povataan-jalleen-miljoonasiirtoa/",
+      "timestamp": 1798285738
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liiga-seuran avainpuolustaja sivuun joukkueen toiminnasta",
+      "url": "https://www.leijonat.com/2026/12/26/liiga-seuran-avainpuolustaja-sivuun-joukkueen-toiminnasta/",
+      "timestamp": 1798285679
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jukureilta ikävä tiedote – tähtipuolustaja sivuun joukkueen toiminnasta",
+      "url": "https://www.suomikiekko.com/2026/12/jukureilta-ikava-tiedote-tahtipuolustaja-sivuun-joukkueen-toiminnasta/",
+      "timestamp": 1798285216
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Marokon suurlupaus lipumassa Manchester Cityn ja Chelsean käsistä",
+      "url": "https://www.valioliiga.com/2026/12/26/marokon-suurlupaus-lipumassa-manchester-cityn-ja-chelsean-kasista/",
+      "timestamp": 1798281881
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Athletic: Man United tavoittelee talvella kahta hankintaa – nämä pelaajat ovat kiikarissa",
+      "url": "https://www.valioliiga.com/2026/12/26/athletic-man-united-tavoittelee-talvella-kahta-hankintaa-nama-pelaajat-ovat-kiikarissa/",
+      "timestamp": 1798281808
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Hiihtäjien ja ampumahiihtäjien palkintorahoissa on hurja ero",
+      "url": "https://www.suomiurheilu.com/2026/12/hiihtajien-ja-ampumahiihtajien-palkintorahoissa-on-hurja-ero/",
+      "timestamp": 1798281690
+    },
+    {
+      "site": "Leijonat",
+      "title": "Isänsä jalanjäljissä – JYP-legendan poika tekee Liiga-debyyttinsä",
+      "url": "https://www.leijonat.com/2026/12/26/isansa-jalanjaljissa-jyp-legendan-poika-tekee-liiga-debyyttinsa/",
+      "timestamp": 1798281550
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "JYP-legendan poika tekee debyyttinsä Liigassa",
+      "url": "https://www.suomikiekko.com/2026/12/jyp-legendan-poika-tekee-debyyttinsa-liigassa/",
+      "timestamp": 1798281095
+    },
     {
       "site": "NHLSuomi",
       "title": "NHL:n työehtosopimus muuttui – suomalaislupauksille avautui uusi ovi taalaliigaan",
