@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:27:34.290440+00:00",
+  "updated": "2026-12-26T23:56:01.635542+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,42 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Nuorten Leijonien tähdet liekeissä! Ruotsi koki ruman löylytyksen MM-kisoissa",
+      "url": "https://www.suomikiekko.com/2026/12/nuorten-leijonien-tahdet-liekeissa-ruotsi-koki-ruman-loylytyksen-mm-kisoissa/",
+      "timestamp": 1798329148
+    },
+    {
+      "site": "Leijonat",
+      "title": "Mikä löylytys! Nuorten Leijonien tähtitrio piiskasi armotta Ruotsia",
+      "url": "https://www.leijonat.com/2026/12/27/mika-loylytys-nuorten-leijonien-tahtitrio-piiskasi-armotta-ruotsia/",
+      "timestamp": 1798327272
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Jeremy Doku pelasti Gianluigi Donnarumman – Manchester City nappasi voiton",
+      "url": "https://www.valioliiga.com/2026/12/27/jeremy-doku-pelasti-gianluigi-donnarumman-manchester-city-nappasi-voiton/",
+      "timestamp": 1798323824
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Andoni Iraola ei sulattanut erotuomarin ratkaisua – Hull tasoitti Liverpoolin pelatessa vajaalla",
+      "url": "https://www.valioliiga.com/2026/12/27/andoni-iraola-ei-sulattanut-erotuomarin-ratkaisua-hull-tasoitti-liverpoolin-pelatessa-vajaalla/",
+      "timestamp": 1798322510
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ismo Lehkonen Nuorten Leijonien kysymysmerkistä HBO:lla: ”P*rkeleen hyvä!”",
+      "url": "https://www.leijonat.com/2026/12/26/ismo-lehkonen-nuorten-leijonien-kysymysmerkista-hbolla-prkeleen-hyva/",
+      "timestamp": 1798320966
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Gianluigi Donnarumma: taas karmea moka",
+      "url": "https://www.valioliiga.com/2026/12/26/gianluigi-donnarumma-taas-karmea-moka/",
+      "timestamp": 1798319697
+    },
     {
       "site": "Valioliiga",
       "title": "Uhkaavatko potkut David Moyesia?",
