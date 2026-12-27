@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:56:38.288473+00:00",
+  "updated": "2026-12-27T22:01:52.990919+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,96 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Romano: Man United ihastunut Englannin maajoukkuemieheen – Liverpoolilla valttikortti",
+      "url": "https://www.valioliiga.com/2026/12/27/romano-man-united-ihastunut-englannin-maajoukkuemieheen-liverpoolilla-valttikortti/",
+      "timestamp": 1798407768
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliigan putoajakandidaatti aiheutti Arsenalille yllättävän pistemenetyksen",
+      "url": "https://www.valioliiga.com/2026/12/27/valioliigan-putoajakandidaatti-aiheutti-arsenalille-yllattavan-pistemenetyksen/",
+      "timestamp": 1798406174
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Mustapha Amzil tehokkaana debyytissään – 20 pisteen tupla-tuplalla varjopuoli",
+      "url": "https://www.suomikoris.com/2026/12/27/mustapha-amzil-antoi-debyytissaan-kaikkensa-20-pisteen-tupla-tuplalla-varjopuoli/",
+      "timestamp": 1798404832
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Chelsea-toppari sai kovat buuaukset – Xabi Alonsolta suora vaatimus",
+      "url": "https://www.valioliiga.com/2026/12/27/chelsea-toppari-sai-kovat-buuaukset-xabi-alonsolta-suora-vaatimus/",
+      "timestamp": 1798404686
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Oliver Glasner latasi suorat sanat: ”Tänään todellakin vihaan itseäni”",
+      "url": "https://www.valioliiga.com/2026/12/27/oliver-glasner-latasi-suorat-sanat-tanaan-todellakin-vihaan-itseani/",
+      "timestamp": 1798404582
+    },
+    {
+      "site": "Leijonat",
+      "title": "Ässien hyökkääjälle pelikieltoa likaisesta tempusta: ”Isku suuntautuu nivusten alueelle”",
+      "url": "https://www.leijonat.com/2026/12/27/assien-hyokkaajalle-pelikieltoa-likaisesta-tempusta-isku-suuntautuu-nivusten-alueelle/",
+      "timestamp": 1798402356
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liigan ruotsalaisvahvistus pelikieltoon – iski vastustajaa haaroväliin",
+      "url": "https://www.suomikiekko.com/2026/12/liigan-ruotsalaisvahvistus-pelikieltoon-iski-vastustajaa-haarovaliin/",
+      "timestamp": 1798401575
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Espanyol-pelaaja kertoi miksi hylkäsi Barcelonan tarjouksen",
+      "url": "https://www.laliiga.com/2026/12/27/espanyol-pelaaja-kertoi-miksi-hylkasi-barcelonan-tarjouksen/",
+      "timestamp": 1798401205
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nyt se tapahtui! Jori Lehterä jatkaa kiekkouraansa – tässä on uusi työpaikka",
+      "url": "https://www.leijonat.com/2026/12/27/nyt-se-tapahtui-jori-lehtera-jatkaa-kiekkouraansa-tassa-on-uusi-tyopaikka/",
+      "timestamp": 1798398946
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Iga Swiatek jahtaa historiallista saavutusta – Australian avoimet ovat olleet vaikea pala",
+      "url": "https://www.suomitennis.com/2026/12/27/iga-swiatek-jahtaa-historiallista-saavutusta-australian-avoimet-ovat-olleet-vaikea-pala/",
+      "timestamp": 1798398747
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Jori Lehterän ura jatkuu! Tässä uusi seura",
+      "url": "https://www.suomikiekko.com/2026/12/jori-lehteran-ura-jatkuu-tassa-uusi-seura/",
+      "timestamp": 1798398612
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Nikelle riitti – purki supertähden elinikäisen sopimuksen",
+      "url": "https://www.suomiurheilu.com/2026/12/nikelle-riitti-purki-supertahden-elinikaisen-sopimuksen/",
+      "timestamp": 1798397100
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Kauden kolmas voitto – Manchester United nousi putoamisviivan yläpuolelle Valioliigassa",
+      "url": "https://www.valioliiga.com/2026/12/27/kauden-kolmas-voitto-manchester-united-nousi-putoamisviivan-ylapuolelle-valioliigassa/",
+      "timestamp": 1798395979
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Gary Neville: Marcus Rashfordin kannattaisi lähteä Man Unitedista",
+      "url": "https://www.valioliiga.com/2026/12/27/gary-neville-marcus-rashfordin-kannattaisi-lahtea-man-unitedista/",
+      "timestamp": 1798395503
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Joel Pohjanpalon Palermo lähtee uuteen vuoteen sarjakärjessä",
+      "url": "https://www.suomifutis.com/2026/12/joel-pohjanpalon-palermo-lahtee-uuteen-vuoteen-sarjakarjessa/",
+      "timestamp": 1798394531
+    },
     {
       "site": "SuomiKiekko",
       "title": "Vakavasti loukkaantuneen norjalaispelaajan tilasta murheellinen päivitys",
