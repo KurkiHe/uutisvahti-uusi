@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:54:39.826576+00:00",
+  "updated": "2026-12-27T17:56:38.288473+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,132 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Vakavasti loukkaantuneen norjalaispelaajan tilasta murheellinen päivitys",
+      "url": "https://www.suomikiekko.com/2026/12/vakavasti-loukkaantuneen-norjalaispelaajan-murheellinen-paivitys/",
+      "timestamp": 1798391659
+    },
+    {
+      "site": "Valioliiga",
+      "title": "FM: Tottenham haluaa pelaajan, joka upotti sen juuri ennen joulua",
+      "url": "https://www.valioliiga.com/2026/12/27/fm-tottenham-haluaa-pelaajan-joka-upotti-sen-juuri-ennen-joulua/",
+      "timestamp": 1798390941
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Norjan hiihtotähden kausi sai taas kovan takaiskun – Tour de Ski jää väliin",
+      "url": "https://www.suomiurheilu.com/2026/12/norjan-hiihtotahden-kausi-sai-taas-kovan-takaiskun-tour-de-ski-jaa-valiin/",
+      "timestamp": 1798390800
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Haastattelu: Joakim Latonen kertoi Ilves-siirrostaan – ”Mulla oli vaihtoehtoja, mutta…”",
+      "url": "https://www.suomifutis.com/2026/12/haastattelu-joakim-latonen-kertoi-ilves-siirrostaan/",
+      "timestamp": 1798390793
+    },
+    {
+      "site": "Valioliiga",
+      "title": "João Pedro palasi tyylillä – iski hattutempun Coventryn verkkoon",
+      "url": "https://www.valioliiga.com/2026/12/27/joao-pedro-palasi-tyylilla-iski-hattutempun-coventryn-verkkoon/",
+      "timestamp": 1798388746
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lähde: Valioliiga-seura harkitsee potkuja päävalmentajalleen – seuraaja jo kiikarissa",
+      "url": "https://www.valioliiga.com/2026/12/27/lahde-valioliiga-seura-harkitsee-potkuja-paavalmentajalleen-seuraaja-jo-kiikarissa/",
+      "timestamp": 1798388673
+    },
+    {
+      "site": "Leijonat",
+      "title": "Surullinen päivitys Norjan loukkaantuneesta maajoukkuehyökkääjästä: ”Vakava niskavamma”",
+      "url": "https://www.leijonat.com/2026/12/27/surullinen-paivitys-norjan-loukkaantuneesta-maajoukkuehyokkaajasta-vakava-niskavamma/",
+      "timestamp": 1798388670
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaisnaisilta upea alkukausi – yksi tilasto paljastaa valtavan muutoksen",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaisnaisilta-upea-alkukausi-yksi-tilasto-paljastaa-valtavan-muutoksen/",
+      "timestamp": 1798386164
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Mustapha Amzil haastavassa tilanteessa – heti debyytissä taistellaan elintärkeistä pisteistä",
+      "url": "https://www.suomikoris.com/2026/12/27/mustapha-amzil-haastavassa-tilanteessa-heti-debyytissa-taistellaan-elintarkeista-pisteista/",
+      "timestamp": 1798383883
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lähde: Villarealin laitapuolustaja Arsenalin tutkassa",
+      "url": "https://www.valioliiga.com/2026/12/27/lahde-villarealin-laitapuolustaja-arsenalin-tutkassa/",
+      "timestamp": 1798383383
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester City hankkimassa Espanjassa ihastuttanutta nuorukaista",
+      "url": "https://www.valioliiga.com/2026/12/27/manchester-city-hankkimassa-espanjassa-ihastuttanutta-nuorukaista/",
+      "timestamp": 1798383020
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Lähde: Alejandro Garnachoa tarjottu Saksaan",
+      "url": "https://www.bundesliiga.com/2026/12/27/lahde-alejandro-garnachoa-tarjottu-saksaan/",
+      "timestamp": 1798382870
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venäläisen urheilun suurnimi menehtyi 79-vuotiaana",
+      "url": "https://www.suomiurheilu.com/2026/12/venalaisen-urheilun-suurnimi-menehtyi-79-vuotiaana/",
+      "timestamp": 1798382445
+    },
+    {
+      "site": "Leijonat",
+      "title": "Olli Jokinen pinteessä – nyt iski NHL-ässän pöytään",
+      "url": "https://www.leijonat.com/2026/12/27/olli-jokinen-pinteessa-nyt-iski-nhl-assan-poytaan/",
+      "timestamp": 1798379464
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: Kasper Paananen liitty Kalmariin pysyvällä siirrolla",
+      "url": "https://www.suomifutis.com/2026/12/virallista-kasper-paananen-liitty-kalmariin-pysyvalla-siirrolla/",
+      "timestamp": 1798378376
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Olli Jokinen veti ässän hihastaan",
+      "url": "https://www.suomikiekko.com/2026/12/olli-jokinen-veti-assan-hihastaan/",
+      "timestamp": 1798378345
+    },
+    {
+      "site": "Leijonat",
+      "title": "IS: Nyt puhuu Petri Matikainen – karu tieto Liiga-kapinasta",
+      "url": "https://www.leijonat.com/2026/12/27/is-nyt-puhuu-petri-matikainen-karu-tieto-liiga-kapinasta/",
+      "timestamp": 1798377300
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IS: Petri Matikaiselta hätkähdyttävä paljastus Liigan kapinasta",
+      "url": "https://www.suomikiekko.com/2026/12/is-petri-matikaiselta-hatkahdyttava-paljastus-liigan-kapinasta/",
+      "timestamp": 1798375432
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Mesut Özil uhkasi valheellisia lausuntoja levittäviä tahoja oikeustoimilla",
+      "url": "https://www.suomifutis.com/2026/12/mesut-ozil-uhkasi-valheellisia-lausuntoja-levittavia-tahoja-oikeustoimilla/",
+      "timestamp": 1798374707
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Kahden vuoden takaisesta vakavasta auto-onnettomuudesta toipunut Michail Antonio, 36, palasi Englannin kentille",
+      "url": "https://www.valioliiga.com/2026/12/27/kahden-vuoden-takaisesta-vakavasta-auto-onnettomuudesta-toipunut-michail-antonio-36-palasi-englannin-kentille/",
+      "timestamp": 1798374197
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Huhu La Ligasta: Arsenal ja Manchester United tavoittelevat Espanjan maajoukkuehyökkääjää",
+      "url": "https://www.valioliiga.com/2026/12/27/huhu-la-ligasta-arsenal-ja-manchester-united-tavoittelevat-espanjan-maajoukkuehyokkaajaa/",
+      "timestamp": 1798374174
+    },
     {
       "site": "Leijonat",
       "title": "Tarjous tuli – HIFK:sta tuttu SM-mitalisti purki sopimuksensa",
