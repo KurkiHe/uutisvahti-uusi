@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:16:46.741583+00:00",
+  "updated": "2026-12-27T11:54:39.826576+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,132 @@
     }
   },
   "articles": [
+    {
+      "site": "Leijonat",
+      "title": "Tarjous tuli – HIFK:sta tuttu SM-mitalisti purki sopimuksensa",
+      "url": "https://www.leijonat.com/2026/12/27/tarjous-tuli-hifksta-tuttu-sm-mitalisti-purki-sopimuksensa/",
+      "timestamp": 1798372078
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venäläinen yleisurheilutähti on kuollut vain 38-vuotiaana",
+      "url": "https://www.suomiurheilu.com/2026/12/venalainen-yleisurheilutahti-on-kuollut-vain-38-vuotiaana/",
+      "timestamp": 1798371900
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "HIFK:sta tutun SM-mitalistin sopimus purettu",
+      "url": "https://www.suomikiekko.com/2026/12/hifksta-tutun-sm-mitalistin-sopimus-purettu/",
+      "timestamp": 1798371842
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Jättääkö Espanjan maajoukkuehyökkääjä La Ligan?",
+      "url": "https://www.laliiga.com/2026/12/27/jattaako-espanjan-maajoukkuehyokkaaja-la-ligan/",
+      "timestamp": 1798371667
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Yan Diomande joutui uhkaavaan tilanteeseen kotimaassaan",
+      "url": "https://www.laliiga.com/2026/12/27/yan-diomande-joutui-uhkaavaan-tilanteeseen-kotimaassaan/",
+      "timestamp": 1798371124
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "NBA:n uusi supertähti on täällä – Dallas Mavericksin Cooper Flagg hurmaa otteillaan",
+      "url": "https://www.suomikoris.com/2026/12/27/nban-uusi-supertahti-on-taalla-dallas-mavericksin-cooper-flagg-hurmaa-otteillaan/",
+      "timestamp": 1798368791
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valmentaja ulos? Álvaro Arbeloa joutui jo vastaamaan potkuhuhuihin",
+      "url": "https://www.valioliiga.com/2026/12/27/valmentaja-ulos-alvaro-arbeloa-joutui-jo-vastaamaan-potkuhuhuihin/",
+      "timestamp": 1798368422
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Lauri Markkanen palasi loukkaantumisen jälkeen – Utahin ahdinko syvenee",
+      "url": "https://www.suomiurheilu.com/2026/12/lauri-markkanen-palasi-loukkaantumisen-jalkeen-utahin-ahdinko-syvenee/",
+      "timestamp": 1798366971
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Valioliigassa nähtiin Boxing Daynä ensimmäinen afrikkalainen päävalmentaja",
+      "url": "https://www.valioliiga.com/2026/12/27/valioliigassa-nahtiin-boxing-dayna-ensimmainen-afrikkalainen-paavalmentaja/",
+      "timestamp": 1798366306
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Aston Villan veteraanipelaaja ylisti huippuvireistä sveitsiläistä: ”Hänestä tulee tähti”",
+      "url": "https://www.valioliiga.com/2026/12/27/aston-villan-veteraanipelaaja-ylisti-huippuvireista-sveitsilaista-hanesta-tulee-tahti/",
+      "timestamp": 1798366202
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Roberto De Zerbi latasi suorat sanat Tottenham-flopista: ”Hänen tasonsa ei ole riittävä, hän ei tee tarpeeksi”",
+      "url": "https://www.valioliiga.com/2026/12/27/roberto-de-zerbi-latasi-suorat-sanat-tottenham-flopista-hanen-tasonsa-ei-ole-riittava-han-ei-tee-tarpeeksi/",
+      "timestamp": 1798364992
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Lauri Markkanen alkaa lämmetä – joukkueen paras pistemies kaksi peliä putkeen",
+      "url": "https://www.suomikoris.com/2026/12/27/lauri-markkanen-alkaa-lammeta-joukkueen-paras-pistemies-kaksi-pelia-putkeen/",
+      "timestamp": 1798364617
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "MTV: Juhamatti Aaltoselta tyly tuomio Liigan kapinaseurojen suunnitelmille",
+      "url": "https://www.suomiurheilu.com/2026/12/mtv-juhamatti-aaltoselta-tyly-tuomio-liigan-kapinaseurojen-suunnitelmille/",
+      "timestamp": 1798364544
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lähde: Arsenalissa väläytelty Vinícius Júniorin lainasiirtoa",
+      "url": "https://www.valioliiga.com/2026/12/27/lahde-arsenalissa-valaytelty-vinicius-juniorin-lainasiirtoa/",
+      "timestamp": 1798363477
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Näkökulma: Viníciuksen myynti ei ratkaisisi Real Madridin ongelmia",
+      "url": "https://www.laliiga.com/2026/12/27/nakokulma-viniciuksen-myynti-ei-ratkaisisi-real-madridin-ongelmia/",
+      "timestamp": 1798361884
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "MTV: Juhamatti Aaltonen lyttää Liigan kapinallisten NHL-viritelmän – ”Aivan hölynpölyä”",
+      "url": "https://www.nhlsuomi.com/2026/12/27/mtv-juhamatti-aaltonen-lyttaa-liigan-kapinallisten-nhl-viritelman-aivan-holynpolya/",
+      "timestamp": 1798359600
+    },
+    {
+      "site": "Leijonat",
+      "title": "MTV: Yksi kapinaseurojen idea kelpaa Juhamatti Aaltoselle – ”Voisi aluksi näyttää jopa karmealta”",
+      "url": "https://www.leijonat.com/2026/12/27/mtv-yksi-kapinaseurojen-idea-kelpaa-juhamatti-aaltoselle-voisi-aluksi-nayttaa-jopa-karmealta/",
+      "timestamp": 1798358460
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "MTV: Juhamatti Aaltonen tyrmäsi Liigan kapinallisten suuren vision – ”Aivan hölynpölyä”",
+      "url": "https://www.suomikiekko.com/2026/12/mtv-juhamatti-aaltonen-tyrmasi-liigan-kapinallisten-suuren-vision-aivan-holynpolya/",
+      "timestamp": 1798357382
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "PSG valmistelee jättipommia – tähtipelaajasta yli 100 miljoonan euron kauppa?",
+      "url": "https://www.suomifutis.com/2026/12/psg-valmistelee-jattipommia-tahtipelaajasta-yli-100-miljoonan-euron-kauppa/",
+      "timestamp": 1798353744
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Enzo Maresca vihjasi mahdollisesta muutoksesta Manchester Cityn maalivahtiosastolla",
+      "url": "https://www.valioliiga.com/2026/12/27/enzo-maresca-vihjasi-mahdollisesta-muutoksesta-manchester-cityn-maalivahtiosastolla/",
+      "timestamp": 1798352133
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Real Madridin superlupaus voi suunnata toiseen La Liga -seuraan jo tammikuussa",
+      "url": "https://www.laliiga.com/2026/12/27/real-madridin-superlupaus-voi-suunnata-toiseen-la-liga-seuraan-jo-tammikuussa/",
+      "timestamp": 1798350519
+    },
     {
       "site": "SuomiKiekko",
       "title": "Nuorten Leijonien tähdet liekeissä! Ruotsi koki ruman löylytyksen MM-kisoissa",
