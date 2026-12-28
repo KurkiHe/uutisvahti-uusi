@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:01:51.179916+00:00",
+  "updated": "2026-12-28T09:40:09.326728+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,150 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiUrheilu",
+      "title": "Frida Karlsson tylytti Holmenkollenin muutosta: ”Kaikki kärsivät krapulasta”",
+      "url": "https://www.suomiurheilu.com/2026/12/frida-karlsson-tylytti-holmenkollenin-muutosta-kaikki-karsivat-krapulasta/",
+      "timestamp": 1798449899
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liigan alkukauden topit ja flopit: suurimmasta yllättäjästä ei kahta sanaa",
+      "url": "https://www.suomikiekko.com/2026/12/liigan-alkukauden-topit-ja-flopit-suurimmasta-yllattajasta-ei-kahta-sanaa/",
+      "timestamp": 1798449480
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Fantasy Premier League: GW 18 – seuraa tätä puolustusta tarkasti",
+      "url": "https://www.valioliiga.com/2026/12/28/fantasy-premier-league-gw-18-seuraa-tata-puolustusta-tarkasti/",
+      "timestamp": 1798449428
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Retrotyyliä NBA-kentille – Jarrett Allen pelasi Conversen klassikkokengissä",
+      "url": "https://www.suomikoris.com/2026/12/28/retrotyylia-nba-kentille-jarrett-allen-pelasi-conversen-klassikkokengissa/",
+      "timestamp": 1798449003
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Lehti: Real Madrid -peluri haluaa AC Milaniin – siirto jo tammikuussa?",
+      "url": "https://www.laliiga.com/2026/12/28/lehti-real-madrid-peluri-haluaa-ac-milaniin-siirto-jo-tammikuussa/",
+      "timestamp": 1798448767
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Historiallinen mäkiviikko alkaa tänään – suomalaisnaisilta odotetaan kovia tuloksia",
+      "url": "https://www.suomiurheilu.com/2026/12/historiallinen-makiviikko-alkaa-tanaan-suomalaisnaisilta-odotetaan-kovia-tuloksia/",
+      "timestamp": 1798448048
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Inter suunnittelee jättikaappausta Manchester Citystä",
+      "url": "https://www.valioliiga.com/2026/12/28/inter-suunnittelee-jattikaappausta-manchester-citysta/",
+      "timestamp": 1798447836
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Tenniksen uusi kausi alkaa rytinällä – miljoonat dollarit pelissä",
+      "url": "https://www.suomitennis.com/2026/12/28/tenniksen-uusi-kausi-alkaa-rytinalla-miljoonat-dollarit-pelissa/",
+      "timestamp": 1798447752
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liiga-seura pisti Leijonien MM-mitalistin ulos",
+      "url": "https://www.leijonat.com/2026/12/28/liiga-seura-pisti-leijonien-mm-mitalistin-ulos/",
+      "timestamp": 1798446368
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liiga-jumbo luopuu varakapteenistaan",
+      "url": "https://www.suomikiekko.com/2026/12/liiga-jumbo-luopuu-varakapteenistaan/",
+      "timestamp": 1798445937
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Michael Carrick ehdokkaana Valioliiga-seuran päävalmentajaksi",
+      "url": "https://www.valioliiga.com/2026/12/28/michael-carrick-ehdokkaana-valioliiga-seuran-paavalmentajaksi/",
+      "timestamp": 1798445618
+    },
+    {
+      "site": "Leijonat",
+      "title": "Oliver Suvannolta mykistävä temppu MM-kisoissa",
+      "url": "https://www.leijonat.com/2026/12/28/oliver-suvannolta-mykistava-temppu-mm-kisoissa/",
+      "timestamp": 1798445013
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "IS: Sonja Leinamo on tahkonnut alkukauden aikana jo 34 200 euroa – ”Helpommankin duunin löytäisi”",
+      "url": "https://www.suomiurheilu.com/2026/12/is-sonja-leinamo-on-tahkonnut-alkukauden-aikana-jo-34-200-euroa-helpommankin-duunin-loytaisi/",
+      "timestamp": 1798444980
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Oliver Suvannosta julki posketon MM-tilasto",
+      "url": "https://www.suomikiekko.com/2026/12/oliver-suvannosta-julki-posketon-mm-tilasto/",
+      "timestamp": 1798444606
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "The Athleticilta jättiskenaario: Sidney Crosby ja Jevgeni Malkin samaan NHL-huippuseuraan",
+      "url": "https://www.nhlsuomi.com/2026/12/28/the-athleticilta-jattiskenaario-sidney-crosby-ja-jevgeni-malkin-samaan-nhl-huippuseuraan/",
+      "timestamp": 1798444173
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Kevin de Bruynen siirto viittä vaille valmis",
+      "url": "https://www.suomifutis.com/2026/12/kevin-de-bruynen-siirto-viitta-vaille-valmis/",
+      "timestamp": 1798443446
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Tuomas Iisalo ihastuttaa yhdysvaltalaisia mediataidoillaan – tulokset puhuvat myös puolestaan",
+      "url": "https://www.suomikoris.com/2026/12/28/tuomas-iisalo-ihastuttaa-yhdysvaltalaisia-mediataidoillaan-tulokset-puhuvat-myos-puolestaan/",
+      "timestamp": 1798442537
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Päästetty maali toisensa perään – Arsenalin puolustus vuotaa kuin seula",
+      "url": "https://www.valioliiga.com/2026/12/28/paastetty-maali-toisensa-peraan-arsenalin-puolustus-vuotaa-kuin-seula/",
+      "timestamp": 1798438606
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Jääkö Marcus Rashford Manchester Unitediin, Mauricio Pochettino?",
+      "url": "https://www.valioliiga.com/2026/12/28/jaako-marcus-rashford-manchester-unitediin-mauricio-pochettino/",
+      "timestamp": 1798436756
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "NHL:ssä rysähti: Toronto potki päävalmentajan ulos – tässä korvaaja!",
+      "url": "https://www.suomikiekko.com/2026/12/nhlssa-rysahti-toronto-potki-paavalmentajan-ulos-tassa-korvaaja/",
+      "timestamp": 1798433585
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Nyt riitti! Toronto antoi potkut päävalmentajalleen – kokenut nimi tilalle",
+      "url": "https://www.nhlsuomi.com/2026/12/28/nyt-riitti-toronto-antoi-potkut-paavalmentajalleen-kokenut-nimi-tilalle/",
+      "timestamp": 1798433238
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Nuoret Leijonat jatkaa voittokulkuaan – ykkösketju takoo hurjia tehoja",
+      "url": "https://www.suomikiekko.com/2026/12/nuoret-leijonat-jatkaa-voittokulkuaan-ykkosketju-takoo-hurjia-tehoja/",
+      "timestamp": 1798430958
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuorten Leijonien ykkösnyrkki dominoi MM-kisoissa – voittokulku jatkuu",
+      "url": "https://www.leijonat.com/2026/12/28/nuorten-leijonien-ykkosnyrkki-dominoi-mm-kisoissa-voittokulku-jatkuu/",
+      "timestamp": 1798430630
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL-puolustajalle poikkeuksellinen vamma – joutui leikkaukseen",
+      "url": "https://www.nhlsuomi.com/2026/12/28/nhl-puolustajalle-poikkeuksellinen-vamma-joutui-leikkaukseen/",
+      "timestamp": 1798425382
+    },
     {
       "site": "NHLSuomi",
       "title": "Montrealille karmea takaisku – tähtikaksikko pitkälle sairauslomalle",
@@ -146,6 +290,12 @@
       "title": "Espanyol-pelaaja kertoi miksi hylkäsi Barcelonan tarjouksen",
       "url": "https://www.laliiga.com/2026/12/27/espanyol-pelaaja-kertoi-miksi-hylkasi-barcelonan-tarjouksen/",
       "timestamp": 1798401205
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Entinen Ruotsin mestari kuoli 36-vuotiaana harjoituksissa",
+      "url": "https://www.suomiurheilu.com/2026/12/entinen-ruotsin-mestari-kuoli-36-vuotiaana-harjoituksissa/",
+      "timestamp": 1798399080
     },
     {
       "site": "Leijonat",
