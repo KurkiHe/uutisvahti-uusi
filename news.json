@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:01:52.990919+00:00",
+  "updated": "2026-12-28T02:01:51.179916+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,42 @@
     }
   },
   "articles": [
+    {
+      "site": "NHLSuomi",
+      "title": "Montrealille karmea takaisku – tähtikaksikko pitkälle sairauslomalle",
+      "url": "https://www.nhlsuomi.com/2026/12/28/montrealille-karmea-takaisku-tahtikaksikko-pitkalle-sairauslomalle/",
+      "timestamp": 1798417850
+    },
+    {
+      "site": "Leijonat",
+      "title": "IS: Jori Lehterältä suoraa puhetta Liigasta – kommentoi myös HIFK:ta ja Olli Jokista",
+      "url": "https://www.leijonat.com/2026/12/28/is-jori-lehteralta-suoraa-puhetta-liigasta-kommentoi-myos-hifkta-ja-olli-jokista/",
+      "timestamp": 1798417800
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IS: Jori Lehterä kävi keskusteluja Liiga-seurojen kanssa – kertoo nyt ratkaisunsa taustoista",
+      "url": "https://www.suomikiekko.com/2026/12/is-jori-lehtera-kavi-keskusteluja-liiga-seurojen-kanssa-kertoo-nyt-ratkaisunsa-taustoista/",
+      "timestamp": 1798417500
+    },
+    {
+      "site": "Leijonat",
+      "title": "NHL-sopimus purettu – suomalaishyökkääjä siirtyy uuteen seuraan",
+      "url": "https://www.leijonat.com/2026/12/28/nhl-sopimus-purettu-suomalaishyokkaaja-siirtyy-uuteen-seuraan/",
+      "timestamp": 1798414073
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Suomalaispelaajan NHL-sopimus purettiin – tässä uusi joukkue",
+      "url": "https://www.nhlsuomi.com/2026/12/28/suomalaispelaajan-nhl-sopimus-purettiin-tassa-uusi-joukkue/",
+      "timestamp": 1798413794
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Suomalaishyökkääjän NHL-sopimus purettiin – uusi seura selvisi nopeasti",
+      "url": "https://www.suomikiekko.com/2026/12/suomalaishyokkaajan-nhl-sopimus-purettiin-uusi-seura-selvisi-nopeasti/",
+      "timestamp": 1798413548
+    },
     {
       "site": "Valioliiga",
       "title": "Romano: Man United ihastunut Englannin maajoukkuemieheen – Liverpoolilla valttikortti",
