@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:40:09.326728+00:00",
+  "updated": "2026-12-28T20:20:34.687431+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,276 @@
     }
   },
   "articles": [
+    {
+      "site": "Bundesliiga",
+      "title": "Bayern München valioliigatähtien perässä – tämä on tilanne",
+      "url": "https://www.bundesliiga.com/2026/12/28/bayern-munchen-valioliigatahtien-perassa-tama-on-tilanne/",
+      "timestamp": 1798487317
+    },
+    {
+      "site": "Leijonat",
+      "title": "Olli Jokinen hämmästyi 17-vuotiaasta superlupauksesta – vertaa Aleksander Barkoviin",
+      "url": "https://www.leijonat.com/2026/12/28/olli-jokinen-hammastyi-17-vuotiaasta-superlupauksesta-vertaa-aleksander-barkoviin/",
+      "timestamp": 1798487100
+    },
+    {
+      "site": "Valioliiga",
+      "title": "BBC: Manchester United on luopumassa pelaajastaan",
+      "url": "https://www.valioliiga.com/2026/12/28/bbc-manchester-united-on-luopumassa-pelaajastaan/",
+      "timestamp": 1798485768
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Ukrainan mestari menehtyi taistellessaan kotimaansa puolesta",
+      "url": "https://www.suomiurheilu.com/2026/12/ukrainan-mestari-menehtyi-taistellessaan-kotimaansa-puolesta/",
+      "timestamp": 1798485165
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Kalle Palanderin mitta täyttyi – antaa nyt kovaa palautetta",
+      "url": "https://www.suomiurheilu.com/2026/12/kalle-palanderin-mitta-tayttyi-antaa-nyt-kovaa-palautetta/",
+      "timestamp": 1798484338
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Näkökulma: Näitä sääntöjä rikotaan jokaisessa Korisliiga-ottelussa eikä ketään kiinnosta",
+      "url": "https://www.suomikoris.com/2026/12/28/nakokulma-naita-saantoja-rikotaan-jokaisessa-korisliiga-ottelussa-eika-ketaan-kiinnosta/",
+      "timestamp": 1798482967
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Tommi Niemelä teki yllättävän paljastuksen Sveitsissä – HIFK-pesti vaarassa?",
+      "url": "https://www.suomikiekko.com/2026/12/tommi-niemela-teki-yllattavan-paljastuksen-sveitsissa-hifk-pesti-vaarassa/",
+      "timestamp": 1798482000
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Henry Pattenin uusi pelipari jakoi ilouutisen",
+      "url": "https://www.suomitennis.com/2026/12/28/henry-pattenin-uusi-pelipari-jakoi-ilouutisen/",
+      "timestamp": 1798480890
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaislupaus kamppaili vaikeassa mäessä – silti kelpo sijoitus",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaislupaus-kamppaili-vaikeassa-maessa-silti-kelpo-sijoitus/",
+      "timestamp": 1798480455
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Dallas kiinnitti entisen miljoonavahdin – edellisestä NHL-pelistä lähes kolme vuotta",
+      "url": "https://www.nhlsuomi.com/2026/12/28/dallas-kiinnitti-entisen-miljoonavahdin-edellisesta-nhl-pelista-lahes-kolme-vuotta/",
+      "timestamp": 1798478100
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Roberto De Zerbi paljasti: näin penkitetyn Omar Marmoushin kanssa nyt toimitaan",
+      "url": "https://www.valioliiga.com/2026/12/28/roberto-de-zerbi-paljasti-nain-penkitetyn-omar-marmoushin-kanssa-nyt-toimitaan/",
+      "timestamp": 1798478038
+    },
+    {
+      "site": "Leijonat",
+      "title": "Hannes Björninen tylytti Ilvestä – ratkaisu kolme sekuntia ennen loppua",
+      "url": "https://www.leijonat.com/2026/12/28/kultaleijona-teki-ilvekselle-karhunpalveluksen-kolme-sekuntia-kellossa/",
+      "timestamp": 1798477500
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Agentti: Siirtohuhujen kohteena ollut pelaaja jää Barcelonaan",
+      "url": "https://www.laliiga.com/2026/12/28/agentti-siirtohuhujen-kohteena-ollut-pelaaja-jaa-barcelonaan/",
+      "timestamp": 1798477372
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Suomen maajoukkuetähden peli loppui hallin evakuointiin – mellakka jatkui kaduilla",
+      "url": "https://www.suomikoris.com/2026/12/28/suomen-maajoukkuetahden-peli-loppui-hallin-evakuointiin-mellakka-jatkui-kaduilla/",
+      "timestamp": 1798476425
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Virallista: Alex Ramula siirtyy Jalkapalloliigaan – ”Kyseessä on nuori ja erittäin kehityskelpoinen maalivahti”",
+      "url": "https://www.suomifutis.com/2026/12/virallista-alex-ramula-siirtyy-jalkapalloliigaan-kyseessa-on-nuori-ja-erittain-kehityskelpoinen-maalivahti/",
+      "timestamp": 1798475181
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Norjalle jälleen kova takaisku – toinenkin hiihtotähti sivuun Tour de Skiltä",
+      "url": "https://www.suomiurheilu.com/2026/12/norjalle-jalleen-kova-takaisku-toinenkin-hiihtotahti-sivuun-tour-de-skilta/",
+      "timestamp": 1798474840
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "MTV: Ilveksen pelaaja siirtyy ulkomaille",
+      "url": "https://www.suomifutis.com/2026/12/mtv-ilveksen-pelaaja-siirtyy-ulkomaille/",
+      "timestamp": 1798474303
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Jim Hiller sai potkut – Toronto-pomosta paljastui nyt kiusallinen tieto",
+      "url": "https://www.nhlsuomi.com/2026/12/28/jim-hiller-sai-potkut-toronto-pomosta-paljastui-kiusallinen-tieto/",
+      "timestamp": 1798473900
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "HJK:sta tuttu maalitykki löysi uuden seuran",
+      "url": "https://www.suomifutis.com/2026/12/hjksta-tuttu-maalitykki-loysi-uuden-seuran/",
+      "timestamp": 1798473423
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Tapparan omistajat avasivat suunsa – Liiga-kapinasta kova väite",
+      "url": "https://www.suomikiekko.com/2026/12/tapparan-omistajat-avasivat-suunsa-liiga-kapinasta-kova-vaite/",
+      "timestamp": 1798473000
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Marca: Atlético etsii uutta laitapuolustajaa – tässä ykkösvaihtoehto",
+      "url": "https://www.laliiga.com/2026/12/28/marca-atletico-etsii-uutta-laitapuolustajaa-tassa-ykkosvaihtoehto/",
+      "timestamp": 1798472281
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Urheilujohtaja Real Madridin lainapelaajasta: ”Meidän on vakuutettava hänet jäämään tänne”",
+      "url": "https://www.laliiga.com/2026/12/28/urheilujohtaja-real-madridin-lainapelaajasta-meidan-on-vakuutettava-hanet-jaamaan-tanne/",
+      "timestamp": 1798467525
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Petteri Sihvoselta armoton viesti Liigan kapinaseuroille – ”Poistukaa lajista”",
+      "url": "https://www.suomikiekko.com/2026/12/petteri-sihvoselta-armoton-viesti-liigan-kapinaseuroille-poistukaa-lajista/",
+      "timestamp": 1798465800
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Vahvistaako Arsenal joukkuettaan siirtoikkunassa? Näin Mikel Arteta kommentoi",
+      "url": "https://www.valioliiga.com/2026/12/28/vahvistaako-arsenal-joukkuettaan-siirtoikkunassa-nain-mikel-arteta-kommentoi/",
+      "timestamp": 1798464681
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Miro Heiskasen kohtelusta nousi kohu – ”Saisin kuuden kuukauden toimitsijakiellon”",
+      "url": "https://www.nhlsuomi.com/2026/12/28/miro-heiskasen-kohtelusta-nousi-kohu-poikkeuksellinen-kuitti-tuomareille/",
+      "timestamp": 1798464300
+    },
+    {
+      "site": "Leijonat",
+      "title": "Kanadasta kova arvio Suomen MM-tähdestä – ”Ilman epäilystäkään turnauksen paras”",
+      "url": "https://www.leijonat.com/2026/12/28/kanadasta-kova-arvio-suomen-mm-tahdesta-ilman-epailystakaan-turnauksen-paras/",
+      "timestamp": 1798464000
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Pitkä odotus on ohi – Gettomasa palaa kokoonpanoon!",
+      "url": "https://www.suomikoris.com/2026/12/28/pitka-odotus-on-ohi-gettomasa-palaa-kokoonpanoon/",
+      "timestamp": 1798462932
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Romano: Real Madridin superlupaus siirtymässä lainalle tammikuussa",
+      "url": "https://www.laliiga.com/2026/12/28/romano-real-madridin-superlupaus-siirtymassa-lainalle-tammikuussa/",
+      "timestamp": 1798462369
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Vinícius Júnior Barcelonaan? Näin espanjalaislehti jekutti jalkapallomaailmaa",
+      "url": "https://www.laliiga.com/2026/12/28/vinicius-junior-barcelonaan-nain-espanjalaislehti-jekutti-jalkapallomaailmaa/",
+      "timestamp": 1798461188
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Neuvottelut käynnissä – tässä Ipswichin ykkösvaihtoehto uudeksi valmentajakseen",
+      "url": "https://www.valioliiga.com/2026/12/28/neuvottelut-kaynnissa-tassa-ipswichin-ykkosvaihtoehto-uudeksi-valmentajakseen/",
+      "timestamp": 1798460393
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Wayne Rooney: Gianluigi Donnarumma pitäisi pudottaa penkille",
+      "url": "https://www.valioliiga.com/2026/12/28/wayne-rooney-gianluigi-donnarumma-pitaisi-pudottaa-penkille/",
+      "timestamp": 1798459092
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Suomalaisten kohtaaminen El Clasicossa lässähti – Mikael Jantusen hyvä vire pelasti",
+      "url": "https://www.suomikoris.com/2026/12/28/suomalaisten-kohtaaminen-el-clasicossa-lassahti-mikael-jantusen-hyva-vire-pelasti/",
+      "timestamp": 1798458258
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Real Madridissa kuohuu – José Mourinho tyrmäsi tähtilupauksen lähtöhaaveet",
+      "url": "https://www.suomifutis.com/2026/12/real-madridissa-kuohuu-jose-mourinho-tyrmasi-tahtilupauksen-lahtohaaveet/",
+      "timestamp": 1798458206
+    },
+    {
+      "site": "Leijonat",
+      "title": "Urheilucast: Liiga-kapinan kulisseissa kaksi seuraa vaihtoi puolta",
+      "url": "https://www.leijonat.com/2026/12/28/urheilucast-liiga-kapinan-kulisseissa-kaksi-seuraa-vaihtoi-puolta/",
+      "timestamp": 1798457700
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Thomas Frankin mielestä Arsenalin maali olisi pitänyt hylätä",
+      "url": "https://www.valioliiga.com/2026/12/28/thomas-frankin-mielesta-arsenalin-maali-olisi-pitanyt-hylata/",
+      "timestamp": 1798457023
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Urheilucast: Liiga-kapinassa piti olla kaksi muutakin seuraa – ”Livahti koko lanttulaatikko housuun”",
+      "url": "https://www.suomikiekko.com/2026/12/urheilucast-liiga-kapinassa-piti-olla-kaksi-muutakin-seuraa-livahti-koko-lanttulaatikko-housuun/",
+      "timestamp": 1798456706
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Cádizissa lainalla oleva hyökkääjä herättää kiinnostusta Real Madridissa",
+      "url": "https://www.laliiga.com/2026/12/28/cadizissa-lainalla-oleva-hyokkaaja-herattaa-kiinnostusta-real-madridissa/",
+      "timestamp": 1798456164
+    },
+    {
+      "site": "Leijonat",
+      "title": "Leijonien MM-mitalistille uusi Liiga-seura!",
+      "url": "https://www.leijonat.com/2026/12/28/leijonien-mm-mitalistille-uusi-liiga-seura/",
+      "timestamp": 1798456083
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Kim Nousiainen: uusi Liiga-seura!",
+      "url": "https://www.suomikiekko.com/2026/12/kim-nousiainen-uusi-liiga-seura/",
+      "timestamp": 1798455964
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Venla Lehtonen teki joulutauolla erilaisen ratkaisun – ei tullut Suomeen",
+      "url": "https://www.suomiurheilu.com/2026/12/venla-lehtonen-teki-joulutauolla-erilaisen-ratkaisun-ei-tullut-suomeen/",
+      "timestamp": 1798453740
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lähde: Man United kiinnostunut Juventuksen puolustajasta",
+      "url": "https://www.valioliiga.com/2026/12/28/lahde-man-united-kiinnostunut-juventuksen-puolustajasta/",
+      "timestamp": 1798453398
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Arsenal menetti pisteitä Valioliigassa – Arteta: ”Meidän on katsottava itseämme peiliin”",
+      "url": "https://www.valioliiga.com/2026/12/28/arsenal-menetti-pisteita-valioliigassa-arteta-meidan-on-katsottava-itseamme-peiliin/",
+      "timestamp": 1798452472
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Bayern München tarkkailee seuralegendansa poikaa",
+      "url": "https://www.bundesliiga.com/2026/12/28/bayern-munchen-tarkkailee-seuralegendansa-poikaa/",
+      "timestamp": 1798451762
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Romano: Kolme seuraa tiedustellut Amad Diallon tilannetta",
+      "url": "https://www.valioliiga.com/2026/12/28/romano-kolme-seuraa-tiedustellut-amad-diallon-tilannetta/",
+      "timestamp": 1798451288
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Athletic: Lisätietoja David Moyesin tilanteesta Evertonissa",
+      "url": "https://www.valioliiga.com/2026/12/28/athletic-lisatietoja-david-moyesin-tilanteesta-evertonissa/",
+      "timestamp": 1798450827
+    },
     {
       "site": "SuomiUrheilu",
       "title": "Frida Karlsson tylytti Holmenkollenin muutosta: ”Kaikki kärsivät krapulasta”",
