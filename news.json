@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:20:34.687431+00:00",
+  "updated": "2026-12-29T03:04:54.734018+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,18 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiFutis",
+      "title": "Brittisivusto: HJK on saamassa maalivahdin Englannista",
+      "url": "https://www.suomifutis.com/2026/12/brittisivusto-hjk-on-saamassa-maalivahdin-englannista/",
+      "timestamp": 1798493652
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Paine Endrickin myyntiin kasvaa Real Madridissa – yksi seura yrittää nyt lujaa",
+      "url": "https://www.laliiga.com/2026/12/28/paine-endrickin-myyntiin-kasvaa-real-madridissa-yksi-seura-yrittaa-nyt-lujaa/",
+      "timestamp": 1798490956
+    },
     {
       "site": "Bundesliiga",
       "title": "Bayern München valioliigatähtien perässä – tämä on tilanne",
