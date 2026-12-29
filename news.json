@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:25:47.819599+00:00",
+  "updated": "2026-12-29T23:53:40.068474+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,150 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Nuoret Leijonat taipui Yhdysvalloille – kohtalokas virhe ratkaisi ottelun",
+      "url": "https://www.suomikiekko.com/2026/12/nuoret-leijonat-taipui-yhdysvalloille-kohtalokas-virhe-ratkaisi-ottelun/",
+      "timestamp": 1798588259
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuorille Leijonille kirvelevä tappio! Kardinaalimunaus kävi kalliiksi",
+      "url": "https://www.leijonat.com/2026/12/30/nuorille-leijonille-kirveleva-tappio-kardinaalimunaus-kavi-kalliiksi/",
+      "timestamp": 1798587673
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Gianluigi Donnarumman korvaaja venyi huipputorjuntoihin ja piti nollapelin",
+      "url": "https://www.valioliiga.com/2026/12/30/gianluigi-donnarumman-korvaaja-venyi-huipputorjuntoihin-ja-piti-nollapelin/",
+      "timestamp": 1798583826
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Draymond Green jyrähti treidistään – molemmille seuroille sataa kritiikkiä",
+      "url": "https://www.suomikoris.com/2026/12/30/draymond-green-jyrahti-treidistaan-molemmille-joukkueille-sataa-kritiikkia/",
+      "timestamp": 1798582237
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Hull Cityn muuri murtui Yorkshiren derbyssä – Leeds iski taululle historialliset lukemat",
+      "url": "https://www.valioliiga.com/2026/12/30/hull-cityn-muuri-murtui-yorkshire-derbyssa-leeds-iski-taululle-historialliset-lukemat/",
+      "timestamp": 1798582019
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Omar Marmoush näytti Roberto De Zerbille ”närhen munat” – tai ainakin melkein",
+      "url": "https://www.valioliiga.com/2026/12/30/omar-marmoush-naytti-roberto-de-zerbille-narhen-munat-tai-ainakin-melkein/",
+      "timestamp": 1798581841
+    },
+    {
+      "site": "Leijonat",
+      "title": "Lukon ex-kapteeni suuntaa KHL:ään",
+      "url": "https://www.leijonat.com/2026/12/29/lukon-ex-kapteeni-suuntaa-khlaan/",
+      "timestamp": 1798580461
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Suomalaispelaajan manageri rauhoittelee myyntihuhuja",
+      "url": "https://www.suomifutis.com/2026/12/suomalaispelaajan-manageri-rauhoittelee-myyntihuhuja/",
+      "timestamp": 1798579318
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "FM: Kevin De Bruynen siirtokuvioihin uusi käänne",
+      "url": "https://www.suomifutis.com/2026/12/fm-kevin-de-bruynen-siirtokuvioihin-uusi-kaanne/",
+      "timestamp": 1798578505
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Juuso Hahl: Jokereiden sairaslistan kanssa tapahtunut kömmähdys",
+      "url": "https://www.suomikiekko.com/2026/12/juuso-hahl-jokereiden-sairaslistan-kanssa-tapahtunut-kommahdys/",
+      "timestamp": 1798577052
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Nyt kajahti Lontoosta: Crystal Palace tavoittelee Turkin maajoukkuehyökkääjää",
+      "url": "https://www.valioliiga.com/2026/12/29/nyt-kajahti-lontoosta-crystal-palace-tavoittelee-turkin-maajoukkuehyokkaajaa/",
+      "timestamp": 1798576963
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Markus Hännikäinen paljastaa: näin Jokereiden joukkueessa on käsitelty uutista uudesta kiekkosarjasta",
+      "url": "https://www.suomikiekko.com/2026/12/markus-hannikainen-paljastaa-nain-jokereiden-joukkueessa-on-kasitelty-uutista-uudesta-kiekkosarjasta/",
+      "timestamp": 1798576811
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "18-vuotias komeetta tekee hurjaa nousua – uusi suosikki NBA:n ykkösvaraukseksi",
+      "url": "https://www.suomikoris.com/2026/12/29/18-vuotias-komeetta-tekee-hurjaa-nousua-uusi-suosikki-nban-ykkosvaraukseksi/",
+      "timestamp": 1798575422
+    },
+    {
+      "site": "Leijonat",
+      "title": "Kapinaseurat vastasivat Liigan tiedotteeseen – sopu on vielä kaukana",
+      "url": "https://www.leijonat.com/2026/12/29/kapinaseurat-vastasivat-liigan-tiedotteeseen-sopu-on-viela-kaukana/",
+      "timestamp": 1798574684
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "SuomiFutiksen tiedot: Nigerian maajoukkuepaikkaa havitteleva puolustaja tulossa Suomeen",
+      "url": "https://www.suomifutis.com/2026/12/suomifutiksen-tiedot-nigerian-maajoukkuepaikkaa-havitteleva-puolustaja-tulossa-suomeen/",
+      "timestamp": 1798573828
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liigan kapinallisseurat: kaikki on sovittavissa yhdellä ehdolla",
+      "url": "https://www.suomikiekko.com/2026/12/liigan-kapinallisseuroilta-painava-tiedote-kaikki-on-sovittavissa-yhdella-ehdolla/",
+      "timestamp": 1798573079
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liiga ja kapinaseurat istuivat neuvottelupöytään – tässä on lopputulos",
+      "url": "https://www.leijonat.com/2026/12/29/liiga-ja-kapinaseurat-istuivat-neuvottelupoytaan-tassa-on-lopputulos/",
+      "timestamp": 1798572069
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liigalta painava linjaus putoamisesta – yhteistä tiedotetta ei saatu aikaan",
+      "url": "https://www.suomikiekko.com/2026/12/liigalta-painava-linjaus-putoamisesta-yhteista-tiedotetta-ei-saatu-aikaan/",
+      "timestamp": 1798571450
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Oliver Antman saamassa lähdöt Belgiasta tammikuussa",
+      "url": "https://www.suomifutis.com/2026/12/oliver-antman-saamassa-lahdot-belgiasta-tammikuussa/",
+      "timestamp": 1798571112
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Raju kaatuminen mäkiviikolla – hyppääjä kuljetettiin sairaalaan",
+      "url": "https://www.suomiurheilu.com/2026/12/raju-kaatuminen-makiviikolla-hyppaaja-kuljetettiin-sairaalaan/",
+      "timestamp": 1798570680
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "NBA:ssa jysähti jättikauppa! Warriors kauppasi seuraikoninsa – sai tilalle Anthony Davisin",
+      "url": "https://www.suomikoris.com/2026/12/29/nbassa-jysahti-jattikauppa-warriors-kauppasi-seuraikoninsa-sai-tilalle-anthony-davisin/",
+      "timestamp": 1798570605
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lehti: Real Madrid löi hintalapun puolustajalleen – Liverpool ja Chelsea kiinnostuneita",
+      "url": "https://www.valioliiga.com/2026/12/29/lehti-real-madrid-loi-hintalapun-puolustajalleen-liverpool-ja-chelsea-kiinnostuneita/",
+      "timestamp": 1798570547
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL-vahti eli kauhun hetkiä – sydänoireet iskivät päälle harjoituksissa",
+      "url": "https://www.nhlsuomi.com/2026/12/29/nhl-vahti-eli-kauhun-hetkia-sydanoireet-iskivat-paalle-harjoituksissa/",
+      "timestamp": 1798569424
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Toimittaja: Romelu Lukakun ura jatkumassa Espanjassa",
+      "url": "https://www.laliiga.com/2026/12/29/toimittaja-romelu-lukakun-ura-jatkumassa-espanjassa/",
+      "timestamp": 1798568935
+    },
     {
       "site": "Valioliiga",
       "title": "Leicester Cityssä historiaa tehnyt hyökkääjä räjäytti Nepalin futistalven isoimman siirtopommin",
@@ -14918,54 +15062,6 @@
       "title": "Haastattelu: Joel Mäntynen kertoi pääsystään Susijengiin",
       "url": "https://www.susijengi.com/haastattelu-joel-mantynen-kertoi-paasystaan-susijengiin/",
       "timestamp": 1794856693
-    },
-    {
-      "site": "Huuhkajat",
-      "title": "Saako Jacob Friis potkut? – Ari Lahti vastasi Ylelle",
-      "url": "https://www.huuhkajat.com/2026/11/saako-jacob-friis-potkut-ari-lahti-vastasi-ylelle/",
-      "timestamp": 1794832608
-    },
-    {
-      "site": "Susijengi",
-      "title": "Tältä näyttää Susijengin kokoonpano marraskuun jatkokarsintaotteluissa",
-      "url": "https://www.susijengi.com/talta-nayttaa-susijengin-kokoonpano-marraskuun-jatkokarsintaotteluissa/",
-      "timestamp": 1794828044
-    },
-    {
-      "site": "Huuhkajat",
-      "title": "Näin Jacob Friis kommentoi asemaansa Ylelle",
-      "url": "https://www.huuhkajat.com/2026/11/nain-jacob-friis-kommentoi-asemaansa-ylelle/",
-      "timestamp": 1794774444
-    },
-    {
-      "site": "Susijengi",
-      "title": "Susijengin vakionimi palaa vanhaan seuraansa – sopimus on todella lyhyt",
-      "url": "https://www.susijengi.com/susijengin-vakionimi-palaa-vanhaan-seuraansa-sopimus-on-todella-lyhyt/",
-      "timestamp": 1793891012
-    },
-    {
-      "site": "Susijengi",
-      "title": "Susijengin tilanne on hurja MM-karsinnoissa – jopa kymmenen avainpelaajaa sivussa",
-      "url": "https://www.susijengi.com/susijengin-tilanne-on-hurja-mm-karsinnoissa-jopa-kymmenen-avainpelaajaa-sivussa/",
-      "timestamp": 1793455902
-    },
-    {
-      "site": "Susijengi",
-      "title": "Pitkä odotus päättyy – kuukausia sivussa ollut Jacob Grandison siirtyy Ranskaan",
-      "url": "https://www.susijengi.com/pitka-odotus-paattyy-kuukausia-sivussa-ollut-jacob-grandison-siirtyy-ranskaan/",
-      "timestamp": 1790785522
-    },
-    {
-      "site": "Susijengi",
-      "title": "Susijengin vakionimi siirtyy Turkkiin sarjanousijan riveihin",
-      "url": "https://www.susijengi.com/susijengin-vakionimi-siirtyy-turkkiin-sarjanousijan-riveihin/",
-      "timestamp": 1789910604
-    },
-    {
-      "site": "Susijengi",
-      "title": "Jacob Grandisonin pitkä pelikielto päättyy – taustalla Susijengin lääkintätiimin virhe",
-      "url": "https://www.susijengi.com/jacob-grandisonin-pitka-pelikielto-paattyy-taustalla-susijengin-laakintatiimin-virhe/",
-      "timestamp": 1788420847
     }
   ]
 }
