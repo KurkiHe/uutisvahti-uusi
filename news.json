@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:52:22.228299+00:00",
+  "updated": "2026-12-29T18:25:47.819599+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,222 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Leicester Cityssä historiaa tehnyt hyökkääjä räjäytti Nepalin futistalven isoimman siirtopommin",
+      "url": "https://www.valioliiga.com/2026/12/29/leicester-cityssa-historiaa-tehnyt-hyokkaaja-rajaytti-nepalin-futistalven-isoimman-siirtopommin/",
+      "timestamp": 1798568746
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Toimittaja: La Ligan ex-maalikuningas haluaa palata Espanjaan",
+      "url": "https://www.laliiga.com/2026/12/29/toimittaja-la-ligan-ex-maalikuningas-haluaa-palata-espanjaan/",
+      "timestamp": 1798567313
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "MM-kisoissa ihastuttanut laituri jatkaa uraansa yllättävässä paikassa – siirtyy Nepaliin",
+      "url": "https://www.suomifutis.com/2026/12/mm-kisoissa-ihastuttanut-laituri-jatkaa-uraansa-yllattavassa-paikassa-siirtyy-nepaliin/",
+      "timestamp": 1798565900
+    },
+    {
+      "site": "LaLiiga",
+      "title": "AS: Antonio Rüdiger valmis jättämään Real Madridin",
+      "url": "https://www.laliiga.com/2026/12/29/as-antonio-rudiger-valmis-jattamaan-real-madridin/",
+      "timestamp": 1798565469
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Näkökulma: Jokereiden kantava voima löytyi yllättäen",
+      "url": "https://www.suomikiekko.com/2026/12/nakokulma-jokereiden-kantava-voima-loytyi-yllattaen/",
+      "timestamp": 1798565240
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Alisa Vainiolta potkut – nyt valinta vuoden valmentajaksi",
+      "url": "https://www.suomiurheilu.com/2026/12/alisa-vainiolta-potkut-nyt-valinta-vuoden-valmentajaksi/",
+      "timestamp": 1798564956
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Näkökulma: Liigan kapinaseurat yrittävät härskiä vedätystä",
+      "url": "https://www.suomikiekko.com/2026/12/nakokulma-liigan-kapinaseurat-yrittavat-harskia-vedatysta/",
+      "timestamp": 1798563750
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mauricio Pochettino kertoi miksei ole katsonut sarjataulukkoa muutamaan viikkoon",
+      "url": "https://www.valioliiga.com/2026/12/29/mauricio-pochettino-kertoi-miksei-ole-katsonut-sarjataulukkoa-muutamaan-viikkoon/",
+      "timestamp": 1798563539
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Bundesliiga-seuralta tiukka linjaus tähtipelaajansa kosiskelijoille",
+      "url": "https://www.bundesliiga.com/2026/12/29/bundesliiga-seuralta-tiukka-linja-tahtipelaajansa-kosiskelijoille/",
+      "timestamp": 1798563388
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Fanit epäilevät: Cristiano Ronaldo kyykytti entistä joukkuekaveriaan palkintogaalassa",
+      "url": "https://www.suomifutis.com/2026/12/fanit-epailevat-cristiano-ronaldo-kyykytti-entista-joukkuekaveriaan-palkintogaalassa/",
+      "timestamp": 1798562221
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Tottenham tähyää entistä Inter- ja PSG-tähteä riveihinsä – De Zerbiltä hyväksyntä",
+      "url": "https://www.valioliiga.com/2026/12/29/tottenham-tahyaa-entista-inter-ja-psg-tahtea-riveihinsa-de-zerbilta-hyvaksynta/",
+      "timestamp": 1798561718
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Tottenham saamassa kovan luokan tekijän – Man United jäi nuolemaan näppejään",
+      "url": "https://www.valioliiga.com/2026/12/29/tottenham-saamassa-kovan-luokan-tekijan-man-united-jai-nuolemaan-nappejaan/",
+      "timestamp": 1798561058
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Max Verstappenilta pysäyttävä paljastus – F1-ura oli lähellä päättyä",
+      "url": "https://www.suomiurheilu.com/2026/12/max-verstappenilta-pysayttava-paljastus-f1-ura-oli-lahella-paattya/",
+      "timestamp": 1798558746
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Manchester City -puolustajan voittama palkinto sai katsojat nauramaan – julmaa pilkkaa",
+      "url": "https://www.valioliiga.com/2026/12/29/manchester-city-puolustajan-voittama-palkinto-sai-katsojat-nauramaan-julmaa-pilkkaa/",
+      "timestamp": 1798558421
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Ex-Barcelona-hyökkääjä katosi viheriöiltä lähes neljäksi vuodeksi – satumainen paluu vireillä",
+      "url": "https://www.laliiga.com/2026/12/29/ex-barcelona-tahti-katosi-viherioilta-lahes-neljaksi-vuodeksi-satumainen-paluu-vireilla/",
+      "timestamp": 1798558213
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Wesley Fofana pyysi anteeksi – ”Ymmärrän nyt, että se oli virhe”",
+      "url": "https://www.valioliiga.com/2026/12/29/wesley-fofana-pyysi-anteeksi-ymmarran-nyt-etta-se-oli-virhe/",
+      "timestamp": 1798557522
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Toronton uusi päävalmentaja latasi heti karun arvion – ”Näyttää mahdottomalta”",
+      "url": "https://www.nhlsuomi.com/2026/12/29/toronton-uusi-paavalmentaja-latasi-heti-karun-arvion-nayttaa-mahdottomalta/",
+      "timestamp": 1798555500
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "JYPin Leevi Tukiainen rikkoi 47 vuotta vanhan Liiga-ennätyksen – käsittämätön lukema",
+      "url": "https://www.suomikiekko.com/2026/12/jypin-leevi-tukiainen-rikkoi-47-vuotta-vanhan-liiga-ennatyksen-kasittamaton-lukema/",
+      "timestamp": 1798555200
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Bayern Münchenin alkuvuodesta voi tulla poikkeuksellisen raskas",
+      "url": "https://www.bundesliiga.com/2026/12/29/bayern-munchenin-alkuvuodesta-voi-tulla-poikkeuksellisen-raskas/",
+      "timestamp": 1798554604
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Toimittaja: Alejandro Garnacho herättää kiinnostusta Italiassa",
+      "url": "https://www.valioliiga.com/2026/12/29/toimittaja-alejandro-garnacho-herattaa-kiinnostusta-italiassa/",
+      "timestamp": 1798553012
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Miksei Dejan Kulusevski pääse Tottenhamin avaukseen? Näin Roberto De Zerbi kommentoi",
+      "url": "https://www.valioliiga.com/2026/12/29/miksei-dejan-kulusevski-paase-tottenhamin-avaukseen-nain-roberto-de-zerbi-kommentoi/",
+      "timestamp": 1798551658
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuoria Leijonia odottaa melkoinen mörkö – entinen jenkkifutari jakaa MM-kisojen rajuimpia taklauksia",
+      "url": "https://www.leijonat.com/2026/12/29/nuoria-leijonia-odottaa-melkoinen-morko-entinen-jenkkifutari-jakaa-mm-kisojen-rajuimpia-taklauksia/",
+      "timestamp": 1798550100
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Ismo Lehkonen antoi Suomen MM-tähdelle osuvan lempinimen – ”Välittömästi ihan eri joukkue”",
+      "url": "https://www.suomikiekko.com/2026/12/ismo-lehkonen-antoi-nuorten-leijonien-tahdelle-uuden-lempinimen-varmaan-kaikille-tullut-selvaksi/",
+      "timestamp": 1798549500
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Tätä ei olla nähty NHL:ssä sitten Patrik Laineen – supertähti teki historiaa",
+      "url": "https://www.nhlsuomi.com/2026/12/29/tata-ei-olla-nahty-nhlssa-sitten-patrik-laineen-supertahti-teki-historiaa/",
+      "timestamp": 1798548300
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomalaislaskijan urakka päättyi lyhyeen maailmancupissa",
+      "url": "https://www.suomiurheilu.com/2026/12/suomalaislaskijan-urakka-paattyi-lyhyeen-maailmancupissa/",
+      "timestamp": 1798547745
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Napoli kiinnostunut Real Madridin nuorukaisesta",
+      "url": "https://www.laliiga.com/2026/12/29/napoli-kiinnostunut-real-madridin-nuorukaisesta/",
+      "timestamp": 1798547716
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Novak Djokovic jyrähti kuumasta puheenaiheesta – ”Lopettakaa tämä keskustelu”",
+      "url": "https://www.suomitennis.com/2026/12/29/novak-djokovic-jyrahti-kuumasta-puheenaiheesta-lopettakaa-tama-keskustelu/",
+      "timestamp": 1798547430
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Kuka on Suomen kaikkien aikojen paras keihäänheittäjä? Tilastot kertovat",
+      "url": "https://www.suomiurheilu.com/2026/12/kuka-on-suomen-kaikkien-aikojen-paras-keihaanheittaja-tilastot-kertovat/",
+      "timestamp": 1798546500
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Paul Pogba ei aio vielä luovuttaa – odottaa sopivaa tarjousta paluusta pelikentille",
+      "url": "https://www.suomifutis.com/2026/12/paul-pogba-ei-aio-viela-luovuttaa-odottaa-sopivaa-tarjousta-paluusta-pelikentille/",
+      "timestamp": 1798545965
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Gabriel Agbonlahor uskoo Viktor Gyökeresin lähtevän Arsenalista tammikuussa",
+      "url": "https://www.valioliiga.com/2026/12/29/gabriel-agbonlahor-uskoo-viktor-gyokeresin-lahtevan-arsenalista-tammikuussa/",
+      "timestamp": 1798545799
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Virallista: Real Madridin Thiago Pitarch siirtyy lainalle Racing Santanderiin",
+      "url": "https://www.laliiga.com/2026/12/29/virallista-real-madridin-thiago-pitarch-siirtyy-lainalle-racing-santanderiin/",
+      "timestamp": 1798544719
+    },
+    {
+      "site": "Leijonat",
+      "title": "MTV: HIFK:n Ilari Melartilta melkoinen avautuminen Liigasta",
+      "url": "https://www.leijonat.com/2026/12/29/mtv-hifkn-ilari-melartilta-melkoinen-avautuminen-liigasta/",
+      "timestamp": 1798544446
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Sky: Nottingham Forest haluaa Brasilian maajoukkuepelaajan",
+      "url": "https://www.valioliiga.com/2026/12/29/sky-nottingham-forest-haluaa-brasilian-maajoukkuepelaajan/",
+      "timestamp": 1798543952
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "MTV: Nyt puhuu Liigan kapinaseuran nimimies – ”Helvetin huolestunut”",
+      "url": "https://www.suomikiekko.com/2026/12/mtv-nyt-puhuu-liigan-kapinaseuran-nimimies-helvetin-huolestunut/",
+      "timestamp": 1798543791
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomen kaikkien aikojen pisimmät mäkihypyt – katso kymmenen kärki",
+      "url": "https://www.suomiurheilu.com/2026/12/suomen-kaikkien-aikojen-pisimmat-makihypyt-katso-kymmenen-karki/",
+      "timestamp": 1798542600
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Jarmo Kekäläisen Buffalolle karu uutinen – tähtihyökkääjän loukkaantumiskierre jatkuu",
+      "url": "https://www.nhlsuomi.com/2026/12/29/jarmo-kekalaisen-buffalolle-karu-uutinen-tahtihyokkaajan-loukkaantumiskierre-jatkuu/",
+      "timestamp": 1798541893
+    },
     {
       "site": "Valioliiga",
       "title": "Man Cityn tähtipelaaja pettynyt tilanteeseensa – valmis harkitsemaan siirtoa",
