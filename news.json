@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:04:54.734018+00:00",
+  "updated": "2026-12-29T10:52:22.228299+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,168 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Man Cityn tähtipelaaja pettynyt tilanteeseensa – valmis harkitsemaan siirtoa",
+      "url": "https://www.valioliiga.com/2026/12/29/man-cityn-tahtipelaaja-pettynyt-tilanteeseensa-valmis-harkitsemaan-siirtoa/",
+      "timestamp": 1798540447
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Barcelonan puheenjohtaja: ”Lamine Yamal pysyy Barcelonassa uransa loppuun asti”",
+      "url": "https://www.laliiga.com/2026/12/29/barcelonan-puheenjohtaja-lamine-yamal-pysyy-barcelonassa-uransa-loppuun-asti/",
+      "timestamp": 1798539104
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Maailman kauneimmaksi yleisurheilijaksi tituleerattu: Ero!",
+      "url": "https://www.suomiurheilu.com/2026/12/maailman-kauneimmaksi-yleisurheilijaksi-tituleerattu-ero/",
+      "timestamp": 1798538640
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Aaron Ramsey saamassa uuden työn – taustalla onnistunut valmennuspesti",
+      "url": "https://www.valioliiga.com/2026/12/29/aaron-ramsey-saamassa-uuden-tyon-taustalla-onnistunut-valmennuspesti/",
+      "timestamp": 1798538423
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Mikel Arteta jätti taas pelaajansa ulos kokoonpanosta: ”Tämä on äärimmäisen vaikeaa”",
+      "url": "https://www.valioliiga.com/2026/12/29/mikel-arteta-jatti-taas-pelaajansa-ulos-kokoonpanosta-tama-on-aarimmaisen-vaikeaa/",
+      "timestamp": 1798537830
+    },
+    {
+      "site": "Leijonat",
+      "title": "Kanada järjesti hurjan näytöksen nuorten MM-kisoissa – superketju takoi monsteritehot",
+      "url": "https://www.leijonat.com/2026/12/29/kanada-jarjesti-hurjan-naytoksen-nuorten-mm-kisoissa-superketju-takoi-monsteritehot/",
+      "timestamp": 1798537500
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Yle: Kainuulaisseura joutuu harjoittelemaan ulkona talvella – palloiluhalli purettiin",
+      "url": "https://www.suomifutis.com/2026/12/yle-kainuulaisseura-joutuu-harjoittelemaan-ulkona-talvella-palloiluhalli-purettiin/",
+      "timestamp": 1798537432
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Roberto De Zerbi: Brighton on mestarikandidaatti",
+      "url": "https://www.valioliiga.com/2026/12/29/roberto-de-zerbi-brighton-on-mestarikandidaatti/",
+      "timestamp": 1798536986
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liiga-seura nappasi lainavahvistuksen Tapparasta",
+      "url": "https://www.leijonat.com/2026/12/29/liiga-seura-nappasi-lainavahvistuksen-tapparasta/",
+      "timestamp": 1798536916
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Tapparan puolustaja toiseen Liiga-seuraan",
+      "url": "https://www.suomikiekko.com/2026/12/tapparan-puolustaja-toiseen-liiga-seuraan/",
+      "timestamp": 1798536719
+    },
+    {
+      "site": "Valioliiga",
+      "title": "João Pedron loukkaantumisesta uutta tietoa",
+      "url": "https://www.valioliiga.com/2026/12/29/joao-pedron-loukkaantumisesta-uutta-tietoa/",
+      "timestamp": 1798536271
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Tenniksen supertähdet joutuivat taipumaan – Six Kings Slamissa edessä kutkuttava finaali",
+      "url": "https://www.suomitennis.com/2026/12/29/tenniksen-supertahdet-joutuivat-taipumaan-six-kings-slamissa-edessa-kutkuttava-finaali/",
+      "timestamp": 1798534957
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Karjalainen: Kaisa Mäkäräinen valmentaa ex-huippuhiihtäjän tytärtä – tavoitteena nousta ammattilaiseksi",
+      "url": "https://www.suomiurheilu.com/2026/12/karjalainen-kaisa-makarainen-valmentaa-ex-huippuhiihtajan-tytarta-tavoitteena-nousta-ammattilaiseksi/",
+      "timestamp": 1798534915
+    },
+    {
+      "site": "Leijonat",
+      "title": "Nuorten Leijonien tähtihyökkääjä hurmaa – NHL-seurasta kajahti vahva arvio",
+      "url": "https://www.leijonat.com/2026/12/29/nuorten-leijonien-tahtihyokkaaja-hurmaa-nhl-seurasta-kajahti-vahva-arvio/",
+      "timestamp": 1798534492
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Marcos Llorente kehui Real Madridin tähtihyökkääjää: ”Hän on poikkeuksellinen pelaaja”",
+      "url": "https://www.laliiga.com/2026/12/29/marcos-llorente-kehui-real-madridin-tahtihyokkaajaa-han-on-poikkeuksellinen-pelaaja/",
+      "timestamp": 1798534483
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Suomen superlupaus loistaa nuorten MM-kisoissa – NHL-seurasta hurjia kehuja: ”Siinä hän on parhaimmillaan”",
+      "url": "https://www.suomikiekko.com/2026/12/suomen-superlupaus-loistaa-nuorten-mm-kisoissa-nhl-seurasta-hurjia-kehuja-siina-han-on-parhaimmillaan/",
+      "timestamp": 1798533900
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Nyt kiehahti! Erik Haula pudotti hanskat – ja tarjoili voittomaalin",
+      "url": "https://www.nhlsuomi.com/2026/12/29/nyt-kiehahti-erik-haula-pudotti-hanskat-ja-tarjoili-voittomaalin/",
+      "timestamp": 1798533872
+    },
+    {
+      "site": "Leijonat",
+      "title": "IS: Jukka Jalonen lyö jäitä VHS-huumaan – ”Jos nyt näin tylysti sanotaan”",
+      "url": "https://www.leijonat.com/2026/12/29/is-jukka-jalonen-lyo-jaita-vhs-huumaan-jos-nyt-nain-tylysti-sanotaan/",
+      "timestamp": 1798531359
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "IS: Jukka Jalonen näkee jo ison ongelman Nuorissa Leijonissa",
+      "url": "https://www.suomikiekko.com/2026/12/is-jukka-jalonen-nakee-jo-ison-ongelman-nuorissa-leijonissa/",
+      "timestamp": 1798531077
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Suomelle surkeita uutisia Tour de Skin alla – kaksi hiihtäjää sivuun!",
+      "url": "https://www.suomiurheilu.com/2026/12/suomelle-surkeita-uutisia-tour-de-skin-alla-kaksi-hiihtajaa-sivuun/",
+      "timestamp": 1798530972
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Tampa Baylle kaksi kovaa takaiskua – tähtihyökkääjä loukkaantui vaihtopenkillä",
+      "url": "https://www.nhlsuomi.com/2026/12/29/tampa-baylle-kaksi-kovaa-takaiskua-tahtihyokkaaja-loukkaantui-vaihtopenkilla/",
+      "timestamp": 1798530856
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "NBA:n kirjeenvaihtaja: Utah Jazz kuuntelee tarjouksia Lauri Markkasesta",
+      "url": "https://www.suomikoris.com/2026/12/29/nban-kirjeenvaihtaja-utah-jazz-kuuntelee-tarjouksia-lauri-markkasesta/",
+      "timestamp": 1798529263
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Roberto De Zerbi listasi tylysti kuusi asiaa, jotka puuttuvat Omar Marmoushin pelaamisesta",
+      "url": "https://www.valioliiga.com/2026/12/29/roberto-de-zerbi-listasi-tylysti-kuusi-asiaa-jotka-puuttuvat-omar-marmoushin-pelaamisesta/",
+      "timestamp": 1798525930
+    },
+    {
+      "site": "Leijonat",
+      "title": "Niilo Halosen uusi seura selvisi – korvaa toisen suomalaisvahdin",
+      "url": "https://www.leijonat.com/2026/12/29/niilo-halosen-uusi-seura-selvisi-korvaa-toisen-suomalaisvahdin/",
+      "timestamp": 1798525203
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Niilo Halonen löysi uuden seuran – toinen suomalaismaalivahti lähtee",
+      "url": "https://www.suomikiekko.com/2026/12/niilo-halonen-loysi-uuden-seuran-toinen-suomalaismaalivahti-lahtee/",
+      "timestamp": 1798524957
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Denver Nuggets teki ison päätöksen Demar DeRozanin kohdalla",
+      "url": "https://www.suomikoris.com/2026/12/29/denver-nuggets-teki-ison-paatoksen-demar-derozanin-kohdalla/",
+      "timestamp": 1798523391
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Lähde: Los Angeles Lakers tavoittelee kahta pelaajaa Chicago Bullsin rungosta",
+      "url": "https://www.suomikoris.com/2026/12/29/lahde-los-angeles-lakers-tavoittelee-kahta-pelaajaa-chicago-bullsin-rungosta/",
+      "timestamp": 1798521720
+    },
     {
       "site": "SuomiFutis",
       "title": "Brittisivusto: HJK on saamassa maalivahdin Englannista",
