@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:09:18.677951+00:00",
+  "updated": "2026-12-31T07:56:49.778000+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,30 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKiekko",
+      "title": "Tampa Bayn mitta täyttyi – Nikita Kutsherov ulos joukkueesta",
+      "url": "https://www.suomikiekko.com/2026/12/tampa-bayn-mitta-tayttyi-nikita-kutsherov-ulos-joukkueesta/",
+      "timestamp": 1798702769
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:ssä jättipommi – Nikita Kutsheroville lähtöpassit",
+      "url": "https://www.nhlsuomi.com/2026/12/31/nhlssa-jattipommi-nikita-kutsheroville-lahtopassit/",
+      "timestamp": 1798702601
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Unai Emery kyseenalaisti VARin toiminnan Liverpool-tappion jälkeen",
+      "url": "https://www.valioliiga.com/2026/12/31/unai-emery-kyseenalaisti-varin-toiminnan-liverpool-tappion-jalkeen/",
+      "timestamp": 1798701822
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Chelsean João Pedro on poikkeuksellisessa maalitahdissa",
+      "url": "https://www.valioliiga.com/2026/12/31/chelsean-joao-pedro-on-poikkeuksellisessa-maalitahdissa/",
+      "timestamp": 1798697815
+    },
     {
       "site": "SuomiKoris",
       "title": "Kotkassa keitti kunnolla yli! 54 virhettä ja kaksi ulosajoa",
@@ -15038,30 +15062,6 @@
       "title": "Therese Johaugin olympiahaaveelle kolaus – yksi asia mutkistaa suunnitelmia",
       "url": "https://www.suomiurheilu.com/2026/11/therese-johaugin-olympiahaaveelle-kolaus-yksi-asia-mutkistaa-suunnitelmia/",
       "timestamp": 1795514700
-    },
-    {
-      "site": "Leijonat",
-      "title": "Tapparan uusi hankinta lähtee – visiitti jäi 20 minuuttiin",
-      "url": "https://www.leijonat.com/2026/11/24/tapparan-uusi-hankinta-lahtee-visiitti-jai-20-minuuttiin/",
-      "timestamp": 1795514618
-    },
-    {
-      "site": "SuomiKiekko",
-      "title": "Tapparan hankinta jättää seuran: ”Minun ei tarvinnut miettiä hetkeäkään”",
-      "url": "https://www.suomikiekko.com/2026/11/tapparan-hankinta-jattaa-seuran-minun-ei-tarvinnut-miettia-hetkeakaan/",
-      "timestamp": 1795514377
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Toimittaja väittää: Mauricio Pochettinolla käytössä vain 50 miljoonaa puntaa talven siirtoikkunassa",
-      "url": "https://www.valioliiga.com/2026/11/24/toimittaja-vaittaa-mauricio-pochettinolla-kaytossa-vain-50-miljoonaa-puntaa-talven-siirtoikkunassa/",
-      "timestamp": 1795513614
-    },
-    {
-      "site": "Leijonat",
-      "title": "Liiga-mestari pian tarjolla – potkut uhkaavat",
-      "url": "https://www.leijonat.com/2026/11/24/liiga-mestari-pian-tarjolla-potkut-uhkaavat/",
-      "timestamp": 1795512660
     }
   ]
 }
