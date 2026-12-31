@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:12:39.120253+00:00",
+  "updated": "2026-12-31T21:52:43.379172+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,66 @@
     }
   },
   "articles": [
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:n kriisiseuran GM myönsi karun totuuden: ”Kannan siitä vastuun”",
+      "url": "https://www.nhlsuomi.com/2026/12/31/nhln-kriisiseuran-gm-myonsi-karun-totuuden-kannan-siita-vastuun/",
+      "timestamp": 1798751963
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Nikita Kutsherov uhmasi valmentajaansa – nyt puhuu Jon Cooper",
+      "url": "https://www.suomikiekko.com/2026/12/nikita-kutsherov-uhmasi-valmentajaansa-nyt-puhuu-jon-cooper/",
+      "timestamp": 1798746846
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Endrick loukkaantui vakavasti – siirtohaaveet kariutuivat",
+      "url": "https://www.laliiga.com/2026/12/31/endrick-loukkaantui-vakavasti-siirtohaaveet-kariutuivat/",
+      "timestamp": 1798746556
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Hintalappu 120 miljoonaa – Arsenal ja Chelsea kintereillä, myös Liverpool tarkkailee",
+      "url": "https://www.valioliiga.com/2026/12/31/hintalappu-120-miljoonaa-arsenal-ja-chelsea-kintereilla-myos-liverpool-tarkkailee/",
+      "timestamp": 1798743060
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:ssä kuohuu – Jon Cooper rikkoi hiljaisuuden Nikita Kutsherovista",
+      "url": "https://www.nhlsuomi.com/2026/12/31/nhlssa-kuohuu-jon-cooper-rikkoi-hiljaisuuden-nikita-kutsherovista/",
+      "timestamp": 1798742846
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "SJK solmi tärkeän jatkosopimuksen",
+      "url": "https://www.suomifutis.com/2026/12/sjk-solmi-tarkean-jatkosopimuksen/",
+      "timestamp": 1798741064
+    },
+    {
+      "site": "Leijonat",
+      "title": "Liigan kurinpito ei armahtanut – Kärpille ja JYPille takaiskut",
+      "url": "https://www.leijonat.com/2026/12/31/liigan-kurinpito-ei-armahtanut-karpille-ja-jypille-takaiskut/",
+      "timestamp": 1798738925
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Liigan kurinpito jyrähti: Kärpille ja JYPille pelikieltoja",
+      "url": "https://www.suomikiekko.com/2026/12/liigan-kurinpito-jyrahti-karpille-ja-jypille-pelikieltoja/",
+      "timestamp": 1798737633
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Romano: JJ Gabriel Real Madridiin",
+      "url": "https://www.laliiga.com/2026/12/31/romano-jj-gabiel-real-madridiin/",
+      "timestamp": 1798736678
+    },
+    {
+      "site": "Bundesliiga",
+      "title": "Bayer Leverkusenin nuoren pelaajan ympärillä jauhaa siirto­huhumylly",
+      "url": "https://www.bundesliiga.com/2026/12/31/bayer-leverkusenin-nuoren-pelaajan-ymparilla-jauhaa-siirtohuhumylly/",
+      "timestamp": 1798736562
+    },
     {
       "site": "Valioliiga",
       "title": "Liverpool-fanit voivat huokaista helpotuksesta – Bradley Barcolan loukkaantumisen syy selvisi",
@@ -15002,66 +15062,6 @@
       "title": "USA saa uudet miesten arvokisat – vain kaksi vuotta MM-kisojen jälkeen",
       "url": "https://www.suomifutis.com/2026/11/usa-saa-uudet-miesten-arvokisat-vain-kaksi-vuotta-mm-kisojen-jalkeen/",
       "timestamp": 1795546954
-    },
-    {
-      "site": "LaLiiga",
-      "title": "Frenkie de Jong nimesi Mestarien liigan suurimman voittajasuosikin",
-      "url": "https://www.laliiga.com/2026/11/24/frenkie-de-jong-nimesi-mestarien-liigan-suurimman-voittajasuosikin/",
-      "timestamp": 1795544833
-    },
-    {
-      "site": "NHLSuomi",
-      "title": "Detroitissa muhii taas jättitreidi – tähtipuolustajan siirto toteutumassa lähipäivinä",
-      "url": "https://www.nhlsuomi.com/2026/11/24/detroitissa-muhii-taas-jattitreidi-tahtipuolustajan-siirto-toteutumassa-lahipaivina/",
-      "timestamp": 1795544100
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Englannissa ensimmäinen katsomosulku – seura joutui pyytämään faneilta käytöstapoja",
-      "url": "https://www.valioliiga.com/2026/11/24/englannissa-ensimmainen-katsomosulku-seura-joutui-pyytamaan-faneilta-kaytostapoja/",
-      "timestamp": 1795543568
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Jamie Carragherilta suorat sanat: Chelsean on turha haaveilla menestyksestä ilman tätä hankintaa",
-      "url": "https://www.valioliiga.com/2026/11/24/jamie-carragherilta-suorat-sanat-chelsean-on-turha-haaveilla-menestyksesta-ilman-tata-hankintaa/",
-      "timestamp": 1795543009
-    },
-    {
-      "site": "SuomiFutis",
-      "title": "Luis Enrique kehui Euroopan kovavireisintä hyökkääjää – otti kantaa myös PSG:n siirtohuhuihin",
-      "url": "https://www.suomifutis.com/2026/11/luis-enrique-kehui-euroopan-kovavireisinta-hyokkaajaa-otti-kantaa-myos-psgn-siirtohuhuihin/",
-      "timestamp": 1795542532
-    },
-    {
-      "site": "Valioliiga",
-      "title": "BBC: Toppari harkitsee jättävänsä Man Unitedin tammikuussa",
-      "url": "https://www.valioliiga.com/2026/11/24/bbc-toppari-harkitsee-jattavansa-man-unitedin-tammikuussa/",
-      "timestamp": 1795540258
-    },
-    {
-      "site": "NHLSuomi",
-      "title": "Juuse Saros nimesi Nashvillen puuttuvan palasen – nosti esiin suomalaisen NHL-tähden: ”Jokainen haluaisi”",
-      "url": "https://www.nhlsuomi.com/2026/11/24/juuse-saros-nimesi-nashvillen-puuttuvan-palasen-nosti-esiin-suomalaisen-nhl-tahden-jokainen-haluaisi/",
-      "timestamp": 1795539900
-    },
-    {
-      "site": "SuomiUrheilu",
-      "title": "Nyt se varmistui – kolme venäläishiihtäjää kilpailee Rukalla",
-      "url": "https://www.suomiurheilu.com/2026/11/nyt-se-varmistui-kolme-venalaishiihtajaa-kilpailee-rukalla/",
-      "timestamp": 1795539796
-    },
-    {
-      "site": "Bundesliiga",
-      "title": "Borussia Dortmundin entisen huippulahjakkuuden ura katkeaa 29-vuotiaana",
-      "url": "https://www.bundesliiga.com/2026/11/24/borussia-dortmundin-entisen-huippulahjakkuuden-ura-katkeaa-29-vuotiaana/",
-      "timestamp": 1795539508
-    },
-    {
-      "site": "SuomiKiekko",
-      "title": "Tällä suomalaisella NHL-tähdellä on paras laukaus – Juuse Sarokselta yllättävä vastaus",
-      "url": "https://www.suomikiekko.com/2026/11/juuse-saros-paljastaa-talla-suomalaisella-nhl-tahdella-on-paras-laukaus-aliarvostettu/",
-      "timestamp": 1795538100
     }
   ]
 }
