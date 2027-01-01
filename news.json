@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:02:05.329839+00:00",
+  "updated": "2027-01-01T23:28:59.770122+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,60 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiKoris",
+      "title": "Real Madrid vahvistui 24-vuotiaalla NBA:n top 10 -varauksella",
+      "url": "https://www.suomikoris.com/2027/01/02/real-madrid-vahvistui-24-vuotiaalla-nban-top-10-varauksella/",
+      "timestamp": 1798845980
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Nyt tuli selvää jälkeä! Hurja Leeds jatkoi Evertonin kammottavaa putkea",
+      "url": "https://www.valioliiga.com/2027/01/01/nyt-tuli-selvaa-jalkea-hurja-leeds-jatkoi-evertonin-kammottavaa-putkea/",
+      "timestamp": 1798840480
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "NHL:ssä kuohuu – Jevgeni Malkin hyllytetty",
+      "url": "https://www.nhlsuomi.com/2027/01/01/nhlssa-kuohuu-jevgeni-malkin-hyllytetty/",
+      "timestamp": 1798837519
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Onko tässä Aston Villassa epäonnistuneen Alejandro Garnachon uusi joukkue?",
+      "url": "https://www.valioliiga.com/2027/01/01/onko-tassa-aston-villassa-epaonnistuneen-alejandro-garnachon-uusi-joukkue/",
+      "timestamp": 1798831538
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "United Cupissa jysähti heti jättiyllätys – hallitseva mestari kaatui",
+      "url": "https://www.suomitennis.com/2027/01/01/united-cupissa-jysahti-heti-jattiyllatys-hallitseva-mestari-kaatui/",
+      "timestamp": 1798830618
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Kolmen SM-kullan KuPS-pelaaja vaihtaa seuraa",
+      "url": "https://www.suomifutis.com/2027/01/kolmen-sm-kullan-kups-pelaaja-vaihtaa-seuraa/",
+      "timestamp": 1798830434
+    },
+    {
+      "site": "Valioliiga",
+      "title": "The Athletic: Valioliiga-seura hylkäsi kilpailijan tarjouksen avainpelaajasta",
+      "url": "https://www.valioliiga.com/2027/01/01/the-athletic-valioliiga-seura-hylkasi-kilpailijan-tarjouksen-avainpelaajasta/",
+      "timestamp": 1798828282
+    },
+    {
+      "site": "SuomiKoris",
+      "title": "Olivier Nkamhouan Barcelonassa valmentajapotkut – korvaajankaan alkukausi ei vakuuta",
+      "url": "https://www.suomikoris.com/2027/01/01/olivier-nkamhouan-barcelonassa-valmentajapotkut-korvaajankaan-alkukausi-ei-vakuuta/",
+      "timestamp": 1798827360
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "ESPN: NHL:n megatähti Carolinaan – suomalaiselle tulisi lähtö",
+      "url": "https://www.suomikiekko.com/2027/01/espn-nhln-megatahti-carolinaan-suomalaiselle-tulisi-lahto/",
+      "timestamp": 1798826700
+    },
     {
       "site": "NHLSuomi",
       "title": "ESPN: Nikita Kutsherov Carolinaan – suomalainen lähtisi toiseen suuntaan!",
@@ -15008,60 +15062,6 @@
       "title": "Kärpiltä rohkea veto – 17-vuotias huippulupaus debytoi suoraan ykkösketjussa",
       "url": "https://www.suomikiekko.com/2026/11/karpilta-rohkea-veto-17-vuotias-huippulupaus-debytoi-suoraan-ykkosketjussa/",
       "timestamp": 1795614342
-    },
-    {
-      "site": "SuomiUrheilu",
-      "title": "Venäjän paluu vaakalaudalla – mutta miksi IIHF toimii näin?",
-      "url": "https://www.suomiurheilu.com/2026/11/venajan-paluu-vaakalaudalla-mutta-miksi-iihf-toimii-nain/",
-      "timestamp": 1795613492
-    },
-    {
-      "site": "SuomiUrheilu",
-      "title": "IL: Reijo Jylhältä kova näkemys Ari Luusuasta – vertaa Iivo Niskaseen",
-      "url": "https://www.suomiurheilu.com/2026/11/il-reijo-jylhalta-kova-nakemys-ari-luusuasta-vertaa-iivo-niskaseen/",
-      "timestamp": 1795613400
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Raheem Sterlingille 12 kuukauden tuomio",
-      "url": "https://www.valioliiga.com/2026/11/25/raheem-sterlingille-12-kuukauden-tuomio/",
-      "timestamp": 1795611802
-    },
-    {
-      "site": "SuomiFutis",
-      "title": "Maaliviivateknologia teki tepposet Mestarien liigassa",
-      "url": "https://www.suomifutis.com/2026/11/maaliviivateknologia-teki-tepposet-mestarien-liigassa/",
-      "timestamp": 1795611319
-    },
-    {
-      "site": "NHLSuomi",
-      "title": "Toronto vihelsi pelin poikki – Sergei Bobrovski sivuun",
-      "url": "https://www.nhlsuomi.com/2026/11/25/toronto-vihelsi-pelin-poikki-sergei-bobrovski-sivuun/",
-      "timestamp": 1795610700
-    },
-    {
-      "site": "SuomiUrheilu",
-      "title": "Krista Pärmäkoski palaa Rukalle – nyt aivan uudessa roolissa",
-      "url": "https://www.suomiurheilu.com/2026/11/krista-parmakoski-palaa-rukalle-nyt-aivan-uudessa-roolissa/",
-      "timestamp": 1795610535
-    },
-    {
-      "site": "LaLiiga",
-      "title": "Näkökulma: Real Madridin supertähti heräsi – vanha Vinícius on palannut",
-      "url": "https://www.laliiga.com/2026/11/25/nakokulma-real-madridin-supertahti-herasi-vanha-vinicius-on-palannut/",
-      "timestamp": 1795610371
-    },
-    {
-      "site": "Leijonat",
-      "title": "Expressen: Liiga-seura haluaa eroon useista pelaajista – yksi nimi jo selvillä",
-      "url": "https://www.leijonat.com/2026/11/25/expressen-liigaa-seura-haluaa-eroon-useista-pelaajista-yksi-nimi-jo-selvilla/",
-      "timestamp": 1795609365
-    },
-    {
-      "site": "SuomiKiekko",
-      "title": "Lehtitieto: Liiga-seura ahdingossa – nyt monivuotinen luottopelaaja pistettiin myyntiin",
-      "url": "https://www.suomikiekko.com/2026/11/lehtitieto-liiga-seura-ahdingossa-nyt-monivuotinen-luottopelaaja-pistettiin-myyntiin/",
-      "timestamp": 1795608851
     }
   ]
 }
