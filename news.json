@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:52:43.379172+00:00",
+  "updated": "2027-01-01T02:20:20.755026+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,18 @@
     }
   },
   "articles": [
+    {
+      "site": "Leijonat",
+      "title": "Nuoret Leijonat päätti alkulohkon voittoon! Nyt kaikki riippuu Ruotsista",
+      "url": "https://www.leijonat.com/2027/01/01/nuoret-leijonat-paatti-alkulohkon-voittoon-nyt-kaikki-riippuu-ruotsista/",
+      "timestamp": 1798761612
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Nuoret Leijonat latoi hurjat lukemat MM-kisoissa!",
+      "url": "https://www.suomikiekko.com/2027/01/nuoret-leijonat-latoi-hurjat-lukemat-mm-kisoissa/",
+      "timestamp": 1798760460
+    },
     {
       "site": "NHLSuomi",
       "title": "NHL:n kriisiseuran GM myönsi karun totuuden: ”Kannan siitä vastuun”",
@@ -15050,18 +15062,6 @@
       "title": "Lamine Yamal sivuun Mestarien liigan ottelusta – näin Hansi Flick kommentoi",
       "url": "https://www.laliiga.com/2026/11/24/lamine-yamal-sivuun-mestarien-liigan-ottelusta-nain-hansi-flick-kommentoi/",
       "timestamp": 1795547655
-    },
-    {
-      "site": "SuomiKiekko",
-      "title": "Lukon hurja voittoputki katkesi murskatappioon – kaksi tähteä suihkuun",
-      "url": "https://www.suomikiekko.com/2026/11/lukon-hurja-voittoputki-katkesi-murskatappioon-kaksi-tahtea-suihkuun/",
-      "timestamp": 1795547408
-    },
-    {
-      "site": "SuomiFutis",
-      "title": "USA saa uudet miesten arvokisat – vain kaksi vuotta MM-kisojen jälkeen",
-      "url": "https://www.suomifutis.com/2026/11/usa-saa-uudet-miesten-arvokisat-vain-kaksi-vuotta-mm-kisojen-jalkeen/",
-      "timestamp": 1795546954
     }
   ]
 }
