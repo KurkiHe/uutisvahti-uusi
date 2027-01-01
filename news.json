@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:20:20.755026+00:00",
+  "updated": "2027-01-01T09:56:41.070046+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,60 @@
     }
   },
   "articles": [
+    {
+      "site": "Valioliiga",
+      "title": "Valioliigahyökkääjä kadonnut omille teilleen – ”En tiedä, missä hän on”",
+      "url": "https://www.valioliiga.com/2027/01/01/valioliigahyokkaaja-kadonnut-omille-teilleen-en-tieda-missa-han-on/",
+      "timestamp": 1798796996
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Näin JJ Gabriel kuvailee siirtoaan Real Madridiin",
+      "url": "https://www.laliiga.com/2027/01/01/nain-jj-gabriel-kuvailee-siirtoaan-real-madridiin/",
+      "timestamp": 1798796061
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Emil Liekari floppasi rajusti Tour de Skin avauksessa: ”Lähden menemään”",
+      "url": "https://www.suomiurheilu.com/2027/01/emil-liekari-floppasi-rajusti-tour-de-skin-avauksessa-lahden-menemaan/",
+      "timestamp": 1798794861
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Aryna Sabalenka teki kovan kaappauksen – Roger Federerin entinen valmentaja liittyy tiimiin",
+      "url": "https://www.suomitennis.com/2027/01/01/aryna-sabalenka-teki-kovan-kaappauksen-roger-federerin-entinen-valmentaja-liittyy-tiimiin/",
+      "timestamp": 1798794798
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Romano: Suurseura Alejandro Garnachon kintereillä – neuvottelut etenevät",
+      "url": "https://www.valioliiga.com/2027/01/01/romano-suurseura-alejandro-garnachon-kintereilla-neuvottelut-etenevat/",
+      "timestamp": 1798794269
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Nuorten Leijonien kohtalonottelun vastustaja selvisi – tässä on puolivälierien aikataulu!",
+      "url": "https://www.suomikiekko.com/2027/01/nuorten-leijonien-kohtalonottelun-vastustaja-selvisi-tassa-on-puolivalierien-aikataulu/",
+      "timestamp": 1798793382
+    },
+    {
+      "site": "Leijonat",
+      "title": "Tässä on Nuorten Leijonien kohtalonottelun vastustaja ja aikataulu!",
+      "url": "https://www.leijonat.com/2027/01/01/tassa-on-nuorten-leijonien-kohtalonottelun-vastustaja-ja-aikataulu/",
+      "timestamp": 1798791937
+    },
+    {
+      "site": "Valioliiga",
+      "title": "La Ligan maalitykki matkalla Valioliigaan? Everton teki ison tarjouksen",
+      "url": "https://www.valioliiga.com/2027/01/01/la-ligan-maalitykki-matkalla-valioliigaan-everton-teki-ison-tarjouksen/",
+      "timestamp": 1798786886
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Tour de Skin ohjelma tänään – tv-lähetykset, suomalaiset ja selostaja",
+      "url": "https://www.suomiurheilu.com/2027/01/tour-de-ski-tv-1-1-2027/",
+      "timestamp": 1798776900
+    },
     {
       "site": "Leijonat",
       "title": "Nuoret Leijonat päätti alkulohkon voittoon! Nyt kaikki riippuu Ruotsista",
@@ -15008,60 +15062,6 @@
       "title": "Voittomaali! Joel Pohjanpalon kuiva kausi Serie B:ssä on ohi",
       "url": "https://www.suomifutis.com/2026/11/voittomaali-joel-pohjanpalon-kuiva-kausi-serie-bssa-on-ohi/",
       "timestamp": 1795553718
-    },
-    {
-      "site": "SuomiFutis",
-      "title": "Huuhkajien Benjamin Källman viikoiksi sivuun pelikentiltä",
-      "url": "https://www.suomifutis.com/2026/11/huuhkajien-benjamin-kallman-viikoiksi-sivuun-pelikentilta/",
-      "timestamp": 1795553043
-    },
-    {
-      "site": "SuomiKoris",
-      "title": "Lähde: Barcelona aktivoituu pelaajamarkkinoilla – Olivier Nkamhoualle uusi kilpailija?",
-      "url": "https://www.suomikoris.com/2026/11/24/lahde-barcelona-aktivoituu-pelaajamarkkinoilla-olivier-nkamhoualle-uusi-kilpailija/",
-      "timestamp": 1795551714
-    },
-    {
-      "site": "SuomiFutis",
-      "title": "Bodø/Glimt nappasi tärkeät pisteet dramaattisella loppuhetkien maalilla",
-      "url": "https://www.suomifutis.com/2026/11/bodo-glimt-nappasi-tarkeat-pisteet-dramaattisella-loppuhetkien-maalilla/",
-      "timestamp": 1795551705
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Bruno Fernandes otti kantaa tulevaisuuteensa: ”Sitten voimme alkaa keskustella sopimuksesta”",
-      "url": "https://www.valioliiga.com/2026/11/24/bruno-fernandes-otti-kantaa-tulevaisuuteensa-sitten-voimme-alkaa-keskustella-sopimuksesta/",
-      "timestamp": 1795551657
-    },
-    {
-      "site": "SuomiKiekko",
-      "title": "Urheilucast: Paljastus Tapparan kulisseista – seura turvautui erikoiseen järjestelyyn",
-      "url": "https://www.suomikiekko.com/2026/11/urheilucast-paljastus-tapparan-kulisseista-seura-turvautui-erikoiseen-jarjestelyyn/",
-      "timestamp": 1795551300
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Aston Villalle jo kuudes peräkkäinen voitoton ottelu – ratkaisumaali herätti puhetta",
-      "url": "https://www.valioliiga.com/2026/11/24/aston-villalle-jo-kuudes-perakkainen-voitoton-ottelu-ratkaisumaali-heratti-puhetta/",
-      "timestamp": 1795549491
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Liverpoolille huonoja uutisia – kaksi avainpelaajaa loukkaantuneena",
-      "url": "https://www.valioliiga.com/2026/11/24/liverpoolille-huonoja-uutisia-kaksi-avainpelaajaa-loukkaantuneena/",
-      "timestamp": 1795548985
-    },
-    {
-      "site": "Leijonat",
-      "title": "Urheilucast: Raju paljastus Tapparan päävalmentajapotkuista – ”Noloa”",
-      "url": "https://www.leijonat.com/2026/11/24/urheilucast-raju-paljastus-tapparan-paavalmentajapotkuista-noloa/",
-      "timestamp": 1795548324
-    },
-    {
-      "site": "LaLiiga",
-      "title": "Lamine Yamal sivuun Mestarien liigan ottelusta – näin Hansi Flick kommentoi",
-      "url": "https://www.laliiga.com/2026/11/24/lamine-yamal-sivuun-mestarien-liigan-ottelusta-nain-hansi-flick-kommentoi/",
-      "timestamp": 1795547655
     }
   ]
 }
