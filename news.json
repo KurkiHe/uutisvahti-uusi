@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:38:52.953071+00:00",
+  "updated": "2027-01-02T10:50:24.102316+00:00",
   "statuses": {
     "LaLiiga": {
       "ok": true,
@@ -63,6 +63,144 @@
     }
   },
   "articles": [
+    {
+      "site": "SuomiFutis",
+      "title": "Hollannin liiga listasi historian tuhat suosituinta pelaajaa – suomalaisittain yllättävä tulos",
+      "url": "https://www.suomifutis.com/2027/01/hollannin-liiga-listasi-historian-tuhat-suosituinta-pelaajaa-suomalaisittain-yllattava-tulos/",
+      "timestamp": 1798886946
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Karut lukemat suomalaiselta olympiamitalistilta – asiantuntija huolestui",
+      "url": "https://www.suomiurheilu.com/2027/01/karut-lukemat-suomalaiselta-olympiamitalistilta-asiantuntija-huolestui/",
+      "timestamp": 1798886400
+    },
+    {
+      "site": "LaLiiga",
+      "title": "ESPN: Tämä pelaaja korvaa Real Madridista lainalle lähteneen Thiago Pitarchin",
+      "url": "https://www.laliiga.com/2027/01/02/espn-tama-pelaaja-korvaa-real-madridista-lainalle-lahteneen-thiago-pitarchin/",
+      "timestamp": 1798886299
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Jevgeni Malkin puuttui – nyt puhuu päävalmentaja",
+      "url": "https://www.nhlsuomi.com/2027/01/02/jevgeni-malkin-puuttui-nyt-puhuu-paavalmentaja/",
+      "timestamp": 1798885736
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Lauri Marjamäelle kova vahvistus – yli tuhannen NHL-ottelun Stanley Cup -mestari mukaan",
+      "url": "https://www.suomikiekko.com/2027/01/lauri-marjamaelle-kova-vahvistus-yli-tuhannen-nhl-ottelun-stanley-cup-mestari-mukaan/",
+      "timestamp": 1798885651
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Yli tuhannen NHL-ottelun Stanley Cup -mestari löysi uuden joukkueen – siirtyy Eurooppaan",
+      "url": "https://www.nhlsuomi.com/2027/01/02/yli-tuhannen-nhl-ottelun-stanley-cup-mestari-loysi-uuden-joukkueen-siirtyy-eurooppaan/",
+      "timestamp": 1798885340
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Karu paljastus Ristomatti Hakolalta – hiihtämisestä ei ole tullut mitään",
+      "url": "https://www.suomiurheilu.com/2027/01/karu-paljastus-ristomatti-hakolalta-hiihtamisesta-ei-ole-tullut-mitaan/",
+      "timestamp": 1798884600
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Näkökulma: Marcus Rashfordin lainaaminen tai myyminen tammikuussa olisi suorastaan typerää",
+      "url": "https://www.valioliiga.com/2027/01/02/nakokulma-marcus-rashfordin-lainaaminen-tai-myyminen-tammikuussa-olisi-suorastaan-typeraa/",
+      "timestamp": 1798884296
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Gael Monfils avautui elämänsä raskaimmista hetkistä – lähetti koskettavan viestin",
+      "url": "https://www.suomitennis.com/2027/01/02/gael-monfils-avautui-elamansa-raskaimmista-hetkista-lahetti-koskettavan-viestin/",
+      "timestamp": 1798883367
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Näitä kahta pelaajaa Atlético Madrid tarkkailee hyökkäykseensä",
+      "url": "https://www.laliiga.com/2027/01/02/naita-kahta-pelaajaa-atletico-madrid-tarkkailee-hyokkaykseensa/",
+      "timestamp": 1798883142
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Hiihtotähtien välit kuumenivat joulukuussa – nyt Tour de Skillä nähtiin melkoinen käänne",
+      "url": "https://www.suomiurheilu.com/2027/01/hiihtotahtien-valit-kuumenivat-joulukuussa-nyt-tour-de-skilla-nahtiin-melkoinen-kaanne/",
+      "timestamp": 1798880909
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Nikita Kutsherovin ympärillä kuohuu – nyt tapahtui uusi käänne",
+      "url": "https://www.suomikiekko.com/2027/01/nikita-kutsherovin-ymparilla-kuohuu-nyt-tapahtui-uusi-kaanne/",
+      "timestamp": 1798880525
+    },
+    {
+      "site": "SuomiTennis",
+      "title": "Otto Virtanen aloitti tenniskautensa vakuuttavasti – nyt edessä kova haaste",
+      "url": "https://www.suomitennis.com/2027/01/02/otto-virtanen-aloitti-tenniskautensa-vakuuttavasti-nyt-edessa-kova-haaste/",
+      "timestamp": 1798879696
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Nikita Kutsherovin tapauksessa uusi käänne – pelaajayhdistys ryhtyi toimiin",
+      "url": "https://www.nhlsuomi.com/2027/01/02/nikita-kutsherovin-tapauksessa-uusi-kaanne-pelaajayhdistys-ryhtyi-toimiin/",
+      "timestamp": 1798879597
+    },
+    {
+      "site": "SuomiFutis",
+      "title": "Teslan robotit pelasivat jalkapalloa, mutta tuhannet eivät usko sitä",
+      "url": "https://www.suomifutis.com/2027/01/teslan-robotit-pelasivat-jalkapalloa-mutta-tuhannet-eivat-usko-sita/",
+      "timestamp": 1798879133
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Aleksander Barkovilta hävytön rankkarimaali – suomalaisvahti jäi voimattomaksi",
+      "url": "https://www.nhlsuomi.com/2027/01/02/aleksander-barkovilta-havyton-rankkarimaali-suomalaisvahti-jai-voimattomaksi/",
+      "timestamp": 1798876279
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Kova tieto markkinoista: Manchester United hyötyi siitä, mitä Real Madridissa tapahtui",
+      "url": "https://www.valioliiga.com/2027/01/02/kova-tieto-markkinoista-manchester-united-hyotyi-siita-mita-real-madridissa-tapahtui/",
+      "timestamp": 1798874166
+    },
+    {
+      "site": "Leijonat",
+      "title": "Sopimus julki – kovavireisen Leijonat-hyökkääjän tulevaisuus ratkesi",
+      "url": "https://www.leijonat.com/2027/01/02/sopimus-julki-kovavireisen-leijonat-hyokkaajan-tulevaisuus-ratkesi/",
+      "timestamp": 1798872002
+    },
+    {
+      "site": "SuomiKiekko",
+      "title": "Suomen ex-NHL-hyökkääjä takoo maaleja Ruotsissa – solmi nyt uuden sopimuksen",
+      "url": "https://www.suomikiekko.com/2027/01/suomen-ex-nhl-hyokkaaja-takoo-maaleja-ruotsissa-solmi-nyt-uuden-sopimuksen/",
+      "timestamp": 1798871524
+    },
+    {
+      "site": "LaLiiga",
+      "title": "Iker Casillasilta lävähti hurja arvio Barcelonan seuraavasta supertähdestä",
+      "url": "https://www.laliiga.com/2027/01/02/iker-casillasilta-lavahti-hurja-arvio-barcelonan-seuraavasta-supertahdesta/",
+      "timestamp": 1798871012
+    },
+    {
+      "site": "NHLSuomi",
+      "title": "Vasta viisi ottelua Rangersissa – nyt miljoonien jatkosopimus kouraan",
+      "url": "https://www.nhlsuomi.com/2027/01/02/vasta-viisi-ottelua-rangersissa-nyt-miljoonien-jatkosopimus-kouraan/",
+      "timestamp": 1798869765
+    },
+    {
+      "site": "Valioliiga",
+      "title": "Lehdessä rajua tekstiä: Fulhamin puolisuomalainen hyökkääjä on ollut vuoden huonoimpia hankintoja",
+      "url": "https://www.valioliiga.com/2027/01/02/lehdessa-rajua-tekstia-fulhamin-puolisuomalainen-hyokkaaja-on-ollut-vuoden-huonoimpia-hankintoja/",
+      "timestamp": 1798866409
+    },
+    {
+      "site": "SuomiUrheilu",
+      "title": "Tour de Ski tänään 2.1.2027: 20 km yhteislähdöt – tv-lähetykset ja aikataulu",
+      "url": "https://www.suomiurheilu.com/2027/01/tour-de-ski-tv-2-1-2027/",
+      "timestamp": 1798863120
+    },
     {
       "site": "SuomiKoris",
       "title": "Real Madrid vahvistui 24-vuotiaalla NBA:n top 10 -varauksella",
@@ -14924,144 +15062,6 @@
       "title": "Lähde: Bruno Fernandes kahden suurseuran tutkassa",
       "url": "https://www.valioliiga.com/2026/11/25/lehti-kaksi-suurseuraa-bruno-fernandesin-perassa/",
       "timestamp": 1795626760
-    },
-    {
-      "site": "SuomiKiekko",
-      "title": "Florida Panthersille loistouutisia: kaksi hirmuvahvistusta palaa kokoonpanoon",
-      "url": "https://www.suomikiekko.com/2026/11/florida-panthersille-loistouutisia-kaksi-hirmuvahvistusta-palaa-kokoonpanoon/",
-      "timestamp": 1795626494
-    },
-    {
-      "site": "SuomiKoris",
-      "title": "Karhu Basketille massiivinen menetys – avainpelaaja siirtyy isommille kentille",
-      "url": "https://www.suomikoris.com/2026/11/25/karhu-basketille-massiivinen-menetys-avainpelaaja-siirtyy-isommille-kentille/",
-      "timestamp": 1795625029
-    },
-    {
-      "site": "SuomiUrheilu",
-      "title": "Aleksander Barkovin paluusta saatiin viimein vahvistus",
-      "url": "https://www.suomiurheilu.com/2026/11/aleksander-barkovin-paluusta-saatiin-viimein-vahvistus/",
-      "timestamp": 1795624351
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Bruno Fernandes Man Unitedin valmentajarumbasta: ”Tuntuu pahalta…”",
-      "url": "https://www.valioliiga.com/2026/11/25/bruno-fernandes-man-unitedin-valmentajarumbasta-tuntuu-pahalta/",
-      "timestamp": 1795623780
-    },
-    {
-      "site": "Leijonat",
-      "title": "Aleksander Barkov: odotus päättyy viimein!",
-      "url": "https://www.leijonat.com/2026/11/25/aleksander-barkov-odotus-paattyy-viimein/",
-      "timestamp": 1795623615
-    },
-    {
-      "site": "NHLSuomi",
-      "title": "Florida Panthersille kaksi jättivahvistusta!",
-      "url": "https://www.nhlsuomi.com/2026/11/25/florida-panthersille-kaksi-jattivahvistusta/",
-      "timestamp": 1795622949
-    },
-    {
-      "site": "SuomiFutis",
-      "title": "MLS-seura kunnioittaa kuollutta virtahepoa",
-      "url": "https://www.suomifutis.com/2026/11/mls-seura-kunnioittaa-kuollutta-virtahepoa/",
-      "timestamp": 1795622165
-    },
-    {
-      "site": "SuomiUrheilu",
-      "title": "Tuomas Sammelvuo palaa huippupestiin – paljasti heti syyn päätöksensä taustalla",
-      "url": "https://www.suomiurheilu.com/2026/11/tuomas-sammelvuo-palaa-huippupestiin-paljasti-heti-syyn-paatoksensa-taustalla/",
-      "timestamp": 1795621822
-    },
-    {
-      "site": "SuomiKiekko",
-      "title": "NHL:ssä alkoi huutokauppa! Detroit sai ruotsalaisriesastaan kovan tarjouksen",
-      "url": "https://www.suomikiekko.com/2026/11/nhlssa-alkoi-huutokauppa-detroit-sai-ruotsalaisriesastaan-kovan-tarjouksen/",
-      "timestamp": 1795621260
-    },
-    {
-      "site": "LaLiiga",
-      "title": "Nyt tuli hölmöiltyä! Barcelonan tähtipelaajalle kahden ottelun pelikielto",
-      "url": "https://www.laliiga.com/2026/11/25/nyt-tuli-holmoiltya-barcelonan-tahtipelaajalle-kahden-ottelun-pelikielto/",
-      "timestamp": 1795621244
-    },
-    {
-      "site": "SuomiTennis",
-      "title": "Otto Virtasen kaatama yhdysvaltalainen sai jättipalkinnon",
-      "url": "https://www.suomitennis.com/2026/11/25/otto-virtasen-kaatama-yhdysvaltalainen-sai-jattipalkinnon/",
-      "timestamp": 1795620900
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Maailmalla rakastettu jalkapalloikoni palaa Stamford Bridgelle: ”On todella erityinen tunne”",
-      "url": "https://www.valioliiga.com/2026/11/25/maailmalla-rakastettu-jalkapalloikoni-palaa-stamford-bridgelle-on-todella-erityinen-tunne/",
-      "timestamp": 1795618992
-    },
-    {
-      "site": "SuomiUrheilu",
-      "title": "YLE: Mika Poutala teki jyrkän linjauksen venäläishiihtäjistä",
-      "url": "https://www.suomiurheilu.com/2026/11/yle-mika-poutala-teki-jyrkan-linjauksen-venalaishiihtajista/",
-      "timestamp": 1795618118
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Ornstein: Newcastlen saudiomistajilta merkittävä peliliike",
-      "url": "https://www.valioliiga.com/2026/11/25/ornstein-newcastlen-saudiomistajilta-merkittava-peliliike/",
-      "timestamp": 1795617716
-    },
-    {
-      "site": "SuomiTennis",
-      "title": "IL: Otto Virtasen yrityksestä paljastui karu tieto – verovelat kasaantuivat",
-      "url": "https://www.suomitennis.com/2026/11/25/il-otto-virtasen-yrityksesta-paljastui-karu-tieto-verovelat-kasaantuivat/",
-      "timestamp": 1795617151
-    },
-    {
-      "site": "NHLSuomi",
-      "title": "Jättipaljastus NHL:n kuumimmasta siirtonappulasta! Detroit sai kovan tarjouksen",
-      "url": "https://www.nhlsuomi.com/2026/11/25/jattipaljastus-nhln-kuumimmasta-siirtonappulasta-detroit-sai-kovan-tarjouksen/",
-      "timestamp": 1795616684
-    },
-    {
-      "site": "Valioliiga",
-      "title": "Pep Guardiola puhui valmennusuransa jatkosta – ”Se on seuraava askeleeni”",
-      "url": "https://www.valioliiga.com/2026/11/25/pep-guardiola-puhui-valmennusuransa-jatkosta-se-on-seuraava-askeleeni/",
-      "timestamp": 1795616506
-    },
-    {
-      "site": "Leijonat",
-      "title": "Jukka Rautakorpi ei aikaillut – laittoi Tapparan ketjut heti uusiksi",
-      "url": "https://www.leijonat.com/2026/11/25/jukka-rautakorpi-ei-aikaillut-laittoi-tapparan-ketjut-heti-uusiksi/",
-      "timestamp": 1795615854
-    },
-    {
-      "site": "NHLSuomi",
-      "title": "Colorado saamassa supertähtensä takaisin – Cale Makarista lupaavia uutisia",
-      "url": "https://www.nhlsuomi.com/2026/11/25/colorado-saamassa-supertahtensa-takaisin-cale-makarista-lupaavia-uutisia/",
-      "timestamp": 1795615500
-    },
-    {
-      "site": "Bundesliiga",
-      "title": "Pep Guardiolalta paljastus vuosien takaa – yritti houkutella Neymaria Bayern Müncheniin",
-      "url": "https://www.bundesliiga.com/2026/11/25/pep-guardiolalta-paljastus-vuosien-takaa-yritti-houkutella-neymaria-bayern-muncheniin/",
-      "timestamp": 1795615371
-    },
-    {
-      "site": "Bundesliiga",
-      "title": "Bayern München tiedotti Jamal Musialan tilanteesta: ”Pelaajan terveys on ensisijainen tavoite”",
-      "url": "https://www.bundesliiga.com/2026/11/25/bayern-munchen-tiedotti-jamal-musialan-tilanteesta-pelaajan-terveys-on-ensisijainen-tavoite/",
-      "timestamp": 1795614904
-    },
-    {
-      "site": "SuomiFutis",
-      "title": "Haastattelu: Häckenin jalkapallojohtaja Martin Ericsson kertoi mielipiteensä Adrian Svanbäckin tulevaisuudesta",
-      "url": "https://www.suomifutis.com/2026/11/haastattelu-hacken-pomo-martin-ericsson-kertoi-mielipiteensa-adrian-svanbackin-tulevaisuudesta/",
-      "timestamp": 1795614470
-    },
-    {
-      "site": "SuomiKiekko",
-      "title": "Kärpiltä rohkea veto – 17-vuotias huippulupaus debytoi suoraan ykkösketjussa",
-      "url": "https://www.suomikiekko.com/2026/11/karpilta-rohkea-veto-17-vuotias-huippulupaus-debytoi-suoraan-ykkosketjussa/",
-      "timestamp": 1795614342
     }
   ]
 }
